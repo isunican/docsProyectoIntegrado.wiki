@@ -6,91 +6,30 @@
 
 ## Procedimiento de Evaluación
 
-La evaluación y calificación del proyecto integrado, en lo concerniente
-a la asignatura de *Métodos de Desarrollo*, se realizará en base a un
-esquema *gamificado*. De acuerdo con dicho esquema, existirán una serie
-de *elementos evaluables*, los cuales se evaluarán y calificarán varias
-veces a lo largo del desarrollo del proyecto integrado.
+La evaluación y calificación del proyecto integrado, en lo concerniente a la asignatura de *Métodos de Desarrollo*, se realizará en base a un esquema *gamificado*. De acuerdo con dicho esquema, existirán una serie de *elementos evaluables*, los cuales se evaluarán y calificarán varias veces a lo largo del desarrollo del proyecto integrado.
 
-Cada *elemento evaluable* tendrá asociado una serie de puntos y estará
-ligado a una o más actividades. Por ejemplo, el elemento *Relación con
-el Product Owner* está vinculado a todas aquellas actividades donde el
-equipo de desarrollo tenga que interactuar con el *Product Owner*. Estas
-actividades, en concreto, serían *Sprint Planning Meeting I*, *Product
-Backlog Refinement* y *Product Review*. Estas concretas actividades se
-ejecutan una vez por *sprint*. Dado que el proyecto integrado se compone
-de tres *sprints*, este elemento evaluable concreto recibirá un total de
-nueve evaluaciones a lo largo del desarrollo del proyecto integrado.
+Cada *elemento evaluable* tendrá asociado una serie de puntos y estará ligado a una o más actividades. Por ejemplo, el elemento *Relación con el Product Owner* está vinculado a todas aquellas actividades donde el equipo de desarrollo tenga que interactuar con el *Product Owner*. Estas actividades, en concreto, serían *Sprint Planning Meeting I*, *Product Backlog Refinement* y *Product Review*. Estas concretas actividades se ejecutan una vez por *sprint*. Dado que el proyecto integrado se compone de tres *sprints*, este elemento evaluable concreto recibirá un total de nueve evaluaciones a lo largo del desarrollo del proyecto integrado.
 
-Por cada evaluación de un elemento, se indicará a los alumnos qué han
-hecho bien, para que sigan potenciándolo, y en qué tendrían que mejorar,
-con objeto de que subsanen los errores cometidos. Cada corrección estará
-disponible siempre antes de la ejecución de la siguiente actividad donde
-se evalúe un determinado elemento, de manera que los alumnos puedan
-corregir los errores cometidos y mejorar así su calificación. Se espera
-que los alumnos traten de atender de alguna forma las sugerencias de
-mejora. A este respecto, merece la pena resaltar que, con carácter
-general, **se penalizará especialmente la notificación reiterada de
-errores para los que no se observe la realización de esfuerzos para su
-erradicación o mitigación**.
+Por cada evaluación de un elemento, se indicará a los alumnos qué han hecho bien, para que sigan potenciándolo, y en qué tendrían que mejorar, con objeto de que subsanen los errores cometidos. Cada corrección estará disponible siempre antes de la ejecución de la siguiente actividad donde se evalúe un determinado elemento, de manera que los alumnos puedan corregir los errores cometidos y mejorar así su calificación. Se espera que los alumnos traten de atender de alguna forma las sugerencias de mejora. A este respecto, merece la pena resaltar que, con carácter general, **se penalizará especialmente la notificación reiterada de errores para los que no se observe la realización de esfuerzos para su erradicación o mitigación**.
 
-Dependiendo de la naturaleza de cada elemento, su calificación será
-común para todo el grupo o individual para cada alumno. Las actividades
-que son inherentemente grupales, como la ejecución de la técnica de
-*Planning Poker*, tendrán una calificación de grupo, mientras que
-actividades de naturaleza individual, como interpretar un *Burndown
-Chart*, tendrán una calificación individual. Para que un alumno pueda
-poder obtener los puntos otorgados al grupo por la realización de una
-actividad es necesario que éste alumno haya participado en dicha
-actividad. Es decir, si un grupo obtiene 35 puntos por la realización de
-un *Planning Poker*, para que un alumno pueda obtener esos 35 puntos,
-deberá haber participado en la ejecución de ese *Planning Poker*.
-Además, en el caso de las actividades de grupo, de manera excepcional,
-se podrán otorgar puntos extras individuales a aquellos alumnos que
-muestren un desempeño o rendimiento excepcional durante la realización
-de estas actividades.
+Dependiendo de la naturaleza de cada elemento, su calificación será común para todo el grupo o individual para cada alumno. Las actividades
+que son inherentemente grupales, como la ejecución de la técnica de *Planning Poker*, tendrán una calificación de grupo, mientras que
+actividades de naturaleza individual, como interpretar un *Burndown Chart*, tendrán una calificación individual. Para que un alumno pueda
+poder obtener los puntos otorgados al grupo por la realización de una actividad es necesario que éste alumno haya participado en dicha
+actividad. Es decir, si un grupo obtiene 35 puntos por la realización de la actividad de *Planning Poker*, para que un alumno pueda obtener esos 35 puntos, deberá haber participado en la ejecución de ese *Planning Poker*. Además, de manera excepcional, se podrán otorgar puntos extras individuales a aquellos alumnos que muestren un desempeño o rendimiento excepcional durante la realización de las actividades de grupo.
 
-Los casos correspondientes a circunstancias excepcionales, como que el
-alumno no pueda asistir a un *Planning Poker* porque haya sido citado a
-declarar como testigo en sede judicial, se analizarán y tratarán de
-manera individual, procurando encontrar una solución adecuada y
-razonable para cada uno de ellos. No obstante, merece la pena resaltar
-que los casos excepcionales deberían ser, como su nombre indica,
-extrañas e infrecuentes excepciones, y no escenarios habituales y
-cotidianos.
+Los casos correspondientes a circunstancias excepcionales, como que el alumno no pueda asistir a un *Planning Poker* porque haya sido citado a declarar como testigo en sede judicial, se analizarán y tratarán de manera individual, procurando encontrar una solución adecuada para cada uno de ellos. No obstante, merece la pena resaltar que los casos excepcionales deberían ser, como su nombre indica,
+extrañas e infrecuentes excepciones, y no escenarios habituales y cotidianos.
 
-Para verificar que cada alumno ha estado participando activamente dentro
-su correspondiente equipo de trabajo, se realizará una vez concluidos
-los tres *sprints* del proyecto integrado un pequeño [Test sobre Metodologías Ágiles](#test-sobre-metodologías-ágiles). Dicho test tendrá entre 5 y 6 cuestiones cortas,
-de las cuales varias se deberían poder contestar sin ningún problema si
-se ha estado participando activamente en el desarrollo del proyecto
-integrado. Por tanto, si un alumno obtuviese una calificación inferior a
-3 puntos sobre 10 en esta prueba, se entendería que el alumno no ha
-participado en el desarrollo del proyecto y, por tanto, su calificación
-es fruto del trabajo de sus compañeros y no de su buen hacer. Si se
-llegase a esta situación, se analizaría cada caso en cuestión para
-decidir como proceder, pero la calificación otorgada al alumno quedaría
-automáticamente anulada.
+Para verificar que cada alumno ha estado participando activamente dentro su correspondiente equipo de trabajo, se realizará una vez concluidos los tres *sprints* del proyecto integrado un pequeño [Test sobre Metodologías Ágiles](#test-sobre-metodologías-ágiles). Dicho test contendrá una serie de cuestiones cortas, de las cuales varias se deberían poder contestar sin ningún problema si se ha estado participando activamente en el desarrollo del proyecto integrado. Por tanto, si un alumno obtuviese una calificación inferior a
+4 puntos sobre 10 en esas preguntas, se entendería que el alumno no ha participado en el desarrollo del proyecto y, por tanto, su calificación es fruto del trabajo de sus compañeros y no de su buen hacer. Si se llegase a esta situación, se analizaría cada caso en cuestión para decidir como proceder, pero la calificación otorgada al alumno quedaría automáticamente anulada.
 
-Destacar también que se velará porque cada miembro del equipo mantenga
-una actitud de colaboración y respeto con el resto de sus compañeros.
-**La falta de respeto por parte de un miembro del equipo, durante el
-desarrollo de una actividad supondrá automáticamente una calificación de
-cero puntos en todos los elementos evaluables asociados a dicha
-actividad.**
+Destacar también que se velará porque cada miembro del equipo mantenga una actitud de colaboración y respeto con el resto de sus compañeros. **La falta de respeto por parte de un miembro del equipo, durante el desarrollo de una actividad supondrá automáticamente una calificación de cero puntos en todos los elementos evaluables asociados a dicha actividad.**
 
-En el siguiente apartado se listan todos los *elementos evaluables* que
-se considerarán durante el desarrollo del proyecto integrado en lo
-concerniente a la asignatura de *Métodos de Desarrollo*, así como su
-valor en puntos. La suma de los puntos correspondientes a todas las
-actividades evaluables es de 930. La calificación final del alumno se
-obtendrá dividiendo los puntos obtenidos por el alumno por 90. Es decir,
-si un alumno obtiene una calificación final de 900 puntos, su
-calificación en el proyecto integrado será de 10. Cada *elemento
-evaluable* está enlazado con una descripción individual del mismo donde
-se detalla su criterio de evaluación concreto, si su calificación es
-individual o de grupo y las actividades del proyecto donde se llevará a
-cabo su evaluación.
+En el siguiente apartado se listan todos los *elementos evaluables* que se considerarán durante el desarrollo del proyecto integrado en lo
+concerniente a la asignatura de *Métodos de Desarrollo*, así como su valor en puntos. La suma de los puntos correspondientes a todas las
+actividades evaluables es de 900. La calificación final del alumno se obtendrá dividiendo los puntos obtenidos por el alumno por 87. Es decir, si un alumno obtiene una calificación final de 900 puntos, su calificación en el proyecto integrado será de 10.34. Cada *elemento
+evaluable* está enlazado con una descripción individual donde se detalla su criterio de evaluación concreto, si su calificación es individual o de grupo y las actividades del proyecto donde se llevará a cabo su evaluación.
 
 ## Elementos Evaluables de Métodos de Desarrollo
 
@@ -98,7 +37,7 @@ cabo su evaluación.
 | #  | Elemento Evaluable                              | Puntos    |
 | -- | ----------------------------------------------- |-----------|
 | 00 | [Relación con el Product Owner](#relación-con-el-product-owner)               |  60       |
-| 01 | [Capacidad de Planificación](#capacidad-de-planificación)                  |  90       |
+| 01 | [Capacidad de Planificación](#capacidad-de-planificación)                  |  80       |
 | 02 | [Ortografía, Gramática y Maquetación](#ortografía-gramática-y-maquetación)         |  60       |
 | 03 | [Conformidad del Product Backlog](#conformidad-del-product-backlog)             |  40       |
 | 04 | [Especificación de las Historias de Usuario](#especificación-de-las-historias-de-usuario)  |  20       |
@@ -112,12 +51,11 @@ cabo su evaluación.
 | 12 | [Interpretación del Sprint Burndown Chart](#interpretación-del-sprint-burndown-chart)    |  40       |
 | 13 | [Gestión de la Configuración](#gestión-de-la-configuración)                 |  60       |
 | 14 | [Cumplimiento de la Definición de Completado](#cumplimiento-de-la-definición-de-completado) |  60       |
-| 15 | [Satisfacción del Product Owner](#satisfacción-del-product-owner)              |  90       |
+| 15 | [Satisfacción del Product Owner](#satisfacción-del-product-owner)              |  60       |
 | 16 | [Ejecución de la Retrospectiva](#ejecución-de-la-retrospectiva)               |  30       |
 | 17 | [Resultados de la Retrospectiva](#resultados-de-la-retrospectiva)              |  40       |
 | 18 | [Manual de Usuario](#manual-de-usuario)                           |  20       |
 | 19 | [Test sobre Metodologías Ágiles](#test-sobre-metodologías-ágiles)              |  60       |
-
 
 ## Criterios de Evaluación Individualizados
 
@@ -125,161 +63,81 @@ cabo su evaluación.
 
 | Calificación | Actividades |
 | ------------ | ----------- |
-| Común al grupo |  [Initial Product Backlog Refinement](actividadesScrum) <br /> [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) |
+| Común al grupo |  [Initial Product Backlog Refinement](actividadesPrevias#initial-product-backlog-refinement) <br /> [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) |
 
-Este ítem mide la capacidad de cada grupo de ejercer labores de
-*comercial* o de *relaciones públicas*. Se evalúa con carácter general
-que el grupo se preocupe por crear un entorno agradable al *Product
-Owner* en el cual éste se sienta cómodo y se favorezca la comunicación
-con el equipo. En general, el *Product Owner* debe tener la sensación de
-que el equipo de trabajo es profesional, colaborativo y se preocupa por
-desarrollar un producto que se adecúe a sus necesidades. Además, al
-*Product Owner* le debe resultar fácil interactuar con el equipo de
-desarrollo, el cual debe ser capaz de explicar con claridad y
-efectividad las diferentes cuestiones técnicas que puedan surgir durante
-el desarrollo del proyecto.
+Este ítem mide la capacidad de cada grupo para ejercer labores de *relaciones públicas* correctamente. Se evaluará con carácter general que el grupo se preocupe por crear un entorno agradable al *Product Owner* en el cual éste se sienta cómodo y se favorezca la comunicación con el equipo. En general, el *Product Owner* debe tener la sensación de que el equipo de trabajo es profesional, colaborativo y que se preocupa por desarrollar tanto un clima de trabajo agradable como un producto que se adecúe a sus necesidades. Además, al *Product Owner* le debe resultar fácil interactuar con el equipo de desarrollo, el cual debe ser capaz de explicar con claridad y efectividad las diferentes cuestiones técnicas que puedan surgir durante el desarrollo del proyecto.
 
-De manera más concreta, los puntos de este ítem se otorgarán en función
-del grado de cumplimiento de los siguientes elementos:
+De manera más concreta, los puntos de este ítem se otorgarán en función del grado de cumplimiento de los siguientes elementos:
 
-1.  El equipo de trabajo ha tratado al *Product Owner* con educación y
-    respeto.
-2.  El equipo de trabajo ha sido puntual y el *Product Owner* no ha
-    tenido que esperar al equipo de trabajo.
-3.  El *Product Owner* ha tenido facilidades para poder trabajar con
-    el *Scrum Team*, como acceso adecuado a algún material donde poder
-    escribir y elaborar bocetos.
-4.  El equipo de trabajo ha atendido de buen grado, o ha procurado
-    atender, todas las ideas y sugerencias del *Product Owner*.
-5.  El equipo de trabajo ha planteado al *Product Owner* alternativas
-    y sugerencias a las diferentes propuestas que hayan surgido
-    durante el desarrollo del proyecto.
-6.  Los miembros del equipo de desarrollo intervienen en la actividad
-    respetando los turnos de palabra y sin interrumpirse.
-7.  El *Product Owner* se ha sentido cómodo y adecuadamente atendido
-    durante la realización de las diferentes actividades donde se
-    precisa su participación.
-8.  Todos los miembros del equipo de trabajo interactúan, en mayor o
-    menor grado, con el *Product Owner*.
-9.  Las intervenciones de los diferentes miembros del equipo son
-    breves, concisas y precisas.
-10. El equipo de trabajo es capaz de transmitir con claridad y
-    precisión, sin entrar en detalles técnicos innecesarios,
-    cuestiones relativas al funcionamiento de la aplicación,
-    incidencias surgidas o decisiones adoptadas durante el desarrollo
-    de la aplicación, entre otros elementos.
+1.  El equipo de trabajo ha tratado al *Product Owner* con educación y respeto.
+2.  El equipo de trabajo ha sido puntual y el *Product Owner* no ha tenido que esperar al equipo de trabajo.
+3.  El equipo de trabajo ha procurado que el *Product Owner* tenga un espacio de trabajo adecuado donde esté cómodo y pueda interactuar con el resto del equipo sin problemas. 
+4.  El *Product Owner* ha tenido facilidades para poder trabajar con el *Scrum Team*, como acceso adecuado a algún material donde poder escribir y elaborar bocetos.
+5.  El equipo de trabajo ha atendido de buen grado, o ha procurado, todas las ideas y sugerencias del *Product Owner*.
+6.  El equipo de trabajo ha planteado al *Product Owner* alternativas y sugerencias a las diferentes propuestas que hayan surgido durante el desarrollo del proyecto.
+7.  Los miembros del equipo de desarrollo intervienen en la actividad los turnos de palabra y sin interrumpirse.
+8.  Todos los miembros del equipo de trabajo interactúan, en mayor o menor grado, con el *Product Owner*.
+9.  Las intervenciones de los diferentes miembros del equipo son breves, concisas y precisas.
+10. El equipo de trabajo es capaz de transmitir con claridad y precisión, sin entrar en detalles técnicos innecesarios, cuestiones relativas al funcionamiento de la aplicación, incidencias surgidas o decisiones adoptadas durante el desarrollo de la aplicación, entre otros elementos.
 
-El incumplimiento del punto 1 podrá suponer automáticamente una
-calificación de cero puntos en este apartado. El incumplimiento del
-punto 2 supondrá una penalización de 1/4 de los puntos asignados a este
-elemento. Cada incumplimiento de los puntos 3, 4, 5 ó 6 supondrá una
-penalización de hasta 3/4 de los puntos asignados a este elemento. Cada
-incumplimiento de los puntos 7, 8, 9 ó 10 supondrá una penalización de
-hasta 1/4 de los puntos asignados a este elemento, sin que se pueda
-acumular por cada punto una penalización superior a 1/2 de los puntos
-asignados a este apartado.
-
-> :ledger: **NOTA** <br /> Mientras dure la crisis sanitaria asociada a la Covid-19, se valorará porque el equipo de trabajo se esfuerce por mantener un entorno seguro desde el punto de vista sanitario que minimice el riesgo de contagio del *Product Owner*.
+El incumplimiento del punto 1 o del punto 2 podrá suponer automáticamente una calificación de cero puntos en este apartado. Cada incumplimiento de los puntos 3, 4, 5, 6 ó 7 supondrá una penalización de hasta 3/4 de los puntos asignados a este elemento. Cada incumplimiento de los puntos 8, 9 ó 10 supondrá una penalización de
+hasta 1/4 de los puntos asignados a este elemento, sin que se pueda acumular por cada punto una penalización superior a 1/2 de los puntos asignados a este apartado.
 
 > :warning: **PELIGRO** <br /> La falta de respeto al *Product Owner* supondrá automáticamente una calificación de cero en este apartado, pudiendo además acarrear una penalización extra adicional.
 
 > :ledger: **NOTA** <br /> Recordad que el *Product Owner* no tiene por qué tener conocimientos técnicos de las tecnologías que estáis usando para desarrollar el producto. Por tanto, es mejor evitar nombres técnicos que podría desconocer, como *toast* o *spinner*.
 
-
 ### Capacidad de Planificación
 
 | Calificación | Actividades |
 | ------------ | ----------- |
-| Común al grupo | [Initial Product Backlog Refinement](actividadesScrum) <br /> [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review)   |
+| Común al grupo | [Initial Product Backlog Refinement](actividadesPrevias#initial-product-backlog-refinement) <br /> [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review)   |
 
-Este ítem mide la capacidad del equipo de desarrollo para organizar de
-manera adecuada las actividades que impliquen la participación del
-*Product Owner*, de manera que esas actividades se puedan ejecutar de
-manera efectiva, es decir, que resulten breves y productivas. Para ello,
-se verificará más concretamente que:
+Este ítem mide la capacidad del equipo de desarrollo para organizar de manera adecuada las actividades que impliquen la participación del *Product Owner*. El objetivo final es que estas actividades se puedan ejecutar de manera eficiente y efectiva, es decir, que resulten breves y productivas. Para ello, se verificará que:
 
-1.  Cada actividad ejecutada que precise la participación del *Product
-    Owner* haya sido previamente planificada por el equipo de trabajo.
-2.  La planificación realizada sea adecuada para el objetivo de la
-    actividad.
-3.  La planificación de la actividad sólo incluye actividades que sean
-    pertinentes para esa actividad.
-4.  La agenda de la actividad se haya dado a conocer al *Product
-    Owner*.
-5.  No haya sido necesario improvisar durante el desarrollo de la
-    actividad como consecuencia de una mala planificación.
-6.  El *Scrum Team* sea quien haya coordinado y dirigido la actividad
-    desde el inicio, evitando así que el *Product Owner* se haya visto
-    forzado a asumir esta responsabilidad.
-7.  El *Product Owner* no haya estado ocioso o desocupado durante el
-    desarrollo de la actividad.
-8.  La planificación haya permitido ejecutar la actividad de manera
-    breve y productiva.
-9.  El coordinador de la actividad haya velado porque las
-    intervenciones de los diferentes miembros del equipo sean breves.
+1. Cada actividad ejecutada que precise la participación del *Product Owner* haya sido previamente planificada por el equipo de trabajo.
+2. La planificación realizada sea adecuada para el objetivo de la actividad.
+3. La planificación de la actividad sólo incluye actividades que sean pertinentes para esa actividad.
+4. La planificación cubre adecuadamente todos los elementos a tratar durante la actividad.
+5. La agenda de la actividad se haya dado a conocer al *Product Owner*.
+6. El *Scrum Team* haya coordinado y dirigido la actividad desde el inicio, evitando así que el *Product Owner* se haya tenido que asumir esta responsabilidad.
+7. El *Product Owner* no haya estado ocioso o desocupado durante el desarrollo de la actividad.
+8. La planificación haya permitido ejecutar la actividad de manera breve y productiva.
+9. El coordinador de la actividad haya velado porque las intervenciones de los diferentes miembros del equipo sean breves.
 
-El incumplimiento del primer punto supondrá automáticamente una
-calificación de cero puntos en este apartado. El incumplimiento del
-segundo punto supondrá una penalización de hasta 3/4 de los puntos
-asignados a este apartado. El incumplimiento de los puntos tercero,
-cuarto, quinto, sexto y séptimo impedirá obtener más de la mitad de los
-puntos asignados a este elemento. En concreto, se penalizará
-especialmente el incumplimiento del tercer punto.
+El incumplimiento del punto 1 supondrá automáticamente una calificación de cero puntos en este apartado. El incumplimiento del punto 2, 3 y 4 supondrá una penalización de hasta 3/4 de los puntos asignados a este apartado. El incumplimiento de los puntos 5, 6 y 7 impedirá obtener más de la mitad de los puntos asignados a este elemento. El incumplimiento de los puntos 7 y 8 no podrá suponer una pérdida de puntos superior a 1/2 de los puntos asignados a esta actividad. 
 
 ### Ortografía, Gramática y Maquetación
 
 | Calificación | Actividades |
 | ------------ | ----------- |
-| Común al grupo | [Initial Product Backlog Refinement](actividadesScrum) <br /> [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) <br /> [Sprint Retrospective](actividadesScrum.md#sprint-retrospective) |
+| Común al grupo | [Initial Product Backlog Refinement](actividadesPrevias#initial-product-backlog-refinement) <br /> [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) <br /> [Sprint Retrospective](actividadesScrum.md#sprint-retrospective) |
 
-Para la evaluación de este elementos se comprobará que los diferentes
-artefactos entregados, como por ejemplo, las *especificaciones de
-historias de usuario*, estén libres de errores ortográficos,
-gramaticales, tipográficos o de formato. Por errores de formato se
-entienden cuestiones como párrafos con distinto tipo de letra o márgenes
-diferentes.
+Para la evaluación de este elementos se comprobará que los diferentes artefactos entregados, como por ejemplo, las *especificaciones de historias de usuario*, estén libres de errores ortográficos, gramaticales, tipográficos o de formato. Por errores de formato se entienden cuestiones como párrafos con distinto tipo de letra o márgenes diferentes.
 
-Con carácter general, se restarán 10 puntos por cada error ortográfico,
-gramatical o tipográfico encontrado. Errores ortográficos de gravedad,
-como escribir `envase a` en lugar de `en base a` podrán computarse como
-fallos dobles, triples o incluso suponer directamente una calificación
-de cero puntos para este elemento, en función de gravedad y frecuencia
-de los fallos detectados.
+Con carácter general, se restarán 10 puntos por cada error ortográfico, gramatical o tipográfico encontrado. Errores ortográficos de gravedad, como escribir `envase a` en lugar de `en base a` podrán computarse como fallos dobles, triples o incluso suponer directamente una calificación de cero puntos para este elemento, en función de gravedad y frecuencia de los fallos detectados.
 
 ### Conformidad del Product Backlog
 
 | Calificación   | Actividades |
 | -------------- | ----------- |
-| Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) |
+| Común al grupo | [Initial Product Backlog Refinement](actividadesPrevias#initial-product-backlog-refinement) <br /> [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) |
 
-Tras realizar cualquier actividad que implique la modificación del
-*Product Backlog*, se comprobará que el *Product Owner* no eche en falta
-ningún elemento dentro del mismo, así como que los elementos incluidos
-sean conformes a la indicado por el *Product Owner*. Para ello, más
-concretamente, verificará que:
+Tras realizar cualquier actividad que implique la modificación del *Product Backlog*, se comprobará que el *Product Owner* no eche en falta ningún elemento dentro del mismo, que los elementos incluidos
+sean conformes a la indicado por el *Product Owner* y que dichos elementos estén completos. Para ello se verificará que:
 
-1.  El *Product Owner* no echa en falta dentro del *Product Backlog*
-    ninguna *historia de usuario* o *ticket de cambio* que éste haya
-    solicitado incluir.
-2.  El *Product Backlog* no contiene ninguna *historia de usuario* o
-    *ticket de cambio* que el *Product Owner* haya solicitado incluir.
-3.  El *Product Owner* considera adecuado el *valor de negocio*
-    asignado de cada *historia de usuario* o *ticket de cambio*.
-4.  La descripción de cada *historia de usuario* o *ticket de cambio*
-    es conforme a lo especificado por el *Product Owner*.
-5.  El *Product Owner* no echa en falta ningún criterio de
-    confirmación para los elementos del *Product Backlog* que hayan
-    sido negociados para su inclusión en un determinado *sprint*.
-6.  No exista ningún elemento dentro de la descripción de los
-    elementos del *Product Backlog* que sea decisión propia del equipo
-    de trabajo y no hayan sido consensuados con el *Product Owner*.
+1. Cada elementos del *Product Backlog* tiene una estimación de su coste en [*puntos de esfuerzo*](calculoCargaTrabajo#cómo-estimar-una-historia-de-usuario-en-puntos) y de su *business value*.
+2. El *Product Owner* no echa en falta dentro del *Product Backlog* ninguna *historia de usuario* o *ticket de cambio* que éste haya solicitado incluir.
+3. El *Product Owner* no echa en falta ningún cambio que haya solicitado realizar sobre el *Product Backlog*.
+4. El *Product Backlog* no contiene ninguna *historia de usuario* o *ticket de cambio* que el *Product Owner* no haya solicitado incluir.
+5. Todas las *historias de usuario* para las que el equipo carece de los conocimientos técnicos adecuados para estimarlas tienen asociado como puntos de esfuerzos un valor de infinito o equivalente. 
+6. Cada *historia de usuario* con valor de esfuerzo igual a infinito o equivalente tiene asociada una *tarjeta de research*.
+7. El *Product Owner* considera adecuado el *valor de negocio* asignado de cada *historia de usuario* o *ticket de cambio*.
+8. La descripción de cada *historia de usuario* o *ticket de cambio* es conforme a lo especificado por el *Product Owner*.
+9. No exista ningún elemento dentro de la descripción de los elementos del *Product Backlog* que sea decisión propia del equipo de trabajo y no hayan sido consensuados con el *Product Owner*.
 
-Por cada violación de la lista de comprobación anterior se disminuirán
-en 10 los puntos otorgados a cada equipo. Además, si el *Product Owner*
-considerase que la violación se produce sobre un elemento esencial para
-el desarrollo del producto, y de cuya esencialidad se ha advertido
-explícitamente al grupo, no se podrán obtener más de la mitad de los
-puntos asignados a este apartado.
+La violación del punto 1 supondrá una calificación de cero puntos en este apartado. La violación del punto 6 impedirá obtener más de la mitad de los puntos asignados a esta actividad. Por cada violación del resto de puntos de la lista de comprobación anterior se disminuirán en 10 los puntos otorgados a cada equipo. Además, si el *Product Owner* considerase que la violación se produce sobre un elemento esencial para
+el desarrollo del producto, y de cuya esencialidad se ha advertido explícitamente al grupo, no se podrán obtener más de la mitad de los puntos asignados a este apartado.
 
 ### Especificación de las Historias de Usuario
 
@@ -287,21 +145,10 @@ puntos asignados a este apartado.
 | -------------- | ----------- |
 | Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) |
 
-En este apartado se evaluará que las historias de usuario existentes
-dentro del *Product Backlog* estén especificadas de manera correcta.
-Para no tener que evaluar el *Product Backlog* completo, que sería una
-tarea excesiva, se utilizarán para esta evaluación las *historias de
-usuario* seleccionadas para ser desarrolladas en un *sprint* durante los
-[Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) y las *historias de usuario* que se
-incorporen como nuevas al *Product Backlog* como resultado de un
-[Product Backlog Refinement](actividadesScrum#product-backlog-refinement).
+En este apartado se evaluará que las historias de usuario existentes dentro del *Product Backlog* estén especificadas de manera correcta. Para no tener que evaluar el *Product Backlog* completo, que sería una tarea excesiva, se utilizarán para esta evaluación las *historias de usuario* seleccionadas para ser desarrolladas en un *sprint* durante los [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) y las *historias de usuario* que se incorporen como nuevas al *Product Backlog* como resultado de un [Product Backlog Refinement](actividadesScrum#product-backlog-refinement).
 
-La corrección de las *historias de usuario* se verificará tanto a nivel
-sintáctico como a nivel semántico. A *nivel sintáctico* se verificará
-que cada historia de usuario contenga los elementos que deba contener y
-que estos elementos estén en el formato correcto. A *nivel semántico* se
-comprobará que el valor de esos elementos tenga sentido dentro del
-proyecto que se está desarrollando.
+La corrección de las *historias de usuario* se verificará tanto a nivel sintáctico como a nivel semántico. A *nivel sintáctico* se verificará que cada historia de usuario contenga los elementos que deba contener y
+que estos elementos estén en el formato correcto. A *nivel semántico* se comprobará que el valor de esos elementos tenga sentido dentro del proyecto que se está desarrollando.
 
 Para la verificación de los aspectos sintácticos se comprobará que:
 
@@ -348,49 +195,28 @@ evaluadas y menos de un error semántico por cada historia de usuario.
 > :ledger: **NOTA** <br /> Se valorará positivamente que cada historia de usuario tenga asignado su
 valor para el [modelo de Kano](https://www.scrumdesk.com/how-to-kano-model-helps-in-agile-product-backlog-prioritization/).
 
-
 ### Completitud de los Test de Aceptación
 
 | Calificación   | Actividades |
 | -------------- | ----------- |
 | Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) |
 
-En este apartado se valorará la completitud de los criterios de
-confirmación especificados durante la negociación de las historias de
-usuario dentro de la actividad de [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i). Más
-concretamente, se verificará que:
+En este apartado se valorará la completitud de los criterios de confirmación especificados durante la negociación de las historias de usuario dentro de la actividad de [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i). Más concretamente, se verificará que:
 
-1.  Exista un criterio de confirmación para el caso de éxito
-    consensuado con el *Product Owner*.
-2.  Existan criterios de confirmación consensuados con el *Product
-    Owner* para tratar las posible entradas de datos no válidos.
-3.  Existan criterios de confirmación consensuados con el *Product
-    Owner* para tratar posibles pérdidas de conexión a red.
-4.  Existan criterios de confirmación consensuados con el *Product
-    Owner* para tratar posibles errores en el acceso servicio de
-    datos.
-5.  Existan criterios de confirmación consensuados con el *Product
-    Owner* para tratar posibles errores en el acceso a los sistemas de
-    persistencia de datos.
-6.  Existan criterios de confirmación consensuados con el *Product
-    Owner* para tratar resultados de operaciones que puedan
-    considerarse anómalos, como filtrados de elementos que retornen
-    listas vacías.
-7.  Existan criterios de confirmación consensuados con el *Product
-    Owner* para tratar situaciones que puedan considerarse anómalas,
-    como la ausencia de fecha en ciertos elementos de una colección a
-    la hora de ordenar dicha colección por fecha.
+1.  El *Product Owner* no echa en falta ningún criterio de confirmación para los elementos del *Product Backlog* que hayan sido negociados para su inclusión en un determinado *sprint*.
+2.  Exista un criterio de confirmación para el caso de éxito consensuado con el *Product Owner*.
+3.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar las posible entradas de datos no válidos.
+4.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar posibles pérdidas de conexión a red.
+5.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso servicio de datos.
+6.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso a los sistemas de persistencia de datos.
+7.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar resultados de operaciones que puedan considerarse anómalos, como filtrados de elementos que retornen listas vacías.
+8.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar situaciones que puedan considerarse anómalas, como la ausencia de fecha en ciertos elementos de una colección a la hora de ordenar dicha colección por fecha.
 
-Para poder obtener al menos la mitad de los puntos de este apartado, no
-se deberá violar ninguno de los cinco primeros puntos. Se considera
-importante aclarar que cualquier criterio de confirmación no consensuado
-con el *Product Owner* se considerará como no especificado. Es decir, es
-lo mismo que si no estuviese.
 
-> :ledger: **NOTA** <br /> Qué se considera exactamente una entrada inválida debe estar
-especificado en algún sitio dentro de la tarjeta de la *historia de
-usuario*. Puede estar bien dentro del propio criterio de confirmación o
-bien como una nota adjunta.
+Para poder obtener al menos la mitad de los puntos de este apartado, no se deberá violar ninguno de los seis primeros puntos. Se considera importante aclarar que cualquier criterio de confirmación no consensuado
+con el *Product Owner* se considerará como no especificado. Es decir, es lo mismo que si no estuviese.
+
+> :ledger: **NOTA** <br /> Qué se considera exactamente una entrada inválida debe estar especificado en algún sitio dentro de la tarjeta de la *historia de usuario*. Puede estar bien dentro del propio criterio de confirmación obien como una nota adjunta.
 
 ### Especificación de los Tickets de Cambio
 
