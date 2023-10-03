@@ -12,3 +12,4 @@ Este repositorio contiene las fuentes utilizadas para generar la documentación 
 * Julio Medina Pasaje
 * Alejandro Pérez Ruiz
 * Juan María Rivas Concepción
+* Alfonso de la Vega Ruiz
