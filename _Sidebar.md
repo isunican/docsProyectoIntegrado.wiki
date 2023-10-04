@@ -13,7 +13,6 @@
     * [Configuración del servidor](calidad#configuración-del-servidor)
     * [Configuración del cliente](calidad#configuración-del-cliente)
     * [Análisis de la calidad de producto](calidad#análisis-de-la-calidad-de-producto)
-    * [Informe de Calidad](calidad#informe-de-calidad)
     * [Análisis de la calidad de proceso](calidad#análisis-de-la-calidad-de-proceso)
 * [Pruebas de Software](pruebas)
     * [Niveles de prueba](pruebas#niveles-de-prueba)
