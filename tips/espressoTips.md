@@ -75,11 +75,9 @@ onData(allOf(is(instanceOf(String.class),is("opción"))).inRoot(isPlatformPopup(
     `activityRule.getScenario().onActivity(activity -> decorView = activity.getWindow().getDecorView());`
 
 -   Cerrar y volver a abrir la aplicación
-
-    ```
-pressBackUnconditionally(); 
+```
+pressBackUnconditionally();
 activityRule.getScenario().close();
 ActivityScenario.launch(MainView.class);
 ```
-
-    donde activityRule es el objeto de tipo ActivityScenarioRule creada al inicio del test.
+donde activityRule es el objeto de tipo ActivityScenarioRule creada al inicio del test.
