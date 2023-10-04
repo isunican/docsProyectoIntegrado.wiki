@@ -14,5 +14,3 @@
     * [Planes de Prueba](evaluacionProcesos#planes-de-prueba)
     * [Implementación y ejecución de las pruebas](evaluacionProcesos#implementación-y-ejecución-de-las-pruebas)
     * [Mecanismo para mejorar la calificación individual obtenida en un sprint](evaluacionProcesos#mecanismo-para-mejorar-la-calificación-individual-obtenida-en-un-sprint)
-
-* [Proyecto Android](evaluacionAndroid)

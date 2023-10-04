@@ -21,7 +21,6 @@
     * [Métodos de Desarrollo](indexRubricasScrum)
     * [Calidad y Auditoría](evaluacionCalidad)
     * [Procesos de Ingeniería del Software](evaluacionProcesos)
-    * [Proyecto Android](evaluacionAndroid)
 * [Herramientas](herramientas)
     * [Scrumdesk](herramientas#scrumdesk)
     * [Slack/Discord](herramientas#slackdiscord)
