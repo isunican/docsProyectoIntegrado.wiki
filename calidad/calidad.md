@@ -10,26 +10,25 @@
 ## Introducción
 
 La aplicación Android desarrollada como proyecto integrado de las
-asignaturas de intensificación de Ingeniería del Software, ha de
+asignaturas de la mención de Ingeniería del Software ha de
 satisfacer unos umbrales de calidad mínimos. Por lo tanto, dentro de las
 tareas a realizar habrá que analizar la calidad de producto y llevar a
-cabo las correcciones necesarias para que cumpla los criterios de
-calidad.
+cabo las correcciones necesarias para que cumpla los criterios establecidos.
 
 Como herramienta utilizaremos SonarQube, que realiza análisis estático
 del código fuente detectando aspectos como código clonado, concordancia
 con estándares de programación, búsqueda de bugs o cobertura de pruebas.
 A cada uno de estos aspectos detectados, le asigna un valor de tiempo
-llamado "deuda técnica", que podríamos definir como el coste y los
+llamado "esfuerzo (effort)", que podríamos definir como el coste y los
 intereses a pagar por hacer las cosas funcionales pero con poca calidad
 (el sobre esfuerzo a pagar por mantener un software mal hecho). Hay que
-tener en cuenta que sólo una parte de esta deuda es intrínseca al código
+tener en cuenta que sólo una parte de este esfuerzo es intrínseca al código
 y podemos medirla mediante analizadores, y que también puede venir
 asociada a aspectos relacionados con el proceso, arquitectura, diseño,
 tecnologías, etc.
 
-Dispondremos de un servidor donde alojar los informes de los análisis de
-nuestro proyecto. Este servidor corresponde a la [organización isuc de
+Dispondremos de un servidor donde se alojan los resultados de los análisis de
+calidad de los proyectos. Este servidor corresponde a la [organización isuc de
 SonarCloud](https://sonarcloud.io/organizations/isuc/projects) y en él
 están configurados los umbrales de calidad y el conjunto de reglas a
 usar en nuestros proyectos Android. Por otro lado, en el cliente
@@ -37,7 +36,7 @@ podremos lanzar el análisis de SonarQube mediante línea de comandos o de
 forma automatizada dentro del proceso de integración contínua. Además,
 dispondremos del complemento SonarLint para Android Studio que permitirá
 enlazar con la configuración de nuestro servidor y así gestionar las
-incidencias de forma cómoda desde nuestro IDE.
+incidencias de forma local desde nuestro IDE.
 
 La manera de proceder será por sprint, de modo que para cada uno se
 designará una pareja de responsables de calidad. Dichos responsables
@@ -56,81 +55,92 @@ preventivas para corregir los errores más importantes.
 
 ## Configuración del servidor
 
-Para utilizar SonarQube debemos tener por un lado un servidor donde se
-configurarán las reglas y umbrales a aplicar y se alojarán los distintos
-análisis realizados para cada proyecto. Por otro lado, se requiere de un
-cliente que analice el código y suba los resultados al servidor.
+En el proyecto integrado se utilizará el servicio en la nube de 
+SonarQube, llamado SonarCloud. Dentro de SonarCloud se ha creado 
+una organicación [isuc](https://sonarcloud.io/organizations/isuc/projects) 
+en la que se alojarán resultados de los análisis de calidad.
 
-Podemos optar por instalar nuestro propio servidor utilizando las
-fuentes oficiales (existen versiones para distintos sistemas operativos)
-o utilizar servicios en la nube que lo proporcionan. Nosotros
-utilizaremos [SonarCloud](https://sonarcloud.io), que es el servicio en
-la nube oficial y se ofrece de forma gratuita para proyectos públicos de
-código abierto. Dentro de SonarCloud hemos creado una organicación
-[isuc](https://sonarcloud.io/organizations/isuc/projects) con todo lo
-necesario, así que únicamente deberéis compilar el proyecto con la
-configuración proporcionada, los análisis se subirán y podréis acceder a
-ellos en la dirección pública de la organización
-[isuc](https://sonarcloud.io/organizations/isuc/projects).
+El servidor ya está configurado y no requiere de ninguna acción por 
+parte de los alumnos para su puesta a punto.
+
 
 ## Configuración del cliente
 
-El analizador desde el cliente puede lanzarse desde línea de comandos o
-como parte del proceso de integración contínua. En ambos casos, la
-configuración necesaria para lanzar dichos análisis está proporcionada
-en el proyecto inicial aunque a continuación se detalla.
+El proyecto suministrado ya está configurado para utilizar Sonarqube
+como herramienta de análisis de calidad del producto, y SonarCloud
+como lugar en el que almacenar los resultados.
 
+El análisis se lanza automáticamente en cada integración en las ramas
+`develop` y `master`, mediante la configuración de Github Actions ya
+establecida. El análisis también puede lanzarse de manera local mediante
+el siguiente comando, que debe ser lanzado desde el directorio raíz del
+proyecto Android:
+
+```
+./gradlew clean jacocoTestReport sonarqube
+```
+
+A continuación se muestra un extracto de la configuración suministrada
+para integrar SonarQube y SonarCloud. 
 Tal y como puede observarse en el fichero de configuración
 `gradle.build`, se hace uso del [complemento oficial de SonarQube para
 gradle](https://plugins.gradle.org/plugin/org.sonarqube) y de una serie
 de propiedades que establecen datos como la url del servidor, la
 organización, en nombre y clave del proyecto y un token de autorización.
 
-**build.gradle (root)**
+Asimismo se integra la librería Jacoco (Java Code Coverage), para capturar
+los resultados de la cobertura de los tests, e integrarlos dentro del 
+análisis de SonarQube.
 
-```groovy
-dependencies {
-    classpath "com.android.tools.build:gradle:7.2.2"
-    classpath "org.jacoco:org.jacoco.core:0.8.7"
-```
-
-**build.gradle (app)**
+**build.gradle (module)**
 
 ```groovy
 plugins {
     id 'com.android.application'
-    id "org.sonarqube" version "3.0"
+    id "org.sonarqube" version "4.0.0.2929"
+    id 'jacoco'
 }
+
 apply plugin: "jacoco"
+
 jacoco {
-    toolVersion = '0.8.7'
+    toolVersion = '0.8.10'
 }
+
 tasks.withType(Test) {
     jacoco.includeNoLocationClasses = true
     jacoco.excludes = ['jdk.internal.*'] // needed to support roboelectric with jacoco
 }
+
 task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest']) {
+
     reports {
-        xml.enabled = true
-        html.enabled = true
+        xml.required = true
+        html.required = true
     }
+
     def fileFilter = ['**/R.class', '**/R$*.class', '**/BuildConfig.*', '**/Manifest*.*', '**/*Test*.*', 'android/**/*.*']
     def mainSrc = "$project.projectDir/src/main/java"
     def javaTree = fileTree(dir: "$project.buildDir/intermediates/javac/debug/classes", excludes: fileFilter)
+
     sourceDirectories.setFrom(files([mainSrc]))
     classDirectories.setFrom(files([javaTree]))
     executionData.setFrom(fileTree(dir: project.buildDir, includes: ['jacoco/testDebugUnitTest.exec', 'outputs/code-coverage/connected/*coverage.ec']))
 }
-sonarqube {
+
+// to launch sonar: ./gradlew clean jacocoTestReport sonarqube
+sonar {
     properties {
         property "sonar.host.url", "https://sonarcloud.io"
         property "sonar.organization", "isuc"
-        property "sonar.login", "<token>"
-        property "sonar.projectKey", "App-Gasolineras-2022"
-        property "sonar.projectName", "App-Gasolineras-2022"
+        property "sonar.login", "120537998e2c122476f30cade8d4a25865210fa6"
+        property "sonar.projectKey", "Calculadora-Juan"
+        property "sonar.projectName", "Calculadora-Juan"
+
         // I need this property to avoid the error where sonarqube does not close some files and
         // prevents a clean afterwards
         property "sonar.scm.disabled", true
+
         // this property is deprecated, now I use the xml file defined below it
         // property "sonar.jacoco.reportPaths", "${project.buildDir}/jacoco/testDebugUnitTest.exec"
         property "sonar.coverage.jacoco.xmlReportPaths", "${project.buildDir}/reports/jacoco/jacocoTestReport/jacocoTestReport.xml"
@@ -141,7 +151,7 @@ sonarqube {
 ### Complemento SonarLint para Android Studio
 
 Existe un complemento que podemos instalar en Android Studio para
-analizar la calidad del código, mostrándonos las incidencias con su
+analizar la calidad del código de manera local, mostrándonos las incidencias con su
 clasificación (tipo, severidad, etc.), descripción de la regla que la ha
 activado, etc. Es bastante útil ya que nos permite seleccionar una
 incidencia e ir directamente a la parte del código donde se encuentra.
@@ -168,63 +178,47 @@ Tras la configuración, podremos ejecutar análisis para un único fichero
 o el proyecto completo, mediante el menú contextual del proyecto (botón
 derecho) dentro de las opciones de SonarLint.
 
-## Análisis de la calidad de producto
+## Análisis de la calidad de producto: Informe de Calidad
 
-Durante el proyecto integrado se realizarán *Sprints* en los que se
-desarrollarán varias historias de usuario. En cada Sprint se deberán
-realizar al menos **2 informes de calidad**. Cada informe de calidad
-debe tener un responsable, que se encargará de realizarlo. Durante el
-transcurso del proyecto integrado, todos los integrantes deberán haber
-sido responsables de al menos un informe.
+Durante el proyecto integrado se realizarán 3 *Sprints* en los que se
+desarrollarán varias historias de usuario. En cada Sprint se deberá
+realizar un **informe de calidad**.
 
-Los responsables deberán realizar las acciones necesarias para que la
-codificación realizada cumpla con los umbrales de calidad establecidos,
-es decir, que pase de forma satisfactoria el *quality gate*.
+El objetivo del **informe de calidad** es el de describir los problemas
+principales de calidad de producto que presenta la aplicación, y 
+proporcionar un plan de acción con el que corregir las principales
+incidencias.
 
-El proceso que han de seguir los **responsables** de realizar los
-informes será el siguiente:
+El **informe de calidad** debe realizarse en algún punto intermedio del
+Sprint, de forma que, en la medida de lo posible, se pueda aplicar
+el plan de acción establecido.
 
--   Dentro del trabajo de cada *Sprint*, los desarrolladores trabajarán
-    en varias historias de usuario que irán implementando en una
-    determinada rama, realizando de forma periódica integraciones con la
-    rama `develop`. Al realizar cada integración en `develop`, GitHub
-    Actions lanzará un análisis de sonar cuyo resultado se alojará en
-    [SonarCloud](https://sonarcloud.io/organizations/isuc/projects).
--   El **responsable** del informe deberá observar el
-    `resultado del análisis` para detectar si pasa o no las normas de
-    calidad de la organización. Posteriormente, definirá un
-    `plan de acción` a llevar a cabo (la serie de *issues* que deberán
-    corregirse) para que el proyecto pase las normas de calidad de la
-    organización. En caso de pasar las normas de calidad, el responsable
-    del informe decidirá si hay aspectos que desean mejorar de forma
-    preventiva.
--   El responsable del informe de calidad comunicará a los
-    desarrolladores el plan de acción a realizar y ellos deberán
-    solventarlos. El objetivo es que en sucesivas integraciones, la
-    calidad del producto mejore progresivamente.
--   En las siguientes integraciones con la rama develop se procederá de
-    igual forma, vigilando siempre que se satisfagan los criterios de
-    calidad de la organización.
+El formato del **informe de calidad** es libre, pero se espera que
+contenga la siguiente información:
 
-## Informe de Calidad
+- Fecha de realización
+- Capturas de pantalla de SonarCloud
+- Captura de pantalla del burndown chart en el momento de la creación
+del informe.
+- Breve análisis del estado del producto, identificando los principales
+problemas de calidad detectados. La información de este análisis debe
+sustentarse con la información incluída den las capturas.
+- Plan de acción en el que se detallen qué problemas concretos se van a
+solventar antes de finalizar el Sprint. El plan de acción tiene que estar
+debidamente justificado, y debe tener en cuenta el tiempo disponible 
+para su ejecucón.
+- Lista de tareas añadidas al sprint de acuerdo al plan de acción.
 
-El informe indicará el estado de la calidad del producto según los
-resultados obtenidos por sonarcloud, y el plan de acción
-correspondiente.
+Se valorará la brevedad y concisión en el informe. Incluir información como
+capturas de pantalla que no sean relevantes o necesarias se valorará negativamente.
 
-Los informes de calidad deberán guardarse en el repositorio del grupo,
-en el directorio y con el nombre de fichero determinados por la [gestion de la configuracion](estructuraRepositorios) . El informe
-debe indicar el autor del mismo (el **responsable**), el *Sprint* en el
-que se realizó, y el número de informe dentro de dicho Sprint (número 1,
-2, etc.).
+Los informes de calidad deberán guardarse en el repositorio gt GitHub del grupo,
+en el directorio y con el nombre de fichero determinados por la 
+[gestion de la configuracion](estructuraRepositorios).
 
 El informe formará parte de la evaluación de la asignatura Calidad y
 Auditoría, correspondiendo a la parte de [calidad de producto](evaluacionCalidad).
 
-A continuación puede observarse un ejemplo de informe de calidad
-(faltaría incluir el número de informe dentro del *Sprint*):
-
-![image](./calidad/EjemploInformeCalidad.png)
 
 ## Análisis de la calidad de proceso
 
