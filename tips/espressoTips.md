@@ -66,14 +66,13 @@ onData(allOf(is(instanceOf(String.class),is("opción"))).inRoot(isPlatformPopup(
     `device.setOrientationLeft();`
 
 -   Comprobar que un Toast se ha mostrado correctamente
-
-    `onView(withText("String del toast")).inRoot(RootMatchers.withDecorView(not(decorView))).check(matches(isDisplayed()));`
-
-    Para obtener el objeto decorView, añadir lo siguiente al método
-    \@Before
-
-    `activityRule.getScenario().onActivity(activity -> decorView = activity.getWindow().getDecorView());`
-
+```
+onView(withText("String del toast")).inRoot(RootMatchers.withDecorView(not(decorView))).check(matches(isDisplayed()));
+```
+Para obtener el objeto decorView, añadir lo siguiente al método \@Before
+```
+activityRule.getScenario().onActivity(activity -> decorView = activity.getWindow().getDecorView());
+```
 -   Cerrar y volver a abrir la aplicación
 ```
 pressBackUnconditionally();
