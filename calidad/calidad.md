@@ -4,7 +4,6 @@
 * [Configuración del servidor](#configuración-del-servidor)
 * [Configuración del cliente](#configuración-del-cliente)
 * [Análisis de la calidad de producto](#análisis-de-la-calidad-de-producto)
-* [Informe de Calidad](#informe-de-calidad)
 * [Análisis de la calidad de proceso](#análisis-de-la-calidad-de-proceso)
 
 ## Introducción
