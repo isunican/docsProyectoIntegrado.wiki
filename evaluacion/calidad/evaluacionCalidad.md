@@ -1,12 +1,10 @@
 # Normas para la Evaluación de Calidad y Auditoría
 
-Algunas tareas realizadas en el proyecto integrado serán evaluadas como
-parte de la asignatura de *Calidad y Auditoría*.
+Algunas tareas realizadas durante el Proyecto Integrado son evaluadas como parte de la asignatura de *Calidad y Auditoría*.
 
 ## Elementos Evaluables
 
-En la siguiente tabla se especifican los elementos del Proyecto integrado que se evaluarán
-como parte de la asignatura Calidad y Auditoría
+En la siguiente tabla se especifican los elementos del Proyecto Integrado que se evaluarán como parte de la asignatura Calidad y Auditoría. Estos elementos se corresponden con un 60% de la nota total de la asignatura. El 40% restante se corresponden con actividades que se realizan fuera del Proyecto Integrado.
 
 | Elemento                                              | Tipo       | Momento         |  % sobre el total de la asignatura |
 |-------------------------------------------------------|:----------:|-----------------|:----------------------------------:|
