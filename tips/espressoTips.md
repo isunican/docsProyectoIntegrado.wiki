@@ -76,8 +76,10 @@ onData(allOf(is(instanceOf(String.class),is("opción"))).inRoot(isPlatformPopup(
 
 -   Cerrar y volver a abrir la aplicación
 
-    `pressBackUnconditionally();` `activityRule.getScenario().close();`
-    `ActivityScenario.launch(MainView.class);`
+    ```
+pressBackUnconditionally(); 
+activityRule.getScenario().close();
+ActivityScenario.launch(MainView.class);
+```
 
-    donde activityRule es el objeto de tipo ActivityScenarioRule creada
-    al inicio del test.
+    donde activityRule es el objeto de tipo ActivityScenarioRule creada al inicio del test.
