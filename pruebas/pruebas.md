@@ -42,6 +42,6 @@ Las clases de prueba correspondientes a pruebas de integración:
 
 Las clases de prueba correspondientes a pruebas de interfaz de usuario:
 
--   Se almacenan en el directorio androidTest.
--   Se denominan \<NombreEscenario\>UITest.java y se almacenan en el
+-   Se almacenan en el directorio `androidTest`.
+-   Se denominan `\<NombreEscenario\>UITest.java` y se almacenan en el
     mismo paquete dónde esté almacenada la vista que lanza el escenario.
