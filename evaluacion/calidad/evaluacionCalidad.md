@@ -3,6 +3,30 @@
 Algunas tareas realizadas en el proyecto integrado serán evaluadas como
 parte de la asignatura de *Calidad y Auditoría*.
 
+## Elementos Evaluables
+
+En la siguiente tabla se especifican los elementos del Proyecto integrado que se evaluarán
+como parte de la asignatura Calidad y Auditoría
+
+| Elemento                                              | Tipo       | Momento         |  % sobre el total de la asignatura |
+|-------------------------------------------------------|:----------:|-----------------|:----------------------------------:|
+| [Informes de calidad](#informes-de-calidad)           | Grupo      | Durante Sprints | 10%                                |
+| [Evaluación SonarCloud](#evaluación-sonarcloud)       | Individual | Durante Sprints | 10%                                |
+| [Realización de checklist](#realización-de-checklist) | Grupo      | Después Sprints | 10%                                |
+| [Realización de auditoría](#realización-de-auditoría) | Grupo      | Después Sprints | 10%                                |
+| [Calidad de la aplicación](#calidad-de-la-aplicación) | Grupo      | Después Sprints | 20%                                |
+
+
+## Informes de Calidad
+
+## Evaluación SonarCloud
+
+## Realización de Checklist 
+
+## Realización de Auditoría 
+
+## Calidad de la Aplicación 
+
 ## Calidad de Producto: Informe de Calidad
 
 Al finalizar el proyecto integrado, cada alumno habrá participado como
