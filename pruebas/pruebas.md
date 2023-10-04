@@ -31,7 +31,7 @@ Los niveles de prueba a aplicar son los siguientes:
 Las clases de prueba correspondientes a pruebas unitarias:
 
 -   Se almacenan en el directorio `test`.
--   Se denominan \<NombreClase\>Test.java donde \<NombreClase\> es el
+-   Se denominan`\<NombreClase\>Test.java` donde `\<NombreClase\>` es el
     nombre de la clase bajo prueba y se definen en el mismo paquete que
     la clase bajo prueba.
 
