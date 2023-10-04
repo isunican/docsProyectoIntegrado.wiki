@@ -178,7 +178,7 @@ Tras la configuración, podremos ejecutar análisis para un único fichero
 o el proyecto completo, mediante el menú contextual del proyecto (botón
 derecho) dentro de las opciones de SonarLint.
 
-## Análisis de la calidad de producto: Informe de Calidad
+## Análisis de la calidad de producto
 
 Durante el proyecto integrado se realizarán 3 *Sprints* en los que se
 desarrollarán varias historias de usuario. En cada Sprint se deberá
