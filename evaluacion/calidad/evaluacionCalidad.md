@@ -10,14 +10,17 @@ como parte de la asignatura Calidad y Auditoría
 
 | Elemento                                              | Tipo       | Momento         |  % sobre el total de la asignatura |
 |-------------------------------------------------------|:----------:|-----------------|:----------------------------------:|
-| [Informes de calidad](#informes-de-calidad)           | Grupo      | Durante Sprints | 10%                                |
+| [Informes de Calidad](#informes-de-calidad)           | Grupo      | Durante Sprints | 10%                                |
 | [Evaluación SonarCloud](#evaluación-sonarcloud)       | Individual | Durante Sprints | 10%                                |
-| [Realización de checklist](#realización-de-checklist) | Grupo      | Después Sprints | 10%                                |
-| [Realización de auditoría](#realización-de-auditoría) | Grupo      | Después Sprints | 10%                                |
-| [Calidad de la aplicación](#calidad-de-la-aplicación) | Grupo      | Después Sprints | 20%                                |
+| [Realización de Checklist](#realización-de-checklist) | Grupo      | Después Sprints | 10%                                |
+| [Realización de Auditoría](#realización-de-auditoría) | Grupo      | Después Sprints | 10%                                |
+| [Calidad de la Aplicación](#calidad-de-la-aplicación) | Grupo      | Después Sprints | 20%                                |
 
 
 ## Informes de Calidad
+
+En cada sprint el grupo realiza un informe de calidad. El objetivo y contenido de dichos informes se describe
+en la sección [[Análisis de la calidad de producto](calidad#análisis-de-la-calidad-de-producto)]
 
 ## Evaluación SonarCloud
 
