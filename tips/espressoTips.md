@@ -31,7 +31,7 @@
 onView(withId(R.id.spinner)).perform(click()); 
 onData(allOf(is(instanceOf(String.class),is("opción"))).perform(click());
 ```
-    Si el Spinner está dentro de un Dialog:
+-   Seleccionar una opción de un spinner que está dentro de un Dialog:
 ```
 onView(withId(R.id.spinner)).perform(click());
 onData(allOf(is(instanceOf(String.class),is("opción"))).inRoot(isPlatformPopup()).perform(click());
