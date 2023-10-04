@@ -185,38 +185,37 @@ realizar un **informe de calidad**.
 
 El objetivo del **informe de calidad** es el de describir los problemas
 principales de calidad de producto que presenta la aplicación, y 
-proporcionar un plan de acción con el que corregir las principales
-incidencias.
+proporcionar un plan de acción con el fin de corregir las principales
+incidencias detectadas.
 
 El **informe de calidad** debe realizarse en algún punto intermedio del
 Sprint, de forma que, en la medida de lo posible, se pueda aplicar
-el plan de acción establecido.
+el plan de acción establecido antes de finalizar el Sprint.
 
 El formato del **informe de calidad** es libre, pero se espera que
 contenga la siguiente información:
 
 - Fecha de realización
-- Capturas de pantalla de SonarCloud
-- Captura de pantalla del burndown chart en el momento de la creación
-del informe.
 - Breve análisis del estado del producto, identificando los principales
 problemas de calidad detectados. La información de este análisis debe
-sustentarse con la información incluída den las capturas.
-- Plan de acción en el que se detallen qué problemas concretos se van a
+sustentarse con capturas de pantalla.
+- Plan de acción en el que se detallen qué incidencias concretas se van a
 solventar antes de finalizar el Sprint. El plan de acción tiene que estar
-debidamente justificado, y debe tener en cuenta el tiempo disponible 
-para su ejecucón.
+debidamente priorizado y justificado, teniendo en cuenta tanto la importancia
+ de las incidencias seleccionadas, como el tiempo disponible para solventarlas. 
+Para ello se recomienda apoyarse en la información suministrada por el Burndown 
+Chart en el momento de realizar el informe.
 - Lista de tareas añadidas al sprint de acuerdo al plan de acción.
 
 Se valorará la brevedad y concisión en el informe. Incluir información como
 capturas de pantalla que no sean relevantes o necesarias se valorará negativamente.
 
-Los informes de calidad deberán guardarse en el repositorio gt GitHub del grupo,
+Los informes de calidad deberán guardarse en el repositorio Github del grupo,
 en el directorio y con el nombre de fichero determinados por la 
 [gestion de la configuracion](estructuraRepositorios).
 
 El informe formará parte de la evaluación de la asignatura Calidad y
-Auditoría, correspondiendo a la parte de [calidad de producto](evaluacionCalidad).
+Auditoría, correspondiendo a la parte de [Calidad de Producto](evaluacionCalidad).
 
 
 ## Análisis de la calidad de proceso
@@ -225,7 +224,7 @@ La forma en la que se ha realizado el producto (el proceso) representa
 otra dimensión de la calidad del software que debe ser analizada. La
 calidad de proceso está relacionada con la forma en la que se ha
 realizado, incluyendo especialmente aspectos metodológicos como la
-realización de diagramas, aplicación de técnicas, etc.
+realización de diagramas, aplicación de técnicas, metodología de desarrollo, etc.
 
 Existe cierta controversia en cuanto a si una buena calidad de proceso
 influye favorablemente en la obtención de una buena calidad de producto.
@@ -252,3 +251,7 @@ etapas:
 -   Auditorías cruzadas. Utilizando la lista de comprobación definida en
     la fase anterior, cada grupo realizará una auditoría del proceso
     seguido por otro grupo distinto.
+
+La creación de las listas de comprobación, y la realización de las auditorías
+cruzadas, forman parte de la evaluación de la asignatura Calidad y
+Auditoría, correspondiendo a la parte de [Calidad de Proceso](evaluacionCalidad).
