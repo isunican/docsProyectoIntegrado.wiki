@@ -30,14 +30,14 @@ Los niveles de prueba a aplicar son los siguientes:
 
 Las clases de prueba correspondientes a pruebas unitarias:
 
--   Se almacenan en el directorio test.
+-   Se almacenan en el directorio `test`.
 -   Se denominan \<NombreClase\>Test.java donde \<NombreClase\> es el
     nombre de la clase bajo prueba y se definen en el mismo paquete que
     la clase bajo prueba.
 
 Las clases de prueba correspondientes a pruebas de integración:
 
--   Se almacenan en el directorio test.
+-   Se almacenan en el directorio `test`.
 -   El nombre de la clase de prueba será `<NombreClase>ITest.java` donde `<NombreClase>` es el nombre de la clase bajo prueba principal (en el sentido que es ella quién usa al resto de clases de la prueba, por ejemplo, si se prueba la interaccción entre una clase de negocio y una clase DAO, la clase principal sería la de negocio, pues serían sus métodos los que se probarían de manera directa). En este caso se definirá en el mismo paquete que la clase de prueba principal
 
 Las clases de prueba correspondientes a pruebas de interfaz de usuario:
