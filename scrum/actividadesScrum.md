@@ -2,7 +2,7 @@
 
 ## Sprint Planning Meeting I
 
-> Fecha y Hora : Al comienzo de cada sprint.
+> **Fecha y Hora:** Al comienzo de cada sprint.
 
 **Descripción de la Actividad**
 
