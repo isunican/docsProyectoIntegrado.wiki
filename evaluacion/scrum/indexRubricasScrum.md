@@ -26,7 +26,7 @@ Para verificar que cada alumno ha estado participando activamente dentro su corr
 
 Destacar también que se velará porque cada miembro del equipo mantenga una actitud de colaboración y respeto con el resto de sus compañeros. **La falta de respeto por parte de un miembro del equipo, durante el desarrollo de una actividad supondrá automáticamente una calificación de cero puntos en todos los elementos evaluables asociados a dicha actividad.**
 
-En el siguiente apartado se listan todos los *elementos evaluables* que se considerarán durante el desarrollo del proyecto integrado en lo concerniente a la asignatura de *Métodos de Desarrollo*, así como su valor en puntos. La suma de los puntos correspondientes a todas las actividades evaluables es de 900. La calificación final del alumno se obtendrá dividiendo los puntos obtenidos por el alumno por 85.5. Es decir, si un alumno obtiene una calificación final de 900 puntos, su calificación en el proyecto integrado será de 10.5. Cada *elemento evaluable* está enlazado con una descripción individual donde se detalla su criterio de evaluación concreto, si su calificación es individual o de grupo y las actividades del proyecto donde se llevará a cabo su evaluación.
+En el siguiente apartado se listan todos los *elementos evaluables* que se considerarán durante el desarrollo del proyecto integrado en lo concerniente a la asignatura de *Métodos de Desarrollo*, así como su valor en puntos. La suma de los puntos correspondientes a todas las actividades evaluables es de 930. La calificación final del alumno se obtendrá dividiendo los puntos obtenidos por el alumno por 90. Es decir, si un alumno obtiene una calificación final de 930 puntos, su calificación en el proyecto integrado será de 10.3. Cada *elemento evaluable* está enlazado con una descripción individual donde se detalla su criterio de evaluación concreto, si su calificación es individual o de grupo y las actividades del proyecto donde se llevará a cabo su evaluación.
 
 ## Elementos Evaluables de Métodos de Desarrollo
 
@@ -50,7 +50,7 @@ En el siguiente apartado se listan todos los *elementos evaluables* que se consi
 | 14 | [Cumplimiento de la Definición de Completado](#cumplimiento-de-la-definición-de-completado) |  60       |
 | 15 | [Satisfacción del Product Owner](#satisfacción-del-product-owner)              |  60       |
 | 16 | [Ejecución de la Retrospectiva](#ejecución-de-la-retrospectiva)               |  30       |
-| 17 | [Resultados de la Retrospectiva](#resultados-de-la-retrospectiva)              |  40       |
+| 17 | [Resultados de la Retrospectiva](#resultados-de-la-retrospectiva)              |  60       |
 | 18 | [Manual de Usuario](#manual-de-usuario)                           |  20       |
 | 19 | [Test sobre Metodologías Ágiles](#test-sobre-metodologías-ágiles)              |  80       |
 
