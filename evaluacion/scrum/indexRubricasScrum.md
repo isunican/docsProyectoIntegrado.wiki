@@ -132,9 +132,9 @@ sean conformes a la indicado por el *Product Owner* y que dichos elementos esté
 7. El *Product Owner* considera adecuado el *valor de negocio* asignado de cada *historia de usuario* o *ticket de cambio*.
 8. La descripción de cada *historia de usuario* o *ticket de cambio* es conforme a lo especificado por el *Product Owner*.
 9. No exista ningún elemento dentro de la descripción de los elementos del *Product Backlog* que sea decisión propia del equipo de trabajo y no hayan sido consensuados con el *Product Owner*.
+10. Los puntos de esfuerzo asociados a cada elemento del *Product Backlog* son coherentes con los valores asignados a otras historias de usuario.
 
-La violación del punto 1 supondrá una calificación de cero puntos en este apartado. La violación del punto 6 impedirá obtener más de la mitad de los puntos asignados a esta actividad. Por cada violación del resto de puntos de la lista de comprobación anterior se disminuirán en 10 los puntos otorgados a cada equipo. Además, si el *Product Owner* considerase que la violación se produce sobre un elemento esencial para
-el desarrollo del producto, y de cuya esencialidad se ha advertido explícitamente al grupo, no se podrán obtener más de la mitad de los puntos asignados a este apartado.
+La violación del punto 1 supondrá una calificación de cero puntos en este apartado. La violación del punto 6 impedirá obtener más de la mitad de los puntos asignados a esta actividad. Por cada violación del resto de puntos, a excepción del 10, se disminuirán en 10 los puntos otorgados a cada equipo. Además, si el *Product Owner* considerase que la violación se produce sobre un elemento esencial para el desarrollo del producto, y de cuya esencialidad se ha advertido explícitamente al grupo, no se podrán obtener más de la mitad de los puntos asignados a este apartado. Las violaciones del punto 10 supondrán una penalización de 5 puntos, no pudiéndose acumular más de 15 puntos de penalización por este concepto. 
 
 ### Especificación de las Historias de Usuario
 
@@ -142,52 +142,30 @@ el desarrollo del producto, y de cuya esencialidad se ha advertido explícitamen
 | -------------- | ----------- |
 | Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) |
 
-En este apartado se evaluará que las historias de usuario existentes dentro del *Product Backlog* estén especificadas de manera correcta. Para no tener que evaluar el *Product Backlog* completo, que sería una tarea excesiva, se utilizarán para esta evaluación las *historias de usuario* seleccionadas para ser desarrolladas en un *sprint* durante los [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) y las *historias de usuario* que se incorporen como nuevas al *Product Backlog* como resultado de un [Product Backlog Refinement](actividadesScrum#product-backlog-refinement).
+En este apartado se evaluará que las historias de usuario existentes dentro del *Product Backlog* estén especificadas de manera correcta. Para no tener que evaluar el *Product Backlog* completo, que sería una tarea excesiva, se utilizarán para esta evaluación las *historias de usuario* seleccionadas para ser desarrolladas en un *sprint* durante los [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) y las *historias de usuario* nuevas que se incorporen al *Product Backlog* como resultado de un [Product Backlog Refinement](actividadesScrum#product-backlog-refinement).
 
-La corrección de las *historias de usuario* se verificará tanto a nivel sintáctico como a nivel semántico. A *nivel sintáctico* se verificará que cada historia de usuario contenga los elementos que deba contener y
-que estos elementos estén en el formato correcto. A *nivel semántico* se comprobará que el valor de esos elementos tenga sentido dentro del proyecto que se está desarrollando.
+La corrección de las *historias de usuario* se verificará tanto a nivel sintáctico como a nivel semántico. A *nivel sintáctico* se verificará que cada historia de usuario contenga los elementos que deba contener y que estos elementos estén en el formato correcto. A *nivel semántico* se comprobará que esos elementos tengan sentido dentro del proyecto que se está desarrollando.
 
-Para la verificación de los aspectos sintácticos se comprobará que:
+Para la verificación de los aspectos sintácticos se verificará que:
 
-1.  Cada historia de usuario tiene un nombre.
-2.  El nombre de cada historia de usuario comienza por un verbo.
-3.  Cada historia de usuario tiene asignada una descripción.
-4.  La descripción de cada historia de usuario sigue el formato *Yo,
-    como \<rol\>, quiero \<requisito\> de manera que \<objetivo\>*.
-5.  Cada historia de usuario tiene asignado su *bussines value*.
-6.  Cada historia de usuario tiene estimado su esfuerzo en puntos.
+1.  Cada historia de usuario tenga un nombre.
+2.  El nombre de cada historia de usuario comience por un verbo.
+3.  Cada historia de usuario tenga asignada una descripción.
+4.  La descripción de cada historia de usuario sigue el formato *Yo, como \<rol\>, quiero \<requisito\> de manera que \<objetivo\>*.
 
 Para la verificación de los *aspectos semánticos* se comprobará que:
 
-1.  El nombre de cada historia de usuario es coherente con su
-    descripción.
-2.  El nombre de cada historia de usuario describe adecuadamente su
-    comportamiento.
-3.  Cada historia de usuario describe una funcionalidad atómica de la
-    aplicación, es decir, no se puede descomponer con facilidad en
-    historias de usuario de menor tamaño.
-4.  Cada historia de usuario no contiene dependencias innecesarias con
-    otras historias de usuario.
-5.  Los puntos de esfuerzo asociados a cada historia de usuario son
-    coherentes con la escala establecida y con los valores asignados a
-    otras historias de usuario.
-6.  La descripción de cada historia de usuario es breve y concisa.
-7.  La descripción de cada historia de usuario no es compleja de
-    entender.
-8.  El rol de cada historia de usuario está correctamente
-    identificado.
-9.  El objetivo de la descripción de cada historia de usuario no es
-    una simple consecuencia de su acción.
-10. El objetivo de la descripción representa con claridad qué espera
-    obtener el usuario al ejecutar dicha acción.
-11. Los *mock-ups*, bocetos o diagramas de cualquier clase generados
-    durante la negociación de una historia de usuario con el *Product
-    Owner* se hayan añadido como elementos adjunto a la tarjeta de la
-    correspondiente historia de usuario.
+1.  El nombre de cada historia de usuario es coherente con su descripción.
+2.  El nombre de cada historia de usuario describe adecuadamente su comportamiento.
+3.  Cada historia de usuario describe una funcionalidad atómica de la aplicación, es decir, que la historia de usuario no se pueda descomponer con facilidad en historias de usuario de menor tamaño.
+4.  Cada historia de usuario no contiene dependencias innecesarias con otras historias de usuario.
+5.  El rol de cada historia de usuario está correctamente identificado.
+6.  La descripción de cada historia de usuario es breve, concisa y sencilla de entender.
+9.  El objetivo de la descripción de cada historia de usuario no es una simple consecuencia de su acción.
+10. El objetivo de la descripción representa con claridad qué espera obtener el usuario al ejecutar dicha acción.
+11. Los *mock-ups*, bocetos o diagramas de cualquier clase generados durante la negociación de una historia de usuario con el *Product Owner* se hayan añadido como elementos adjunto a la tarjeta de la correspondiente historia de usuario.
 
-Para poder obtener al menos la mitad de los puntos de este elemento, no
-debe existir ningún error de tipo sintáctico en las historias de usuario
-evaluadas y menos de un error semántico por cada historia de usuario.
+Para poder obtener al menos la mitad de los puntos de este elemento, no debe existir ningún error de tipo sintáctico en las historias de usuario evaluadas y menos de un error semántico por cada historia de usuario.
 
 > :ledger: **NOTA** <br /> Se valorará positivamente que cada historia de usuario tenga asignado su
 valor para el [modelo de Kano](https://www.scrumdesk.com/how-to-kano-model-helps-in-agile-product-backlog-prioritization/).
@@ -198,22 +176,20 @@ valor para el [modelo de Kano](https://www.scrumdesk.com/how-to-kano-model-helps
 | -------------- | ----------- |
 | Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) |
 
-En este apartado se valorará la completitud de los criterios de confirmación especificados durante la negociación de las historias de usuario dentro de la actividad de [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i). Más concretamente, se verificará que:
+En este apartado se valorará la completitud de los criterios de confirmación especificados como resultado de la negociación de las historias de usuario con el *Product Owner* dentro de la actividad de [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i). Más concretamente, se verificará que:
 
-1.  El *Product Owner* no echa en falta ningún criterio de confirmación para los elementos del *Product Backlog* que hayan sido negociados para su inclusión en un determinado *sprint*.
-2.  Exista un criterio de confirmación para el caso de éxito consensuado con el *Product Owner*.
-3.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar las posible entradas de datos no válidos.
-4.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar posibles pérdidas de conexión a red.
-5.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso servicio de datos.
-6.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso a los sistemas de persistencia de datos.
-7.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar resultados de operaciones que puedan considerarse anómalos, como filtrados de elementos que retornen listas vacías.
-8.  Existan criterios de confirmación consensuados con el *Product Owner* para tratar situaciones que puedan considerarse anómalas, como la ausencia de fecha en ciertos elementos de una colección a la hora de ordenar dicha colección por fecha.
+1.  El *Product Owner* no echa en falta ningún criterio de confirmación para los elementos del *Product Backlog* que hayan sido negociados.
+2.  Existe un criterio de confirmación para el caso de éxito consensuado con el *Product Owner*.
+3.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar las posible entradas de datos no válidos.
+4.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles pérdidas de conexión a red.
+5.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso servicio de datos.
+6.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso a los sistemas de persistencia de datos.
+7.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar resultados de operaciones que puedan considerarse anómalos, como filtrados de elementos que retornen listas vacías.
+8.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar situaciones que puedan considerarse anómalas, como la ausencia de fecha en ciertos elementos de una colección a la hora de ordenar dicha colección por fecha.
 
+Para poder obtener al menos la mitad de los puntos de este apartado, no se deberá violar ninguno de los seis primeros puntos. Se considera importante aclarar que cualquier criterio de confirmación no consensuado con el *Product Owner* se considerará como no especificado. 
 
-Para poder obtener al menos la mitad de los puntos de este apartado, no se deberá violar ninguno de los seis primeros puntos. Se considera importante aclarar que cualquier criterio de confirmación no consensuado
-con el *Product Owner* se considerará como no especificado. Es decir, es lo mismo que si no estuviese.
-
-> :ledger: **NOTA** <br /> Qué se considera exactamente una entrada inválida debe estar especificado en algún sitio dentro de la tarjeta de la *historia de usuario*. Puede estar bien dentro del propio criterio de confirmación obien como una nota adjunta.
+> :ledger: **NOTA** <br /> Qué se considera exactamente una entrada inválida debe estar especificado en algún sitio dentro de la tarjeta de la *historia de usuario*. Puede estar bien dentro del propio criterio de confirmación o bien como una nota adjunta.
 
 ### Especificación de los Tickets de Cambio
 
@@ -221,47 +197,25 @@ con el *Product Owner* se considerará como no especificado. Es decir, es lo mis
 | -------------- | ----------- |
 | Común al grupo | [Product Review](actividadesScrum#product-review) |
 
-En este apartado se evaluará que los *tickets de cambio* que se
-incorporen al *Product Backlog* tras una *Product Review* estén
-correctamente especificados. La corrección de las *tickets de cambio* se
-verificará tanto a nivel sintáctico como a nivel semántico. A *nivel
-sintáctico* se verificará que cada *ticket de cambio* contenga los
-elementos que deba contener y que estos elementos estén en el formato
-correcto. A *nivel semántico* se comprobará que el valor de esos
-elementos tenga sentido dentro del proyecto que se está desarrollando.
+En este apartado se evaluará que los *tickets de cambio* que se incorporen al *Product Backlog* tras una *Product Review* estén correctamente especificados. La corrección de las *tickets de cambio* se
+verificará tanto a nivel sintáctico como a nivel semántico. A *nivel sintáctico* se verificará que cada *ticket de cambio* contenga los elementos que deba contener y que estos elementos estén en el formato correcto. A *nivel semántico* se comprobará que esos elementos tengan sentido dentro del proyecto en el que están ubicados.
 
 Para la verificación de los aspectos sintácticos se comprobará que:
 
 1.  Cada ticket de cambio tiene un nombre.
 2.  Cada ticket de cambio tiene asignada una descripción.
-3.  La descripción de cada ticket de cambio describe en sus primeros
-    párrafos el problema concreto a resolver.
-4.  La descripción de cada ticket de cambio describe tras el problema
-    a resolver la solución a adoptar, en un párrafo o párrafos
-    separados.
-5.  Cada ticket de cambio tiene asignado su *bussines value*.
-6.  Cada ticket de cambio tiene estimado su esfuerzo en puntos.
+3.  La descripción de cada ticket de cambio describe en sus primeros párrafos el problema concreto a resolver.
+4.  La descripción de cada ticket de cambio describe tras el problema a resolver, y en un párrafo separado, la solución a adoptar.
 
 Para la verificación de los *aspectos semánticos* se comprobará que:
 
-1.  El nombre de cada ticket de cambio es coherente con su
-    descripción.
-2.  El nombre de cada ticket de cambio describe adecuadamente su
-    contenido.
+1.  El nombre de cada ticket de cambio es coherente con su descripción.
+2.  El nombre de cada ticket de cambio describe adecuadamente su contenido.
 3.  El nombre de cada ticket de cambio es breve.
-4.  Cada ticket de cambio describe una modificación atómica que no se
-    puede descomponer con facilidad en tickets de menor tamaño.
-5.  Los puntos de esfuerzo asociados a cada ticket de cambio son
-    coherentes con la escala establecida y con los valores asignados a
-    otras elementos del *Product Backlog*.
-6.  La descripción de cada ticket de cambio es breve, concisa y
-    precisa.
-7.  La descripción de cada ticket de cambio no es compleja de
-    entender.
+4.  Cada ticket de cambio describe una modificación atómica que no se puede descomponer con facilidad en tickets de menor tamaño.
+5.  La descripción del problema a resolver y de la solución a adoptar es breve, concisa, precisa y fácil de entender. 
 
-Para poder obtener al menos la mitad de los puntos de este elemento, no
-debe existir ningún error de tipo sintáctico en los *tickets de cambio*
-evaluados y menos de un error semántico por cada *ticket de cambio*.
+Para poder obtener al menos la mitad de los puntos de este elemento, no debe existir ningún error de tipo sintáctico en los *tickets de cambio* y menos de un error semántico por cada *ticket de cambio*.
 
 ### Creación del Sprint Backlog
 
@@ -269,23 +223,13 @@ evaluados y menos de un error semántico por cada *ticket de cambio*.
 | -------------- | ----------- |
 | Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) |
 
-En este ítem se valorará que la selección de elementos del *Product
-Backlog* para ser desarrollados dentro de un *sprint* concreto se haya
-realizado de manera correcta. Para verificar la corrección de esta
-selección, se verificarán los siguientes elementos:
+En este ítem se valorará que la selección de elementos del *Product Backlog* para ser desarrollados dentro de un *sprint* concreto se haya realizado de manera correcta. Para ello, se verificarán los siguientes elementos:
 
-1.  La selección realizada cuenta con la aprobación y conformidad del
-    *Product Owner*.
-2.  La suma de los valores de esfuerzo de los elementos del *Product
-    Backlog* seleccionados se ajusta de manera adecuada a la
-    [velocidad de equipo](calculoCargaTrabajo).
-3.  No existe una selección alternativa de elementos del *Product
-    Backlog* que, ajustándose a la velocidad del equipo, permita
-    obtener un mayor *bussines value* para el producto.
+1.  La selección realizada cuenta con la aprobación y conformidad del *Product Owner*.
+2.  La suma de los valores de esfuerzo de los elementos del *Product Backlog* seleccionados se ajusta de manera adecuada a la [velocidad de equipo](calculoCargaTrabajo##cálculo-de-la-velocidad-de-equipo).
+3.  No existe una selección alternativa de elementos del *Product Backlog* que, ajustándose a la velocidad del equipo, permita obtener un mayor *bussines value* para el producto.
 
-El incumplimiento de uno de los dos primeros puntos, o el incumplimiento
-de manera obvia del tercer punto, supondrá una calificación de cero
-puntos en este apartado.
+El incumplimiento de uno de los dos primeros puntos, o el incumplimiento de manera obvia del tercer punto, supondrá una calificación de cero puntos en este apartado.
 
 ### Planificación de Tareas
 
@@ -293,88 +237,42 @@ puntos en este apartado.
 | -------------- | ----------- |
 | Común al grupo | [Sprint Planning Meeting II](actividadesScrum#sprint-planning-meeting-ii) |
 
-En este apartado se evaluará la corrección de la descomposición de
-tareas creada para desarrollar cada elemento del *Product Backlog*
-seleccionado. Para ello, se verificarán que:
+En este apartado se evaluará la corrección de la descomposición en tareas creada para desarrollar cada elemento del *Product Backlog* seleccionado. Para ello, se verificará que:
 
-1.  cada descomposición de un elemento del *Product Backlog* sea
-    correcta;
-2.  las tareas creadas en cada descomposición estén correctamente
-    especificadas;
-3.  la carga de trabajo asignada a cada miembro del equipo de trabajo
-    está equilibrada con respecto a sus compañeros;
-4.  la asignación de tareas permita un ritmo de trabajo constante y
-    sostenible para cada miembro del equipo a lo largo del *sprint*.
+1.  Cada descomposición de un elemento del *Product Backlog* en tareas es correcta;
+2.  Las tareas creadas en cada descomposición estén correctamente especificadas;
+3.  La carga de trabajo asignada a cada miembro del equipo de trabajo está equilibrada con respecto a sus compañeros;
+4.  La asignación de tareas permita un ritmo de trabajo constante y sostenible para cada miembro del equipo a lo largo del *sprint*.
 
-Para evaluar la *corrección de la descomposición en tareas* realizada se
-verificará que:
+Para evaluar la *corrección de la descomposición en tareas* realizada se verificará que:
 
-- [ ] Cada elemento de la [definición de completado](definicionCompletado) tiene al menos
-    una tarea que implica su ejecución.
-- [ ] Ninguna tarea pueda ser descompuesta fácilmente en subtareas
-    independientes.
+- [ ] Cada elemento de la [definición de completado](definicionCompletado) tiene al menos una tarea relacionada.
+- [ ] Ninguna tarea puede ser descompuesta fácilmente en subtareas independientes.
 
-Para evaluar la *corrección sintáctica* de las tareas creadas se
-verificará que:
+Para evaluar la correcta especificación de las tareas creadas se verificará que:
 
 - [ ] Cada tarea tiene un nombre.
-- [ ] Cada tarea tiene especificado una estimación de su esfuerzo en
-    horas.
+- [ ] Cada tarea tiene especificado una estimación de su esfuerzo en horas.
 - [ ] Cada tarea está asignada a un miembro del equipo.
-- [ ] Cada tarea tiene asociada una breve descripción que especifica
-    tanto el objetivo de la tarea como toda aquella información que se
-    considere relevante para la realización de la misma. Una excepción
-    a este punto son las tareas repetitivas y bien conocidas.
-
-Para evaluar la *corrección semántica* de las tareas creadas se
-verificará que:
-
+- [ ] Cada tarea no trivial tiene asociada una breve descripción que especifica tanto el objetivo de la tarea como toda aquella información que se considere relevante para la realización de la misma. 
 - [ ] El nombre de cada tarea es significativo.
-- [ ] La descripción de cada tarea es correcta desde un punto de vista
-    técnico.
-- [ ] La descripción de la tarea permite entender con facilidad su
-    objetivo, los pasos a realizar y los resultados a generar.
+- [ ] La descripción de cada tarea es correcta desde un punto de vista técnico.
+- [ ] La descripción de la tarea permite entender con facilidad su objetivo, los pasos a realizar y los resultados a generar.
 
-Para evaluar el *equilibrio de la carga de trabajo* se verificará que,
-dentro del *sprint* que se esté evaluando, la carga de trabajo de cada
-miembro del equipo sea similar a la de sus compañeros en proporción de
-lo que le corresponda en función de las [normas para calcular cargas de trabajo](calculoCargaTrabajo). Es decir, si hay miembros del equipo con una capacidad
-máxima de 36 horas de trabajo cada uno, y tareas asignadas a cada uno
-con un valor total en torno a las 30 horas de trabajo, lo que
-representaría aproximadamente un 80% de la capacidad total de trabajo de
-estos miembros, entonces un miembro con 16 horas como capacidad máxima
-de trabajo debería tener asociadas en ese *sprint* tareas por valor
-total de aproximadamente 13 horas de trabajo, lo que representaría
-alrededor del 80% de la capacidad máxima de trabajo de esta persona.
+Para evaluar el *equilibrio de la carga de trabajo* se verificará que, dentro del *sprint* que se esté evaluando, la carga de trabajo de cada miembro del equipo sea similar a la de sus compañeros en proporción de lo que le corresponda en función de las [normas para calcular cargas de trabajo](#cómo-calcular-la-carga-de-trabajo-de-cada-alumno-en-un-sprint). Es decir, si hay miembros del equipo con una capacidad máxima de 36 horas de trabajo cada uno, y tareas asignadas a cada uno
+con un valor total en torno a las 30 horas de trabajo, lo que representaría aproximadamente un 80% de la capacidad total de trabajo de estos miembros, entonces un miembro con 16 horas como capacidad máxima de trabajo debería tener asociadas en ese *sprint* tareas por valor total de aproximadamente 13 horas de trabajo, lo que representaría alrededor del 80% de la capacidad máxima de trabajo de esa persona.
 
-Por último, para evaluar que la *asignación de tareas permita un ritmo
-de trabajo constante y sostenible* se verificará que miembros del equipo
-puedan trabajar en paralelo sin mayores problemas. Para ello, se
-comprobará principalmente que no existan miembros del equipo trabajo que
-estén ociosos en determinadas fases del desarrollo del *sprint*. Un
-*trabajador temporalmente ocioso* sería alguien no tenga apenas tareas
-que realizar en la segunda semana de un *sprint*.
+Por último, para evaluar que la *asignación de tareas permita un ritmo de trabajo constante y sostenible* se verificará que miembros del equipo puedan trabajar en paralelo sin mayores problemas. Para ello, se comprobará principalmente que no existan miembros del equipo trabajo que estén ociosos en determinadas fases del desarrollo del *sprint*. Un *trabajador temporalmente ocioso* sería alguien no tenga apenas tareas que realizar en la segunda semana de un *sprint*.
 
-Cada violación del punto a, se penalizará con 1/2 de asignados a este
-elemento evaluable. Si el punto b se viola un número de veces igual o
-superior al número de elementos del *Product Backlog* seleccionado, la
-calificación de este apartado será inferior a la mitad de los puntos que
-tenga asignados.
+Cada violación del punto a, se penalizará con 1/2 de los puntos asignados a este elemento evaluable. Si el punto b se viola dos o más veces por tarea descompuesta, se penalizará con 1/2 de los puntos asignados a este elemento evaluable.
 
-La violación en cualquiera de los puntos c a e supondrá una supondrá una
-penalización de la mitad de los puntos asignados a este elemento
-evaluable. La violación del punto f una supondrá una penalización de un
-cuarto de los puntos asignados a este elemento evaluable.
+La violación en cualquiera de los puntos c a e supondrá una supondrá una penalización de 1/2 de los puntos asignados a este elemento evaluable. Cada violación del punto f una supondrá una penalización de un 5 puntos.
 
-La violación de los puntos g a i sólo podrá suponer una pérdida de
-puntos superior a la mitad de los puntos asignados a este elemento
-cuando se perciba una manifiesta dejadez en la redacción de las
-descripciones y en la asignación de los nombres.
+Cada violación de los puntos g a i  supondrá una penalización de 5 puntos y sólo podrá suponer una pérdida de puntos superior a la mitad de los puntos asignados a este elemento cuando se perciba una manifiesta dejadez en la redacción de las descripciones y en la asignación de los nombres.
 
-La violación del punto 3 supondrá una penalización de aproximadamente
-1/3 de los puntos asignados a este elemento evaluable. Finalmente, cada
-violación del punto 4 supondrá una penalización de aproximadamente 1/4
-de los puntos asignados a este elemento evaluable.
+La violación del punto 3 supondrá una penalización de aproximadamente 10 de los puntos asignados a este elemento evaluable. 
+
+Finalmente, cada violación del punto 4 supondrá una penalización de aproximadamente 10 de los puntos asignados a este elemento evaluable.
 
 ### Ejecución del Planning Poker
 
@@ -382,43 +280,23 @@ de los puntos asignados a este elemento evaluable.
 | -------------- | ----------- |
 | Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) |
 
-En este apartado se evaluará que cada *Scrum Team* sea capaz de ejecutar
-un *Planning Poker* con corrección. Para ello, se verificará el grado de
-cumplimiento de los siguientes elementos:
+En este apartado se evaluará que cada *Scrum Team* sea capaz de ejecutar un *Planning Poker* con corrección. Para ello, se verificará que:
 
-1.  Cada miembro equipo tiene una *baraja de cartas para planning
-    poker*.
+1.  Cada miembro equipo tiene una *baraja de cartas para planning poker*.
 2.  La sesión de *Planning Poker* está moderada.
-3.  Las barajas utilizadas por los diferentes miembros del *Scrum
-    Team* son homogéneas.
-4.  El escenario utilizado para la ejecución del *Planning Poker*
-    facilita la ejecución de la actividad.
-5.  En caso de votaciones dispares, el *Scrum Team* procede siempre a
-    debatir las estimaciones dispares.
-6.  Los debates de las estimaciones dispares siempre incluyen al menos
-    un representante de las opciones más dispares. Por ejemplo, en el
-    caso de estimaciones con valor 2, 5, 5, 5 y 8, deberán intervenir,
-    al menos, los responsables de las estimaciones con valor 2 y 8.
-7.  Se vuelva a votar de nuevo siempre que se debatan estimaciones.
-8.  Todas las intervenciones se hacen previa concesión del turno de
-    palabra por parte del moderador, sin interrumpir a otros
-    compañeros.
-9.  Las justificaciones de cada estimación no hacen referencia a
-    intervenciones de otros miembros.
-10. La moderación de la sesión es adecuada.
-11. Todas las intervenciones de los miembros del *Scrum Team* tratarán
-    de ser breves y precisas.
-12. Los diferentes miembros del equipo mantiene una actitud
-    negociadora y no se enrocan en opiniones particulares.
+3.  Las barajas utilizadas por los diferentes miembros del *Scrum Team* son homogéneas.
+4.  El escenario utilizado para la ejecución del *Planning Poker* facilita la ejecución de la actividad.
+5.  El moderador describe el elemento a estimar antes de cada votación y da un turno para realizar preguntas antes de comenzar la votación.
+6.  En caso de votaciones dispares, el *Scrum Team* procede siempre a debatir las estimaciones dispares.
+7.  Los debates de las estimaciones dispares siempre incluyen al menos un representante de las opciones más dispares. Por ejemplo, en el caso de estimaciones con valor 2, 5, 5, 5 y 8, deberán intervenir, al menos, los responsables de las estimaciones con valor 2 y 8.
+8.  Se vuelva a votar de nuevo siempre que se debatan estimaciones.
+9.  Todas las intervenciones se hacen previa concesión del turno de palabra por parte del moderador, sin interrumpir a otros compañeros.
+10. Las justificaciones de cada estimación no hacen referencia a intervenciones de otros miembros.
+11. Todas las intervenciones de los miembros del *Scrum Team* tratarán de ser breves y precisas.
+12. Los diferentes miembros del equipo mantiene una actitud negociadora y no se enrocan en opiniones particulares.
 
-El incumplimiento de los puntos 1 ó 2 supondrá una calificación de cero
-puntos en este apartado. Los incumplimientos de los puntos 3 ó 4
-supondrán una penalización de 2/3 de los puntos asignados a este
-apartado. Cada violación de los puntos 5, 6 ó 7 se penalizarán con 1/3
-de los puntos asignados a este apartado. Cada violación de los puntos 8
-ó 9 se penalizarán con 1/4 de los puntos asignados a este apartado.
-Finalmente, las penalizaciones asociadas a los puntos 10, 11 y 12 no
-podrán suponer más de la mitad de los puntos asignados a este apartado.
+El incumplimiento de los puntos 1 ó 2  supondrá una calificación de cero puntos en este apartado. Los incumplimientos de los puntos 3 ó 4 supondrán una penalización de 2/3 de los puntos asignados a este
+apartado. Cada violación de los puntos 5, 6, 7 u 8 se penalizarán con 1/3 de los puntos asignados a este apartado. Cada violación del punto 9 se penalizarán con 10 puntos, y cada violación de los puntos 10, 11 y 12 se penalizará con 5 puntos. Además, las penalizaciones asociadas a los puntos 10, 11 y 12 no podrán suponer más de la mitad de los puntos asignados a este apartado.
 
 ### Ejecución de los Daily Scrum Meeting
 
