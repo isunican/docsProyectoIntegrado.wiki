@@ -2,124 +2,65 @@
 
 ## Sprint Planning Meeting I
 
-> **Fecha y Hora** : Primer lunes de cada *sprint*, de 15:00 a 15:30.
+> Fecha y Hora : Al comienzo de cada sprint.
 
 **Descripción de la Actividad**
 
-Al inicio de cada *sprint*, cada *Scrum Team* realizará, con la
-colaboración de su respectivo *Product Owner*, la selección de los
-elementos del *Product Backlog* a desarrollar en ese *sprint*. Esta
-selección deberá ser aquella que, ajustándose a la *velocidad de
-equipo*, aporte mayor valor al nuevo producto generado, es decir, posean
-un mayor *business value*.
+Al inicio de cada *sprint*, cada *Scrum Team* realizará, con la colaboración de su respectivo *Product Owner*, la selección de los elementos del *Product Backlog* a desarrollar en ese *sprint*. Esta selección deberá ser aquella que, ajustándose a la [*velocidad de equipo*](calculoCargaTrabajo#cálculo-de-la-velocidad-de-equipo), aporte mayor valor al nuevo producto generado, es decir, posean un mayor *business value*.
 
-Una vez realizada la selección de elementos que conformarán el *Sprint
-Backlog*, el *Scrum Team* deberá conversar con el *Product Owner* para
-saber con todo detalle cómo han de desarrollar cada uno de los elementos
-seleccionados. Para que el desarrollo de los *sprints* sea sostenible,
-la metodología *Scrum* no permite ni modificar el contenido del *Sprint
-Backlog* durante el desarrollo de un sprint, ni que sus elementos se
-renegocien. Por tanto, en esta actividad deben quedar perfectamente
-definidos todos los elementos que sean necesarios para un correcto
-desarrollo de los elementos seleccionados.
+Una vez realizada la selección de elementos que conformarán el *Sprint Backlog*, el *Scrum Team* deberá conversar con el *Product Owner* para saber con todo detalle cómo han de desarrollar cada uno de los elementos seleccionados. Para que el desarrollo de los *sprints* sea sostenible, la metodología *Scrum* no permite ni modificar el contenido del *Sprint Backlog* durante el desarrollo de un sprint, ni que sus elementos se renegocien. Por tanto, en esta actividad deben quedar perfectamente definidos todos los elementos que sean necesarios para un correcto desarrollo durante el *sprint* de los elementos seleccionados.
 
-> :warning: **ADVERTENCIA** <br/> Se recomienda prestar especial atención en esta actividad a la
-definición y [completitud de los tests de aceptación](indexRubricasScrum#completitud-de-los-test-de-aceptación)
-de cada una de las historias de usuario seleccionadas. Estos *tests*
-deben incluir escenarios tanto de éxito como alternativos y
-excepcionales.
-
+> :warning: **ADVERTENCIA** <br/> Se recomienda prestar especial atención en esta actividad a la definición y [completitud de los tests de aceptación](indexRubricasScrum#completitud-de-los-test-de-aceptación) de cada una de las historias de usuario seleccionadas. Estos *tests* deben incluir escenarios tanto de éxito como alternativos y excepcionales.
 
 **Elementos a Entregar**
 
-Como resultado de esta actividad cada equipo deberá producir un *Sprint
-Backlog* para el desarrollo del correspondiente sprint. Dicho *Sprint
-Backlog* tendrá que estar en la herramienta *ScrumDesk* y listo para su
-evaluación a las 23:59 horas del día siguiente al que se realice la
-actividad. Las historias de usuario incluidas en ese *Sprint Backlog*
-deben estar completamente especificadas, incluyendo obligatoriamente
-todos los tests de aceptación que sean necesarios; y toda la información
-recogida durante la negociación con el *Product Owner* y que se
-considere relevante, como, por ejemplo, los *mock-ups* creados durante
-dicha negociación.
+Como resultado de esta actividad cada equipo deberá producir un *Sprint Backlog* para el desarrollo del correspondiente sprint. Dicho *Sprint Backlog* tendrá que estar en la herramienta *ScrumDesk* y listo para su evaluación a las 23:59 horas del día siguiente al que se realice la actividad. Las historias de usuario incluidas en ese *Sprint Backlog* deben estar completamente especificadas, incluyendo todos los tests de aceptación que sean necesarios y toda la información recogida durante la negociación con el *Product Owner* que se considere relevante, como, por ejemplo, los *mock-ups* que puedan haberse creado.
 
 **Procedimiento de Evaluación**
 
 Dentro de esta actividad se evaluarán y calificarán los siguientes
 ítems:
 
--   [Relación con el Product
-    Owner](indexRubricasScrum#relación-con-el-product-owner).
--   [Capacidad de
-    Planificación](indexRubricasScrum#capacidad-de-planificación).
--   [Ortografía, Gramática y
-    Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
--   [Conformidad del Product
-    Backlog](indexRubricasScrum#conformidad-del-product-backlog).
--   [Especificación de las Historias de
-    Usuario](indexRubricasScrum#especificación-de-las-historias-de-usuario).
--   [Completitud de los Tests de
-    Aceptación](indexRubricasScrum#completitud-de-los-test-de-aceptación).
--   [Creación del Sprint
-    Backlog](indexRubricasScrum#creación-del-sprint-backlog).
+-   [Relación con el Product Owner](indexRubricasScrum#relación-con-el-product-owner).
+-   [Capacidad de Planificación](indexRubricasScrum#capacidad-de-planificación).
+-   [Ortografía, Gramática y Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
+-   [Conformidad del Product Backlog](indexRubricasScrum#conformidad-del-product-backlog).
+-   [Especificación de las Historias de Usuario](indexRubricasScrum#especificación-de-las-historias-de-usuario).
+-   [Completitud de los Tests de Aceptación](indexRubricasScrum#completitud-de-los-test-de-aceptación).
+-   [Creación del Sprint Backlog](indexRubricasScrum#creación-del-sprint-backlog).
 
-> :warning: **ADVERTENCIA** <br/> Si un *Scrum Team* no realizara esta actividad, no tendría material para
-poder continuar desarrollando el *sprint*. Por tanto, la no realización
-de esta actividad implica que el equipo completo obtendría una
-calificación de 0 puntos en todos los elementos evaluables asociados a
-ese *sprint*.
+> :warning: **ADVERTENCIA** <br/> Si un *Scrum Team* no realizara esta actividad, no tendría material para poder continuar desarrollando el *sprint*. Por tanto, la no realización de esta actividad implica que el equipo completo obtendría una calificación de 0 puntos en todos los elementos evaluables asociados a ese *sprint*.
 
 ## Sprint Planning Meeting II
 
-> **Fecha y Hora**: Primer lunes de cada *sprint*, tras el *Sprint Planning Meeting I*.
+> **Fecha y Hora**:  Al comienzo de cada sprint, tras el *Sprint Planning Meeting I*.
 
 **Descripción de la Actividad**
 
-Una vez definido el *Sprint Backlog*, cada equipo descompondrá los
-elementos seleccionados para su desarrollo en ese *sprint* en tareas.
-Por cada elemento a desarrollar, se deberán incluir todas las tareas
-necesarias para que se pueda alcanzar la [definición de
-completado](definicionCompletado). A continuación, se estimará el
-esfuerzo de cada tarea en horas utilizando la técnica de *Planning
-Poker*. Finalmente, se distribuirán las tareas entre los diferentes
-miembros del *Scrum Team* de manera que se satisfagan las restricciones
-impuestas por el proyecto integrado; se equilibren las cargas de trabajo
-de cada miembro del equipo; y se facilite el trabajo concurrente y la
-productividad durante el desarrollo del *sprint*.
+Una vez definido el *Sprint Backlog*, cada equipo descompondrá los elementos seleccionados en tareas. Por cada elemento a desarrollar, se deberán incluir todas las tareas necesarias para que se pueda alcanzar la [definición de completado](definicionCompletado). A continuación, se estimará el esfuerzo de cada tarea en horas utilizando la técnica de *Planning Poker*. Finalmente, se distribuirán las tareas entre los diferentes miembros del *Scrum Team* de manera que se satisfagan las restricciones
+impuestas por el proyecto integrado, se equilibren las cargas de trabajo de cada miembro del equipo y se facilite el trabajo concurrente y la productividad durante el desarrollo del *sprint*.
 
 > :warning: **ADVERTENCIA** <br/> La estimación de las tareas en horas debe realizarse utilizando la
-escala discreta de espacio creciente \[0, 0.5, 1, 2, 3, 5, 8, 13, 20,
-50, 100\].
+escala discreta de espacio creciente \[0, 0.5, 1, 2, 3, 5, 8, 13, 20, 50, 100\].
 
 **Elementos a Entregar**
 
-Como resultado de esta actividad cada equipo deberá producir un conjunto
-de tareas a realizar, las cuales constituirán la planificación del
-*sprint*. Dicho descomposición en tareas tendrá que estar incluida en la
-herramienta *ScrumDesk* y lista para su evaluación a las 23:59 horas del
-día siguiente al de la realización de la actividad.
+Como resultado de esta actividad cada equipo deberá producir un conjunto de tareas a realizar, las cuales constituirán la planificación del *sprint*. Dicho descomposición en tareas tendrá que estar incluida en la herramienta *ScrumDesk* y lista para su evaluación a las 23:59 horas del día siguiente al de la realización de la actividad.
 
 **Procedimiento de Evaluación**
 
-Dentro de esta actividad se evaluarán y calificarán los siguientes
-ítems:
+Dentro de esta actividad se evaluarán y calificarán los siguientes ítems:
 
--   [Ortografía, Gramática y
-    Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
--   [Planificación de
-    Tareas](indexRubricasScrum#planificación-de-tareas).
--   [Ejecución del Planning
-    Poker](indexRubricasScrum#ejecución-del-planning-poker).
+-   [Ortografía, Gramática y Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
+-   [Planificación de Tareas](indexRubricasScrum#planificación-de-tareas).
+-   [Ejecución del Planning Poker](indexRubricasScrum#ejecución-del-planning-poker).
 
-Si un *Scrum Team* no realizase esta actividad, no tendría material para
-poder continuar desarrollando el *sprint*. Por tanto, la no realización
-de esta actividad implicaría que el equipo completo obtendría una
-calificación de 0 puntos en todos los elementos evaluables que estén por
+Si un *Scrum Team* no realizase esta actividad, no tendría material para poder continuar desarrollando el *sprint*. Por tanto, la no realización de esta actividad implicaría que el equipo completo obtendría una calificación de 0 puntos en todos los elementos evaluables que estén por
 realizar dentro de ese *sprint*.
 
 ## Gestión y Seguimiento del Sprint
 
-> **Fecha y Hora**:   Diario.
+> **Fecha y Hora**: Diario.
 
 **Descripción de la Actividad**
 
