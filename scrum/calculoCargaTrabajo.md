@@ -1,11 +1,17 @@
-# Estimaciones y Cálculos de Carga de Trabajo
+# Estimar de Carga de Trabajo
 
 ## Cómo estimar una *historia de usuario* en puntos
 
+<<<<<<< HEAD
 Para poder estimar las historias de usuario en puntos, se consideraráque una *historia de usuario básica*, aquélla que corresponde a una operación CRUD simple, tendrá un valor de 5 puntos. Una CRUD simple sería un alta del conjunto de datos de una clase sin muchos campos, para evitar un exceso de validaciones, o una acción equivalente a mostrar los datos almacenados en una tabla por pantalla, sin que haya demasiados reformateos de datos en dicha tabla.
 
 Tomando ese valor de referencia, el resto de *historias de usuario* se estimarán en comparación con este valor de referencia. Por ejemplo, si hubiese que realizar un alta de un conjunto de datos muy extenso, o que
 implicase el chequeo de múltiples restricciones, podría asignársele a dicha historia un valor de 8 puntos de esfuerzo, o incluso si las restricciones fuesen muy complejas, hasta de 13.
+=======
+Para poder estimar las historias de usuario en puntos, se considerará que una *historia de usuario básica*, aquélla que corresponde a una operación CRUD simple, tendrá un valor de 5 puntos. Una CRUD simple sería un alta del conjunto de datos de una clase sin muchos campos, para evitar un exceso de validaciones, o una acción equivalente a mostrar los datos almacenados en una tabla por pantalla, sin que haya demasiados cambios de formato en los datos en dicha tabla.
+
+Tomando ese valor de referencia, el resto de *historias de usuario* se estimarán en comparación con este valor de referencia. Por ejemplo, si hubiese que realizar un alta de un conjunto de datos muy extenso, o que implicase el chequeo de múltiples restricciones, podría asignársele a dicha historia un valor de 8 puntos de esfuerzo, o incluso si las restricciones fuesen muy complejas, hasta de 13.
+>>>>>>> Actualizar cálculo de la carga de trabajo
 
 Merece la pena recordar que si el *Scrum Team* no tiene los conocimientos técnicos necesarios para realizar una historia de usuario, o no tiene la información suficiente para estimarla, debe asignarse a dicha historia un valor de esfuerzo de infinito. Por ejemplo, si hubiese una historia de usuario que fuese *trazar una ruta en Google Maps* y el *Scrum Team* nunca ha trabajado con *Google Maps*, dicha historia de usuario debe tener como valor de esfuerzo infinito, el cual se representa como 100 en *Scrumdesk*. La creación de una historia de usuario con esfuerzo infinito implica automáticamente la creación de una *tarjeta de research* asociada que permita adquirir los conocimientos mínimos y necesarios para poder desarrollar la *historia de usuario* de esfuerzo infinito y estimarla. La *tarjeta de research* creada tendrá un valor de esfuerzo a decidir por el *Scrum Team* y el mismo *business value* que la historia de usuario que la genera.
 
@@ -17,8 +23,12 @@ En el caso de que haya días festivos durante la realización de un sprint, debe
 
 ## Cómo calcular la carga de trabajo de cada alumno en un *sprint*
 
+<<<<<<< HEAD
 La carga o capacidad de trabajo de cada miembro de un *Scrum Tema* será, con carácter general, de 36 horas. Dicha cifra es el resultado de los siguientes cómputos que a continuación se describen. De acuerdo con la
 normativa de los créditos ECTS (*European Credit Transfer System*), 1 crédito equivale a 25 horas de trabajo, tanto presencial como autónomo. Por otro lado, un crédito tiene asociadas 10 horas de clase presenciales, por lo que 1 crédito ECTS son 10 horas presenciales de clase y 15 horas de trabajo autónomo (incluyendo  evaluaciones y tutorías).
+=======
+La carga o capacidad de trabajo de cada miembro de un *Scrum Tema* será, con carácter general, de 36 horas. Dicha cifra es el resultado de los siguientes cómputos que a continuación se describen. De acuerdo con la normativa de los créditos ECTS (*European Credit Transfer System*), 1 crédito equivale a 25 horas de trabajo, tanto presencial como autónomo. Por otro lado, un crédito tiene asociadas 10 horas de clase presenciales, por lo que 1 crédito ECTS son 10 horas presenciales de clase y 15 horas de trabajo autónomo (incluyendo  evaluaciones y tutorías).
+>>>>>>> Actualizar cálculo de la carga de trabajo
 
 Por tanto, a cada hora de clase le corresponden 1.5 horas de trabajo autónomo. Como una asignatura tiene por semana 4 horas de clases presenciales de clase, le corresponderían entonces 6 horas de trabajo autónomo. Para nuestro proyecto, descontamos 2 horas de trabajo autónomo por semana y asignatura para poder realizar tutorías, repaso de conceptos ya explicados y gestión de incidencias. Por tanto, por cada semana y asignatura, serían 4 horas de trabajo en clase y 4 horas de trabajo autónomo destinadas al trabajo en el proyecto integrado. En el caso de *Procesos de Ingeniería del Software*, como aporta sólo dos horas a la realización del proyecto integrado, se suman 2 horas de trabajo en clase y 2 horas de trabajo autónomo.
 
