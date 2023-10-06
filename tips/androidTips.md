@@ -2,7 +2,7 @@
 
 ## Funcionalidades básicas
 
-Estas son funcionalidades básicas que se asumen conocidas a la hora de estimar los esfuerzos de las historias de usuario
+Estas son funcionalidades básicas que se **asumen conocidas** a la hora de estimar los **esfuerzos** de las historias de usuario
 
 - Obtener geolocalización actual: https://developer.android.com/training/location/retrieve-current
 
