@@ -255,9 +255,3 @@ para ver qué está retornando la fuente externa de datos con la que se
 trabajará durante el proyecto.
 
 Otra herramienta similar es [Postman](https://go.postman.co/home/) o [Insomnia](https://insomnia.rest/)
-
-### Acción Requerida
-
-Los alumnos que opten por la utilización de esta herramienta deberán
-instalarla antes del comienzo del proyecto y verificar su correcto
-funcionamiento.
