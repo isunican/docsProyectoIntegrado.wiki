@@ -215,7 +215,7 @@ en el directorio y con el nombre de fichero determinados por la
 [gestion de la configuracion](estructuraRepositorios).
 
 El informe formará parte de la evaluación de la asignatura Calidad y
-Auditoría, correspondiendo a la parte de [Calidad de Producto](evaluacionCalidad#informed-de-calidad).
+Auditoría, correspondiendo al elemento evaluable [Informes de Calidad](evaluacionCalidad#informes-de-calidad).
 
 
 ## Análisis de la calidad de proceso
