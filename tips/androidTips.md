@@ -26,9 +26,3 @@ La forma recomendada es mediante la librería Room: https://developer.android.co
 Se puede utilizar SQLite directamente también: https://developer.android.com/training/data-storage/sqlite
 
 - Acceso al sistema de ficheros para leer/escribir ficheros: cada app en Android tiene asignada una región privada en la que puede crear ficheros. La documentación oficial incluye información sobre cómo acceder a estos ficheros: https://developer.android.com/training/data-storage/app-specific#internal-access-files
-
-## Funcionalidades avanzadas
-
--   [Ideas para usar SharedPreferences manteniendo el Presenter
-    independiente de la interfaz de
-    Android](https://stackoverflow.com/questions/52367436/android-mvp-share-preference)
