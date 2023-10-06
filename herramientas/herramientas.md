@@ -254,7 +254,7 @@ servicios REST, y observar sus resultados. Puede resultar de utilidad
 para ver qué está retornando la fuente externa de datos con la que se
 trabajará durante el proyecto.
 
-Otra herramienta similar es [Postman](https://go.postman.co/home/).
+Otra herramienta similar es [Postman](https://go.postman.co/home/) o [Insomnia](https://insomnia.rest/)
 
 ### Acción Requerida
 
