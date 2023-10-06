@@ -6,11 +6,11 @@ Estas son funcionalidades básicas que se asumen conocidas a la hora de estimar 
 
 - Obtener geolocalización actual: https://developer.android.com/training/location/retrieve-current
 
-- Cargar una imagen a partir de su URL en un ImageView: Picasso.get().load("URL de la imagen").into(imageView);
+- Cargar una imagen a partir de su URL en un ImageView: `Picasso.get().load("URL de la imagen").into(imageView);`
 
-- Ventanas emergentes flotantes: básicamente tenéis que crear un objecto AlertDialog.Builder, y llamar a sus métodos para incluir botones, titulo, checkboxes, etc. Por último, el dialogo se crea con el método create(), y se lanza con show().
-https://developer.android.com/guide/topics/ui/dialogs
-[https://www.tutorialspoint.com/android/android_alert_dialoges.htm](https://developer.android.com/guide/topics/ui/dialogs)
+- Ventanas emergentes flotantes: básicamente tenéis que crear un objecto `AlertDialog.Builder`, y llamar a sus métodos para incluir botones, titulo, checkboxes, etc. Por último, el dialogo se crea con el método create(), y se lanza con `show()`.
+  - https://developer.android.com/guide/topics/ui/dialogs
+  - https://www.tutorialspoint.com/android/android_alert_dialoges.htm
 
 - Menu deslizante (DrawerLayout)
 Ejemplo sencillo incluyendo Espresso: https://github.com/rivasjm/DrawerLayoutExample
