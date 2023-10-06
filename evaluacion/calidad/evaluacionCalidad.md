@@ -38,7 +38,7 @@ Esta evaluación se realizará de manera individual a cada miembro, a lo largo d
 
 El objetivo de este elemento es evaluar la calidad de la aplicación resultante una vez terminados todos los sprints.
 
-Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de 20 minutos máximos donde se describan los siguientes puntos:
+Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describan los siguientes puntos:
 
 - Requisitos que fueron implementados
 - Diseño
