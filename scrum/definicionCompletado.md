@@ -43,7 +43,7 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
     resto del producto, satisface los criterios de calidad de producto
     definidos por la organización.
 - [ ] Se han generado el correspondiente [informe de
-    calidad](evaluacionCalidad#informe-de-calidad) para ese
+    calidad](evaluacionCalidad#informes-de-calidad) para ese
     *sprint*.
 - [ ] Se ha actualizado el *manual de usuario* de la aplicación para que
     refleje el nuevo elemento del *Product Backlog* implementado.
