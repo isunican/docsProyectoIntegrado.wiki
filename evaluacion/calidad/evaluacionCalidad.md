@@ -23,7 +23,7 @@ En cada sprint el grupo debe realizar un informe de calidad. El objetivo y conte
 
 Los informes de calidad deben incluirse en el repositorio Github, de acuerdo a la [gestion de la configuracion](estructuraRepositorios) establecida. Adicionalmente, los informes deberán subirse a una tarea en Moodle creada para tal efecto.
 
-Tras finalizar cada sprint, se evaluará el informe de calidad realizado, y se suministrará comentarios de retroalimentación de cara a mejorar la realización del siguiente informe. Los informes se evaluarán de acuerdo al contenido esperado descrito en [Análisis de la calidad de producto](calidad#análisis-de-la-calidad-de-producto).
+Tras finalizar cada sprint, se evaluará el informe de calidad realizado, y se suministrarán comentarios de retroalimentación de cara a mejorar la realización del siguiente informe. Los informes se evaluarán de acuerdo al contenido esperado descrito en [Análisis de la calidad de producto](calidad#análisis-de-la-calidad-de-producto).
 
 La nota final para este elemento evaluable será la obtenida por el último informe de calidad, que se habrá realizado en el último sprint. 
 
