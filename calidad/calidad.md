@@ -212,7 +212,10 @@ capturas de pantalla que no sean relevantes o necesarias se valorará negativame
 
 Los informes de calidad deberán guardarse en el repositorio Github del grupo,
 en el directorio y con el nombre de fichero determinados por la 
-[gestion de la configuracion](estructuraRepositorios).
+[gestion de la configuracion](estructuraRepositorios). Adicionalmente, los **informes
+de calidad** se deberán subir a una tarea en el Moodle de la asignatura
+Calidad y auditoría creada para tal efecto. En dicha tarea de Moodle se proveerán los
+tanto la calificación obtenida por el informe, como los comentarios de retroalimentación.
 
 El informe formará parte de la evaluación de la asignatura Calidad y
 Auditoría, correspondiendo al elemento evaluable [Informes de Calidad](evaluacionCalidad#informes-de-calidad).
