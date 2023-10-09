@@ -42,9 +42,9 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
 - [ ] Se ha verificado que la implementación creada, una vez unida al
     resto del producto, satisface los criterios de calidad de producto
     definidos por la organización.
-- [ ] Se han generado los correspondientes [informes de
+- [ ] Se han generado el correspondiente [informe de
     calidad](evaluacionCalidad#informe-de-calidad) para ese
-    *sprint*. Se piden al menos 2 informes de calidad por *sprint*.
+    *sprint*.
 - [ ] Se ha actualizado el *manual de usuario* de la aplicación para que
     refleje el nuevo elemento del *Product Backlog* implementado.
 - [ ] Se ha generado un fichero *.apk* que contiene el producto completo
