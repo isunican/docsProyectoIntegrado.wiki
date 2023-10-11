@@ -72,7 +72,7 @@ De manera más concreta, los puntos de este ítem se otorgarán en función del 
 4.  El *Product Owner* ha tenido facilidades para poder trabajar con el *Scrum Team*, como acceso adecuado a algún material donde poder escribir y elaborar bocetos.
 5.  El equipo de trabajo ha atendido de buen grado, o ha procurado, todas las ideas y sugerencias del *Product Owner*.
 6.  El equipo de trabajo ha planteado al *Product Owner* alternativas y sugerencias a las diferentes propuestas que hayan surgido durante el desarrollo del proyecto.
-7.  Los miembros del equipo de desarrollo intervienen en la actividad los turnos de palabra y sin interrumpirse.
+7.  Los miembros del equipo de desarrollo intervienen en la actividad solicitando los turnos de palabra y sin interrumpirse.
 8.  Todos los miembros del equipo de trabajo interactúan, en mayor o menor grado, con el *Product Owner*.
 9.  Las intervenciones de los diferentes miembros del equipo son breves, concisas y precisas.
 10. El equipo de trabajo es capaz de transmitir con claridad y precisión, sin entrar en detalles técnicos innecesarios, cuestiones relativas al funcionamiento de la aplicación, incidencias surgidas o decisiones adoptadas durante el desarrollo de la aplicación, entre otros elementos.
