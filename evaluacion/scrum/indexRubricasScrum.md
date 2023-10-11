@@ -72,7 +72,7 @@ De manera más concreta, los puntos de este ítem se otorgarán en función del 
 4.  El *Product Owner* ha tenido facilidades para poder trabajar con el *Scrum Team*, como acceso adecuado a algún material donde poder escribir y elaborar bocetos.
 5.  El equipo de trabajo ha atendido de buen grado, o ha procurado, todas las ideas y sugerencias del *Product Owner*.
 6.  El equipo de trabajo ha planteado al *Product Owner* alternativas y sugerencias a las diferentes propuestas que hayan surgido durante el desarrollo del proyecto.
-7.  Los miembros del equipo de desarrollo intervienen en la actividad los turnos de palabra y sin interrumpirse.
+7.  Los miembros del equipo de desarrollo intervienen en la actividad solicitando los turnos de palabra y sin interrumpirse.
 8.  Todos los miembros del equipo de trabajo interactúan, en mayor o menor grado, con el *Product Owner*.
 9.  Las intervenciones de los diferentes miembros del equipo son breves, concisas y precisas.
 10. El equipo de trabajo es capaz de transmitir con claridad y precisión, sin entrar en detalles técnicos innecesarios, cuestiones relativas al funcionamiento de la aplicación, incidencias surgidas o decisiones adoptadas durante el desarrollo de la aplicación, entre otros elementos.
@@ -96,13 +96,14 @@ Este ítem mide la capacidad del equipo de desarrollo para organizar de manera a
 2. La planificación realizada sea adecuada para el objetivo de la actividad.
 3. La planificación de la actividad sólo incluye actividades que sean pertinentes para esa actividad.
 4. La planificación cubre adecuadamente todos los elementos a tratar durante la actividad.
-5. La agenda de la actividad se haya dado a conocer al *Product Owner*.
+5. La agenda de la actividad se ha dado a conocer al *Product Owner*.
 6. El *Scrum Team* haya coordinado y dirigido la actividad desde el inicio, evitando así que el *Product Owner* se haya tenido que asumir esta responsabilidad.
 7. El *Product Owner* no haya estado ocioso o desocupado durante el desarrollo de la actividad.
 8. La planificación haya permitido ejecutar la actividad de manera breve y productiva.
 9. El coordinador de la actividad haya velado porque las intervenciones de los diferentes miembros del equipo sean breves.
+10. Al final de la actividad, se hace un breve repaso de la información recogida durante la actividad para verificar con el *Product Owner* que es correcta. 
 
-El incumplimiento del punto 1 supondrá automáticamente una calificación de cero puntos en este apartado. El incumplimiento del punto 2, 3 y 4 supondrá una penalización de hasta 3/4 de los puntos asignados a este apartado. El incumplimiento de los puntos 5, 6 y 7 impedirá obtener más de la mitad de los puntos asignados a este elemento. El incumplimiento de los puntos 7 y 8 no podrá suponer una pérdida de puntos superior a 1/2 de los puntos asignados a esta actividad. 
+El incumplimiento del punto 1 supondrá automáticamente una calificación de cero puntos en este apartado. El incumplimiento del punto 2, 3, 4 y 8 supondrá una penalización de hasta 3/4 de los puntos asignados a este apartado. El incumplimiento de los puntos 5, 6 y 7 impedirá obtener más de la mitad de los puntos asignados a este elemento. El incumplimiento de los puntos 8 y 9 no podrá suponer una pérdida de puntos superior a 1/2 de los puntos asignados a esta actividad. 
 
 ### Ortografía, Gramática y Maquetación
 

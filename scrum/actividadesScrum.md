@@ -64,162 +64,82 @@ realizar dentro de ese *sprint*.
 
 **Descripción de la Actividad**
 
-Tras concluir la planificación del sprint, cada miembro del equipo podrá
-comenzar a trabajar en las tareas que tenga asignadas. Durante el
-desarrollo de estas tareas, el alumno deberá prestar atención a tres
-actividades concretas de interés para la asignatura de *Métodos de
-Desarrollo*:
+Tras concluir la planificación del sprint, cada miembro del equipo comenzará a trabajar en las tareas que tenga asignadas. Durante el desarrollo de estas tareas, el alumno deberá prestar atención a tres actividades concretas de interés para la asignatura de *Métodos de Desarrollo*:
 
 1.  Gestión del tablero *Kanban*.
 2.  Monitorización de la evolución del sprint.
 3.  Gestión de la Configuración.
 
-Con respecto a la *gestión del tablero Kanban*, cada miembro del equipo
-será responsable de actualizar regularmente el estado de sus tareas.
-Para ello deberá tanto mover de manera adecuada las tarjetas
-correspondientes a sus tareas y actualizar correctamente sus valores de
-*spent* y *remaining*.
+Con respecto a la *gestión del tablero Kanban*, cada miembro del equipo será responsable de actualizar regularmente el estado de sus tareas. Para ello deberá tanto mover de manera adecuada las tarjetas correspondientes a sus tareas y actualizar correctamente sus valores de *spent* y *remaining*.
 
-Para la *monitorización de la evolución del sprint*, el equipo deberá
-revisar, al menos una vez al día, el *sprint burndown chart* para, en
-función de su estado, decidir si es necesario adoptar algún tipo de
-acción correctora o no.
+Para la *monitorización de la evolución del sprint*, el equipo deberá revisar, al menos una vez al día, el *sprint burndown chart* para, en función de su estado, decidir si es necesario adoptar algún tipo de acción correctora o no.
 
-Para la *gestión de la configuración*, cada miembro del equipo deberá
-observar escrupulosamente las [reglas de gestión de la configuración](politicaConfiguracion#reglas-de-gestión-de-la-configuración)
-especificadas para el desarrollo del proyecto integrado.
+Para la *gestión de la configuración*, cada miembro del equipo deberá observar escrupulosamente las [reglas de gestión de la configuración](politicaConfiguracion#reglas-de-gestión-de-la-configuración) especificadas para el desarrollo del proyecto integrado.
 
-Además, merece la pena destacar que, idealmente, cada miembro del equipo
-debería trabajar individualmente, en silencio e interaccionando lo
-mínimo posible con sus compañeros. No obstante, siempre que se trabaja
-en equipo es necesario llevar a cabo ciertas acciones de coordinación.
-Estas acciones de coordinación deberán realizarse principalmente dentro
-de los *Daily Scrum Meeting*. Para la coordinación remota, se aconseja
-utilizar una herramienta de comunicación asíncrona y remota tipo
-*Discord*.
+Además, merece la pena destacar que, idealmente, cada miembro del equipo debería trabajar individualmente, en silencio e interaccionando lo mínimo posible con sus compañeros. No obstante, siempre que se trabaja en equipo es necesario llevar a cabo ciertas acciones de coordinación. Estas acciones de coordinación deberán realizarse principalmente dentro de los *Daily Scrum Meeting*. 
 
 **Elementos a Entregar**
 
-Como consecuencia de la realización de esta actividad, la herramienta
-utilizada para la gestión del proyecto, *Scrumdesk*, deberá reflejar en
-todo momento y con fiabilidad el estado de ejecución actual del
-*sprint*. Además, el repositorio *Git* utilizado para el desarrollo del
-proyecto deberá ser conforme a las normas de la gestión de la
-configuración.
+Como consecuencia de la realización de esta actividad, la herramienta utilizada para la gestión del proyecto, *Scrumdesk*, deberá reflejar en todo momento y de manera fiable el estado de ejecución actual del *sprint*. Además, el repositorio *Git* utilizado para el desarrollo del proyecto deberá ser conforme a las normas de la gestión de la configuración.
 
 **Procedimiento de Evaluación**
 
-Dentro de esta actividad se evaluarán y calificarán los siguientes
-ítems:
+Dentro de esta actividad se evaluarán y calificarán los siguientes ítems:
 
--   [Gestión de las Tareas y del Tablero
-    Kanban](indexRubricasScrum#gestión-de-las-tareas-y-del-tablero-kanban).
--   [Interpretación del Sprint Burndown
-    Chart](indexRubricasScrum#interpretación-del-sprint-burndown-chart).
--   [Gestión de la
-    Configuración](indexRubricasScrum#gestión-de-la-configuración).
+-   [Gestión de las Tareas y del Tablero Kanban](indexRubricasScrum#gestión-de-las-tareas-y-del-tablero-kanban).
+-   [Interpretación del Sprint Burndown Chart](indexRubricasScrum#interpretación-del-sprint-burndown-chart).
+-   [Gestión de la Configuración](indexRubricasScrum#gestión-de-la-configuración).
 
-La evaluación de los dos primeros ítems se realizará de manera
-individual a lo largo del desarrollo del proyecto, mediante pequeñas
-pruebas orales tanto presenciales como remotas. El tercer ítem se
-evaluará de manera global para cada equipo, atendiendo a la evolución
-del repositorio *Git* conforme a las [reglas de gestión de la configuración](politicaConfiguracion#reglas-de-gestión-de-la-configuración)
-durante el desarrollo del *sprint*.
+La evaluación de los dos primeros ítems se realizará de manera individual a lo largo del desarrollo del proyecto, mediante pequeñas
+pruebas orales. El tercer ítem se evaluará de manera global para cada equipo, atendiendo a la evolución del repositorio *Git* conforme a las [reglas de gestión de la configuración](politicaConfiguracion#reglas-de-gestión-de-la-configuración) durante el desarrollo del *sprint*.
 
 ## Daily Scrum Meeting
 
 > **Fecha y Hora**: Diario, en horario a definir por cada equipo.
 
-Al comienzo de cada día de un *sprint*, a excepción de los días de
-comienzo y fin de dicho *sprint*, cada equipo deberá realizar un *Daily
-Scrum Meeting*. Se recomienda que esta reunión se haga a primera hora de
-cada jornada, aunque esto puede ajustarse en función de las necesidades
-de cada equipo, ya que es importante la participación de todos sus
-miembros en esta actividad.
+Al comienzo de cada día de un *sprint*, a excepción de los días de comienzo y fin de dicho *sprint*, cada equipo deberá realizar un *Daily Scrum Meeting*. Se recomienda que esta reunión se haga a primera hora de cada jornada, aunque esto puede ajustarse en función de las necesidades de cada equipo, ya que es importante la participación de todos sus miembros en esta actividad.
 
-El objetivo final de esta actividad es que cada miembro del grupo
-conozca qué hizo el equipo el día anterior, qué va a hacer hoy, y qué
-dificultades está atravesando actualmente. En caso de encontrar
-dificultades, el equipo deberá idear un plan para solventar dichas
-dificultades.
+El objetivo final de esta actividad es que cada miembro del grupo conozca qué hizo el equipo el día anterior, qué va a hacer hoy, y qué dificultades está atravesando actualmente. En caso de encontrar dificultades, el equipo deberá idear un plan para solventar dichas dificultades.
 
-Para realizar correctamente un *Daily Scrum Meeting*, este deberá estar
-moderado. Bajo la dirección de este moderador, primero intervendrá cada
-miembro del equipo individualmente y sin interrupciones. En cada
-intervención, el correspondiente miembro deberá describir brevemente
-primero qué hizo ayer, luego qué piensa hacer hoy, y, por último, qué
-obstáculos y riesgos ha identificado hasta el momento. Tras estas
-intervenciones iniciales, se deberá esbozar, de manera breve y efectiva,
-un plan de acción para eliminar o minimizar los obstáculos y riesgos
-detectados.
+Para realizar correctamente un *Daily Scrum Meeting*, este deberá estar moderado. Bajo la dirección de este moderador, primero intervendrá cada miembro del equipo individualmente y sin interrupciones. En cada intervención, el correspondiente miembro deberá describir brevemente primero qué hizo ayer, luego qué piensa hacer hoy, y, por último, qué obstáculos y riesgos ha identificado hasta el momento. Tras estas intervenciones iniciales, se deberá esbozar, de manera breve y efectiva, un plan de acción para eliminar o minimizar los obstáculos y riesgos detectados.
 
-Se recomienda, de acuerdo con las directrices de *Scrum*, que los *Daily
-Scrum Meeting* se celebren con todos los miembros del equipo de pie o en
-una posición incómoda, y fuera de sus puestos habituales de trabajo.
+Se recomienda, de acuerdo con las directrices de *Scrum*, que los *Daily Scrum Meeting* se celebren con todos los miembros del equipo de pie o en una posición incómoda, y fuera de sus puestos habituales de trabajo.
 
 **Elementos a Entregar**
 
-Como resultado de esta actividad no se deberá entregar nada. Serán los
-miembros del equipo docente lo que acudan periódicamente a la ejecución
-de esta actividad para evaluarla.
+Como resultado de esta actividad no se deberá entregar nada. Serán los miembros del equipo docente lo que acudan periódicamente a la ejecución de esta actividad para evaluarla.
 
 **Procedimiento de Evaluación**
 
-Dentro de esta actividad se evaluarán y calificarán el siguiente ítems:
+Dentro de esta actividad se evaluará y calificará el siguiente elemento:
 
--   [Ejecución de los Daily Scrum
-    Meeting](indexRubricasScrum#ejecución-de-los-daily-scrum-meeting).
+-   [Ejecución de los Daily Scrum Meeting](indexRubricasScrum#ejecución-de-los-daily-scrum-meeting).
 
 ## Product Backlog Refinement
 
-> **Fecha y Hora**: Segundo lunes de cada *sprint*, 15:00 - 15:30.
+> **Fecha y Hora**: Al comienzo del primer viernes o segundo lunes de cada *sprint*
 
 **Descripción de la Actividad**
 
-Durante el desarrollo de cada *sprint*, y de cara a preparar el *Product
-Backlog* para el próximo *Sprint Planning Meeting I*, cada *Scrum Team*,
-con la colaboración de su correspondiente *Product Owner*, revisará el
-estado actual del *Product Backlog*. Durante esta actividad, en base a
-la experiencia adquirida, se podrán añadir, modificar y eliminar
-elementos del *Product Backlog*. Además, se deberá revisar y modificar
-si fuese necesario los *puntos de esfuerzo* y *valores de negocio*
-asignados a cada elemento del *Product Backlog*. Tras la realización de
-esta reunión, el *Product Backlog* debería quedar listo para poder
-ejecutar el siguiente *Sprint Planning Meeting I*, salvo por la
-inclusión de los posibles *tickets de cambio* que pudiesen surgir tras
-la *Product Review* del *sprint* en desarrollo.
+Durante el desarrollo de cada *sprint*, y de cara a preparar el *Product Backlog* para el próximo *Sprint Planning Meeting I*, cada *Scrum Team*, con la colaboración de su correspondiente *Product Owner*, revisará el estado actual del *Product Backlog*. Durante esta actividad,  en base a la experiencia adquirida, se podrán añadir, modificar y eliminar elementos del *Product Backlog*. Además, se deberá revisar y modificar si fuese necesario los *puntos de esfuerzo* y *valores de negocio* asignados a cada elemento del *Product Backlog*. Tras la realización de esta reunión, el *Product Backlog* debería quedar listo para la ejecución del siguiente *Sprint Planning Meeting I*, salvo por la inclusión de los posibles *tickets de cambio* que pudiesen surgir tras la *Product Review* del *sprint* en desarrollo.
 
-> :warning: **ADVERTENCIA** <br/> Merece la pena destacar que esta reunión no está destinada a resolver
-dudas sobre las historias de usuario que se estén desarrollando en ese
-momento.
+> :warning: **ADVERTENCIA** <br/> Merece la pena destacar que esta reunión no está destinada a resolver dudas sobre las historias de usuario que se estén desarrollando en ese momento.
 
 **Elementos a Entregar**
 
-Como resultado de esta actividad cada equipo deberá producir un *Product
-Backlog* revisado que pueda ser utilizado para el siguiente *Sprint
-Planning Meeting I*. Dicho *Product Backlog* tendrá que estar
-alamacenado en la herramienta *ScrumDesk* y listo para su evaluación a
-las 23:59 horas del mismo día siguiente a la realización de la
-actividad.
+Como resultado de esta actividad cada equipo deberá producir un *Product Backlog* revisado que pueda ser utilizado para el siguiente *Sprint Planning Meeting I*. Dicho *Product Backlog* tendrá que estar alamacenado en la herramienta *ScrumDesk* y listo para su evaluación a
+las 23:59 horas del día siguiente a la realización de la actividad.
 
 **Procedimiento de Evaluación**
 
-Dentro de esta actividad se evaluarán y calificarán los siguientes
-ítems:
+Dentro de esta actividad se evaluarán y calificarán los siguientes elementos:
 
--   [Relación con el Product
-    Owner](indexRubricasScrum#relación-con-el-product-owner).
--   [Capacidad de
-    Planificación](indexRubricasScrum#capacidad-de-planificación).
--   [Ortografía, Gramática y
-    Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
--   [Conformidad del Product
-    Backlog](indexRubricasScrum#conformidad-del-product-backlog).
--   [Especificación de las Historias de
-    Usuario](indexRubricasScrum#especificación-de-las-historias-de-usuario).
--   [Ejecución del Planning
-    Poker](indexRubricasScrum#ejecución-del-planning-poker)
-    (opcional).
+-   [Relación con el Product Owner](indexRubricasScrum#relación-con-el-product-owner).
+-   [Capacidad de Planificación](indexRubricasScrum#capacidad-de-planificación).
+-   [Ortografía, Gramática y Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
+-   [Conformidad del Product Backlog](indexRubricasScrum#conformidad-del-product-backlog).
+-   [Especificación de las Historias de Usuario](indexRubricasScrum#especificación-de-las-historias-de-usuario).
+-   [Ejecución del Planning Poker](indexRubricasScrum#ejecución-del-planning-poker) (opcional).
 
 ## Product Review
 
