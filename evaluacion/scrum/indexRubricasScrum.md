@@ -181,14 +181,16 @@ En este apartado se valorará la completitud de los criterios de confirmación e
 
 1.  El *Product Owner* no echa en falta ningún criterio de confirmación para los elementos del *Product Backlog* que hayan sido negociados.
 2.  Existe un criterio de confirmación para el caso de éxito consensuado con el *Product Owner*.
-3.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar las posible entradas de datos no válidos.
-4.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles pérdidas de conexión a red.
-5.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso servicio de datos.
-6.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso a los sistemas de persistencia de datos.
-7.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar resultados de operaciones que puedan considerarse anómalos, como filtrados de elementos que retornen listas vacías.
-8.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar situaciones que puedan considerarse anómalas, como la ausencia de fecha en ciertos elementos de una colección a la hora de ordenar dicha colección por fecha.
+3.  Cada criterio de conformación tiene al menos una verificación.
+4.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar las posible entradas de datos no válidos.
+5.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles pérdidas de conexión a red.
+6.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso servicio de datos.
+7.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar posibles errores en el acceso a los sistemas de persistencia de datos.
+8.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar resultados de operaciones que puedan considerarse anómalos, como filtrados de elementos que retornen listas vacías.
+9.  Existen criterios de confirmación consensuados con el *Product Owner* para tratar situaciones que puedan considerarse anómalas, como la ausencia de fecha en ciertos elementos de una colección a la hora de ordenar dicha colección por fecha.
+10. Todos los criterios de confirmación tienen sentido dentro de la historia de usuario, o elemento del *Product Backlog*.
 
-Para poder obtener al menos la mitad de los puntos de este apartado, no se deberá violar ninguno de los seis primeros puntos. Se considera importante aclarar que cualquier criterio de confirmación no consensuado con el *Product Owner* se considerará como no especificado. 
+Para poder obtener al menos la mitad de los puntos de este apartado, no se deberá violar ninguno de los siete primeros puntos. Se considera importante aclarar que cualquier criterio de confirmación no consensuado con el *Product Owner* se considerará como no especificado. 
 
 > :ledger: **NOTA** <br /> Qué se considera exactamente una entrada inválida debe estar especificado en algún sitio dentro de la tarjeta de la *historia de usuario*. Puede estar bien dentro del propio criterio de confirmación o bien como una nota adjunta.
 
@@ -247,18 +249,18 @@ En este apartado se evaluará la corrección de la descomposición en tareas cre
 
 Para evaluar la *corrección de la descomposición en tareas* realizada se verificará que:
 
-- [ ] Cada elemento de la [definición de completado](definicionCompletado) tiene al menos una tarea relacionada.
-- [ ] Ninguna tarea puede ser descompuesta fácilmente en subtareas independientes.
+a. Cada elemento de la [definición de completado](definicionCompletado) tiene al menos una tarea relacionada.
+b. Ninguna tarea puede ser descompuesta fácilmente en subtareas independientes.
 
 Para evaluar la correcta especificación de las tareas creadas se verificará que:
 
-- [ ] Cada tarea tiene un nombre.
-- [ ] Cada tarea tiene especificado una estimación de su esfuerzo en horas.
-- [ ] Cada tarea está asignada a un miembro del equipo.
-- [ ] Cada tarea no trivial tiene asociada una breve descripción que especifica tanto el objetivo de la tarea como toda aquella información que se considere relevante para la realización de la misma. 
-- [ ] El nombre de cada tarea es significativo.
-- [ ] La descripción de cada tarea es correcta desde un punto de vista técnico.
-- [ ] La descripción de la tarea permite entender con facilidad su objetivo, los pasos a realizar y los resultados a generar.
+c. Cada tarea tiene un nombre.
+d. Cada tarea tiene especificado una estimación de su esfuerzo en horas.
+e. Cada tarea está asignada a un miembro del equipo.
+f. Cada tarea no trivial tiene asociada una breve descripción que especifica tanto el objetivo de la tarea como toda aquella información que se considere relevante para la realización de la misma. 
+g. El nombre de cada tarea es significativo.
+h. La descripción de cada tarea es correcta desde un punto de vista técnico.
+i. La descripción de la tarea permite entender con facilidad su objetivo, los pasos a realizar y los resultados a generar.
 
 Para evaluar el *equilibrio de la carga de trabajo* se verificará que, dentro del *sprint* que se esté evaluando, la carga de trabajo de cada miembro del equipo sea similar a la de sus compañeros en proporción de lo que le corresponda en función de las [normas para calcular cargas de trabajo](#cómo-calcular-la-carga-de-trabajo-de-cada-alumno-en-un-sprint). Es decir, si hay miembros del equipo con una capacidad máxima de 36 horas de trabajo cada uno, y tareas asignadas a cada uno
 con un valor total en torno a las 30 horas de trabajo, lo que representaría aproximadamente un 80% de la capacidad total de trabajo de estos miembros, entonces un miembro con 16 horas como capacidad máxima de trabajo debería tener asociadas en ese *sprint* tareas por valor total de aproximadamente 13 horas de trabajo, lo que representaría alrededor del 80% de la capacidad máxima de trabajo de esa persona.
