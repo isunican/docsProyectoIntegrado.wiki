@@ -19,7 +19,7 @@ En la siguiente tabla se especifican los elementos del Proyecto Integrado que se
 
 El objetivo de este elemento es evaluar la capacidad del grupo de determinar el estado de calidad de producto de su aplicación, y la planificación y ejecución de las tareas correctivas necesarias.
 
-En cada sprint el grupo debe realizar un informe de calidad. El objetivo y contenido esperado de dichos informes se describe en la sección [Análisis de la calidad de producto](calidad#análisis-de-la-calidad-de-producto).
+Durante cada sprint, y antes de que éste termine, el grupo debe realizar un informe de calidad. El objetivo y contenido esperado de dichos informes se describe en la sección [Análisis de la calidad de producto](calidad#análisis-de-la-calidad-de-producto).
 
 Los informes de calidad deben incluirse en el repositorio Github, de acuerdo a la [gestion de la configuracion](estructuraRepositorios) establecida. Adicionalmente, los informes deberán subirse a una tarea en Moodle creada para tal efecto.
 
