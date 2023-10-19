@@ -143,69 +143,35 @@ Dentro de esta actividad se evaluarán y calificarán los siguientes elementos:
 
 ## Product Review
 
-> **Fecha y Hora**: Segundo viernes de cada sprint, 15:00-15:30.
+> **Fecha y Hora**: Al inicio del segundo viernes de cada sprint
 
 **Descripción de la Actividad**
 
-Durante la *Product Review* cada *Scrum Team* mostrará el trabajo
-realizado en ese *sprint* a su correspondiente *Product Owner*. El
-objetivo debe ser verificar que el producto desarrollado se adecúa
-realmente a lo esperado por el *Product Owner*, o, por el contrario, es
-necesario realizar algunas modificaciones.
+Durante la *Product Review* cada *Scrum Team* mostrará el trabajo realizado en ese *sprint* a su correspondiente *Product Owner*. El objetivo debe ser verificar que el producto desarrollado se adecúa realmente a lo esperado por el *Product Owner*, o, por el contrario, es necesario realizar algunas  modificaciones.
 
-Para ello el *Scrum Team* deberá mostrar cada una de las funcionalidades
-desarrolladas al *Product Owner* y verificar delante suya su correcto
-funcionamiento. Además, el *Scrum Team* deberá permitir al *Product
-Owner* instalar en su propio terminal el producto desarrollado, de
-manera que pueda probar el producto por sí mismo si así lo desease.
+Para ello el *Scrum Team* deberá mostrar cada una de las funcionalidades desarrolladas al *Product Owner* y verificar delante suya su correcto funcionamiento. Además, el *Scrum Team* deberá permitir al *Product Owner* instalar en su propio terminal el producto desarrollado, de manera que pueda probar el producto por sí mismo si así lo desease. 
 
-Durante la revisión del producto, el *Product Owner* podrá solicitar
-todas las explicaciones, tanto técnicas como no técnicas, que considere
-necesarias sobre el desarrollo del producto. Una vez revisado el
-producto y aclaradas las dudas que puedan surgir, el *Product Owner*
-podrá sugerir cambios, que serán debatidos con el *Scrum Team*. Si
-finalmente el *Product Owner* estima necesario incorporar ciertos
-cambios, éstos deberán ser incorporados al *Product Backlog* como
-*tickets de cambio*.
+Durante la revisión del producto, el *Product Owner* podrá solicitar todas las explicaciones, tanto técnicas como no técnicas, que considere necesarias sobre el desarrollo del producto. Una vez revisado el producto y aclaradas las dudas que puedan surgir, el *Product Owner* podrá sugerir cambios, que serán debatidos con el *Scrum Team*. Si finalmente el *Product Owner* estima necesario incorporar ciertos cambios, éstos deberán ser incorporados al *Product Backlog* como *tickets de cambio*.
 
 **Elementos a Entregar**
 
-Como resultado de esta actividad deberá existir una nueva versión
-operativa del producto software desarrollado. Esta versión operativa
-incluirá todos los artefactos requeridos por la [definición de
-completado](definicionCompletado) y estará convenienetemente
-alojada en el repositorio *Git* de cada equipo conforme a lo establecido
-en las [reglas de gestión de la
-configuración](politicaConfiguracion#reglas-de-gestión-de-la-configuración)
-para el desarrollo del proyecto integrado.
+Como resultado de esta actividad deberá existir una nueva versión operativa del producto software desarrollado. Esta versión operativa incluirá todos los artefactos requeridos por la [definición de completado](definicionCompletado) y estará convenientemente alojada en el repositorio *Git* de cada equipo conforme a lo establecido en las [reglas de gestión de la configuración](politicaConfiguracion#reglas-de-gestión-de-la-configuración) para el desarrollo del proyecto integrado.
 
-Además, tras la celebración de la actividad, se deberán incluir en el
-*Product Backlog* todos los *tickets de cambio* que hayan podido
-acordado durante la *Product Review*.
+Además, tras la celebración de la actividad, se deberán incluir en el *Product Backlog* todos los *tickets de cambio* que hayan sido acordados durante la *Product Review*.
 
 **Procedimiento de Evaluación**
 
-Dentro de esta actividad se evaluarán y calificarán los siguientes
-ítems:
+Dentro de esta actividad se evaluarán y calificarán los siguientes elementos:
 
--   [Relación con el Product
-    Owner](indexRubricasScrum#relación-con-el-product-owner).
--   [Capacidad de
-    Planificación](indexRubricasScrum#capacidad-de-planificación).
--   [Ortografía, Gramática y
-    Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
--   [Conformidad del Product
-    Backlog](indexRubricasScrum#conformidad-del-product-backlog).
--   [Especificación de los Tickets de
-    Cambio](indexRubricasScrum#especificación-de-los-tickets-de-cambio).
--   [Satisfacción del Product
-    Owner](indexRubricasScrum#satisfacción-del-product-owner).
--   [Manual de
-    Usuario](indexRubricasScrum#manual-de-usuario).
+-   [Relación con el Product  Owner](indexRubricasScrum#relación-con-el-product-owner).
+-   [Capacidad de Planificación](indexRubricasScrum#capacidad-de-planificación).
+-   [Ortografía, Gramática y Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
+-   [Conformidad del Product Backlog](indexRubricasScrum#conformidad-del-product-backlog).
+-   [Especificación de los Tickets de Cambio](indexRubricasScrum#especificación-de-los-tickets-de-cambio).
+-   [Satisfacción del Product Owner](indexRubricasScrum#satisfacción-del-product-owner).
+-   [Manual de Usuario](indexRubricasScrum#manual-de-usuario).
 
-> :warning: **ADVERTENCIA** <br/> La no realización de esta actividad supondrá una calificación de 0 en el
-correspondiente sprint.
-
+> :warning: **ADVERTENCIA** <br/> La no realización de esta actividad supondrá una calificación de 0 en el correspondiente sprint.
 
 ## Sprint Retrospective
 
@@ -213,42 +179,20 @@ correspondiente sprint.
 
 **Descripción de la Actividad**
 
-Tras las *Product Review*, cada equipo reflexionará sobre sus métodos de
-trabajo con el objetivo de identificar qué ha hecho bien y qué se ha
-hecho de manera manifiestamente mejorable durante el desarrollo de ese
-*sprint*. Tras esta reflexión, se deberán adoptar medidas que permitan
-tanto potenciar los aspectos positivos como corregir los errores. La
-reflexión deberá estar organizado en torno a alguna dinámica de grupo
-tipo *brainstorming*. A este respecto se recomienda revisar las
-dinámicas de grupo existentes dentro del libro
-[Gamestorming](https://gamestorming.com/).
+Tras las *Product Review*, cada equipo reflexionará sobre sus métodos de trabajo con el objetivo de identificar qué ha hecho bien y qué ha hecho de manera mejorable durante el desarrollo de ese *sprint*. Tras esta reflexión, se deberán adoptar medidas que permitan tanto potenciar los aspectos positivos como corregir los errores. La reflexión deberá estar organizado en torno a alguna dinámica de grupo tipo *brainstorming*. A este respecto se recomienda revisar las dinámicas de grupo existentes dentro del libro [Gamestorming](https://gamestorming.com/).
 
-Tras la realización de esta actividad, se puede dar el *sprint* por
-concluido. Se recomienda realizar alguna actividad lúdica que resulte
-del agrado del equipo, tal como tomarse una simple bebida con un pincho
-de tortilla, como recompensa al trabajo realizado. Esta actividad debe
-hacerse fuera del horario lectivo.
+Tras la realización de esta actividad, se puede dar el *sprint* por concluido. Se recomienda realizar alguna actividad lúdica que resulte del agrado del  equipo, tal como tomarse una simple bebida con un pincho, como recompensa al trabajo realizado. Esta actividad debe hacerse fuera del horario lectivo.
 
 **Elementos a Entregar**
 
-Como resultado de esta actividad cada *Scrum Team* entregará un *plan de
-mejora continua* con las medidas a adoptar durante el desarrollo del
-próximo *sprint*. Este plan, tal como se comentó anteriormente, debe
-tener acciones tanto para potenciar los aspectos positivos identificados
-como para mitigar o erradicar los negativos detectados. Este *plan de
-mejora continua* se entregará a través de una actividad de *moodle*
-habilitada a tal efecto, siguiendo la plantilla abajo proporcionada.
+Como resultado de esta actividad cada *Scrum Team* entregará un *plan de mejora continua* con las medidas a adoptar durante el desarrollo del próximo *sprint*. Este plan, tal como se comentó anteriormente, debe tener acciones tanto para potenciar los aspectos positivos identificados como para mitigar o erradicar los negativos detectados. Este *plan de mejora continua* se entregará a través de una actividad de *moodle* habilitada a tal efecto, siguiendo la plantilla abajo proporcionada.
 
-[Plantilla para en Análisis de la Restrospectiva](./scrum/src/PlantillaRetrospectiva.txt)
+[Plantilla para en Análisis de la Restrospectiva](./scrum/src/plantillaRetrospectiva.txt)
 
 **Procedimiento de Evaluación**
 
-Dentro de esta actividad se evaluarán y calificarán los siguientes
-ítems:
+Dentro de esta actividad se evaluarán y calificarán los siguientes elementos:
 
--   [Ortografía, Gramática y
-    Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
--   [Ejecución de la
-    Retrospectiva](indexRubricasScrum#ejecución-de-la-retrospectiva).
--   [Resultados de la
-    Retrospectiva](indexRubricasScrum#resultados-de-la-retrospectiva).
+-   [Ortografía, Gramática y Maquetación](indexRubricasScrum#ortografía-gramática-y-maquetación).
+-   [Ejecución de la Retrospectiva](indexRubricasScrum#ejecución-de-la-retrospectiva).
+-   [Resultados de la Retrospectiva](indexRubricasScrum#resultados-de-la-retrospectiva).
