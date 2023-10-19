@@ -307,34 +307,19 @@ apartado. Cada violación de los puntos 5, 6, 7 u 8 se penalizarán con 1/3 de l
 | -------------- | ----------- |
 | Común al grupo | [Daily Scrum Meeting](actividadesScrum#daily-scrum-meeting) |
 
-En este apartado se evaluará que cada *Scrum Team* sea capaz de ejecutar
-un *Daily Scrum Meeting* con corrección. Para ello, se verificará que el
-grado de cumplimiento de los siguientes elementos:
+En este apartado se evaluará que cada *Scrum Team* sea capaz de ejecutar un *Daily Scrum Meeting* con corrección. Para ello, se verificará que el grado de cumplimiento de los siguientes elementos:
 
 1.  El *Daily Scrum Meeting* ha estado coordinado.
-2.  La dinámica de los *Daily Scrum Meeting* está interiorizada por
-    cada miembro del equipo y no hace falta explicarla al inicio de
-    cada reunión.
-3.  Cada intervención de un miembro del equipo ha seguido el formato
-    *qué hice ayer, qué voy a hacer hoy, qué problemas he encontrado o
-    qué necesidades de coordinación tengo*.
-4.  Las posibles soluciones a los problemas comunes se han debatido al
-    final de las intervenciones individuales, y no durante las mismas.
-5.  Por cada problema o necesidad de coordinación reportado, se ha
-    elaborado una plan de acción para resolverlo.
-6.  En caso de que un miembro del equipo no haya encontrado problemas,
-    lo hace saber explícitamente durante su intervención.
-7.  Cada intervención se ha desarrollado de manera precisa y
-    sintética.
+2.  La dinámica de los *Daily Scrum Meeting* está interiorizada por cada miembro del equipo y no hace falta explicarla al inicio de cada reunión.
+3.  Cada intervención de un miembro del equipo ha seguido el formato *qué hice ayer, qué voy a hacer hoy, qué problemas he encontrado o qué necesidades de coordinación tengo*.
+4.  Las posibles soluciones a los problemas comunes se debaten al final de las intervenciones individuales, y no durante las mismas.
+5.  Por cada problema o necesidad de coordinación reportado, se elabora una plan de acción para resolverlo.
+6.  En caso de que un miembro del equipo no haya encontrado problemas, lo hace saber explícitamente durante su intervención.
+7.  Cada intervención se ha desarrollado de manera precisa y sintética.
+8.  La elaboración de los planes de acción es breve y no aborda más detalles de los necesarios. 
+9.  En caso de que haya miembros ausentes, éstos han hecho llegar su informe al grupo para que sea expuesto durante la reunión. 
 
-El incumplimiento del punto 1 supondrá una calificación de cero puntos
-en este apartado. Las violación del punto 2 supondrá una penalización de
-2/3 de los puntos asignados a este apartado. Cada violación de los
-puntos 3, 4 ó 5 se penalizará con 1/3 de los puntos asignados a este
-apartado. Cada violación del punto 6 se penalizará con 1/4 de los puntos
-asignados a este apartado. Finalmente, cada violación del punto 6 se
-penalizará con entre 5 y 10 puntos, hasta un máximo de la mitad de los
-puntos asignados a este apartado.
+El incumplimiento del punto 1 supondrá una calificación de cero puntos en este apartado. Las violación del punto 2 supondrá una penalización de 2/3 de los puntos asignados a este apartado. Cada violación de los puntos 3, 4, 5 ó 9  se penalizará con 1/3 de los puntos asignados a este apartado. Cada violación del punto 6 se penalizará con 1/4 de los puntos asignados a este apartado. Finalmente, cada violación del punto 7 y 8 se penalizará con entre 5 y 10 puntos, hasta un máximo de la mitad de los puntos asignados a este apartado.
 
 ### Gestión de las Tareas y del Tablero Kanban
 
@@ -342,29 +327,15 @@ puntos asignados a este apartado.
 | ------------ | ----------- |
 | Individual   | [Gestión y Seguimiento del Sprint](actividadesScrum#gestión-y-seguimiento-del-sprint) |
 
-En este apartado se evaluará que cada miembro de un *Scrum Team* sea
-capaz tanto de gestionar correctamente las tareas definidas dentro del
-*tablero Kanban* del equipo como de interpretar de manera adecuada el
-estado de dicho *tablero Kanban*. Para ello, se verificará el grado de
-cumplimiento de los siguientes elementos:
+En este apartado se evaluará que cada miembro de un *Scrum Team* sea capaz tanto de gestionar correctamente las tareas definidas dentro del *tablero Kanban* del equipo como de interpretar de manera adecuada el estado de dicho *tablero Kanban*. Para ello, se verificará el grado de cumplimiento de los siguientes elementos:
 
 1.  El alumno conoce las reglas de gestión de tablero *Kanban*.
-2.  El alumno es capaz de mover las tarjetas dentro de *Scrumdesk* de
-    acuerdo con las normas de gestión del tablero *Kanban*.
-3.  El alumno es capaz de modificar correctamente los valores de
-    *estimated*, *spent* y *remanining* de sus tareas.
-4.  El alumno es capaz de interpretar correctamente los valores de
-    *estimated*, *spent* y *remanining* de cualquier tarea del
-    *sprint*.
-5.  El alumno es capaz de explicar correctamente el por qué de los
-    valores de *estimated*, *spent* y *remanining* asignados a sus
-    tareas.
+2.  El alumno es capaz de mover las tarjetas dentro de *Scrumdesk* de    acuerdo con las normas de gestión del tablero *Kanban*.
+3.  El alumno es capaz de modificar correctamente los valores de *spent* y *remanining* de sus tareas.
+4.  El alumno es capaz de interpretar correctamente los valores de *estimated*, *spent* y *remanining* de cualquier tarea del *sprint*.
+5.  El alumno es capaz de explicar correctamente el porqué de los valores de *estimated*, *spent* y *remanining* asignados a sus tareas.
 
-El incumplimiento del punto 1 supondrá una calificación de cero puntos
-en este apartado. Cada violación de los puntos 2, 3 y 4 supondrá una
-penalización de 1/3 de los puntos asignados a este apartado. Cada
-violación del punto 5 se penalizará con 1/4 de los puntos asignados a
-este apartado.
+El incumplimiento del punto 1 supondrá una calificación de cero puntos en este apartado. Cada violación de los puntos 2, 3, 4 y 5 supondrá una penalización de hasta 10 puntos. 
 
 ### Interpretación del Sprint Burndown Chart
 
@@ -372,30 +343,17 @@ este apartado.
 | ------------ | ----------- |
 | Individual   | [Gestión y Seguimiento del Sprint](actividadesScrum#gestión-y-seguimiento-del-sprint) |
 
-En este apartado se evaluará que cada miembro de un *Scrum Team* sea
-capaz, mediante la utilización del *Sprint Burndown Chart*, tanto de
-argumentar cómo ha sido la evolución del *sprint* hasta la fecha, como
-de predecir cómo será el esfuerzo a realizar para poder terminar el
-sprint a tiempo. Para ello, se verificará que:
+En este apartado se evaluará que cada miembro de un *Scrum Team* sea capaz de interpretar un *Sprint Burndown Chart* tanto para analizar la evolución del *sprint* hasta una fecha concreta como para predecir cómo será el esfuerzo a realizar para poder terminar el *sprint* a tiempo. Para ello, se verificará que:
 
-1.  El alumno sea capaz de abrir el *Sprint Burndown Chart*.
-2.  El alumno sea capaz de utilizar la escala adecuada para razonar
-    sobre la evolución del *sprint*.
-3.  El alumno sea capaz de estimar cuál sería la fecha de finalización
-    prevista para cualquier día del *sprint*.
-4.  El alumno sea capaz de distinguir entre *progreso efectivo* y
-    *horas trabajadas*
-5.  El alumno sea capaz de explicar el por qué de la pendiente de la
-    gráfica entre dos días concretos del *sprint*.
-6.  El alumno sea capaz de razonar si el *sprint* se podrá terminar en
-    fecha bien o es necesario hacer un esfuerzo extra.
-7.  El alumno sea capaz de decir cuántas horas de trabajo restan para
-    la finalización del *sprint*.
+1.  El alumno es capaz de abrir el *Sprint Burndown Chart*.
+2.  El alumno es capaz de utilizar la escala adecuada para razonar sobre la evolución del *sprint*.
+3.  El alumno es capaz de estimar cuál sería la fecha de finalización   prevista para cualquier día del *sprint*.
+4.  El alumno es capaz de distinguir entre *progreso efectivo* y *horas trabajadas*
+5.  El alumno es capaz de explicar el porqué de la pendiente de la gráfica entre dos fechas concretas del *sprint*.
+6.  El alumno es capaz de razonar si el *sprint* se podrá terminar en fecha sin sobresfuerzos o es necesario hacer un esfuerzo extra.
+7.  El alumno es capaz de decir cuántas horas de trabajo restan para la finalización del *sprint*.
 
-El incumplimiento de los puntos 1 ó 2 supondrá una calificación de cero
-puntos en este apartado. Cada violación de los puntos 2, 3, 4, 5, 6 ó 7
-supondrá una penalización de 1/3 de los puntos asignados a este
-apartado.
+El incumplimiento de los puntos 1 ó 2 supondrá una calificación de cero puntos en este apartado. Cada violación de los puntos 2, 3, 4, 5, 6 ó 7 supondrá una penalización de entre 5 y 10 de los puntos asignados a este apartado.
 
 ### Gestión de la Configuración
 
@@ -403,13 +361,10 @@ apartado.
 | ------------ | ----------- |
 | Común al grupo   | [Gestión y Seguimiento del Sprint](actividadesScrum#gestión-y-seguimiento-del-sprint) |
 
-En este apartado se evaluará que el equipo respete tanto la [política de
-gestión de la configuración](politicaConfiguracion) como la [estructura de los
-repositorios](estructuraRepositorios). Para ello se verificará que el grupo no haya violado
-ninguna de las normas proporcionadas para estos dos elementos.
+En este apartado se evaluará que el equipo respete tanto la [política de gestión de la configuración](politicaConfiguracion) como la [estructura de los repositorios](estructuraRepositorios). Para ello se verificará que el grupo no haya violado ninguna de las normas proporcionadas para estos dos elementos.
 
-Cada incumplimiento de de una de estas normas supondrá una penalización
-de 1/3 de los puntos asignados a este apartado.
+Cada incumplimiento de una de estas normas supondrá una penalización
+de 10 de los puntos asignados a este apartado.
 
 ### Cumplimiento de la Definición de Completado
 
@@ -417,20 +372,11 @@ de 1/3 de los puntos asignados a este apartado.
 | -------------- | ----------- |
 | Común al grupo | [Product Review](actividadesScrum#product-review) |
 
-En este ítem se evaluará que el desarrollo de cada elemento del *Product
-Backlog* incluido dentro de un *sprint* determinado satisfaga la
-[definición de completado](definicionCompletado).
+En este elemento se evaluará que el desarrollo de cada elemento del *Product Backlog* incluido dentro de un *sprint* determinado satisfaga la [definición de completado](definicionCompletado).
 
-Cada incumplimiento de un punto entero de la definición de completado
-supondrá una penalización de 2/3 de los puntos asignados a este
-apartado. Este sería el caso, por ejemplo, en el que una *historia de
-usuario* desarrollada carezca de su correspondiente informe de calidad.
+Cada incumplimiento de un punto entero de la definición de completado supondrá una penalización de 2/3 de los puntos asignados a este apartado. Este sería el caso, por ejemplo, en el que una *historia de usuario* desarrollada carezca de su correspondiente informe de calidad.
 
-Cada incumplimiento parcial de un punto de la definición de completado
-supondrá una penalización de 1/3 de los puntos asignados a este
-apartado. Este sería el caso, por ejemplo, en el que faltase implementar
-una prueba de las definidas para una *historia de usuario* a
-desarrollar.
+Cada incumplimiento parcial de un punto de la definición de completado supondrá una penalización de 1/3 de los puntos asignados a este apartado. Este sería el caso, por ejemplo, en el que faltase implementar una prueba de las definidas para una *historia de usuario* a desarrollar.
 
 ### Satisfacción del Product Owner
 
@@ -438,32 +384,12 @@ desarrollar.
 | -------------- | ----------- |
 | Común al grupo | [Product Review](actividadesScrum#product-review) |
 
-En este apartado se evaluará tanto la adecuación del producto
-desarrollado a las expectativas y deseos iniciales del *Product Owner*
-como la confianza y seguridad que el *equipo de desarrollo* sea capaz de
-transmitir al *Product Owner* durante el desarrollo del *sprint*. Se
-trata de una calificación en gran parte subjetiva que dependerá de las
-sensaciones que el equipo de desarrollo haya transmitido al *Product
-Owner* durante el desarrollo del *sprint*. La calificación representa,
-en cierta forma, la percepción que tenga en *Product Owner* del equipo
-de desarrollo como un grupo de profesionales cualificados que son
-capaces de crear un producto en tiempo y forma acorde a sus necesidades
+En este apartado se evaluará tanto la adecuación del producto desarrollado a las expectativas y deseos iniciales del *Product Owner*como la confianza y seguridad que el *equipo de desarrollo* sea capaz de transmitir al *Product Owner* durante el desarrollo del *sprint*. Se trata de una calificación en gran parte subjetiva que dependerá de las sensaciones que el equipo de desarrollo haya transmitido al *Product Owner* durante el desarrollo del *sprint*. La calificación representa, en cierta forma, la percepción que tenga en *Product Owner* del equipo de desarrollo como un grupo de profesionales cualificados que son capaces de crear un producto en tiempo y forma acorde a sus necesidades
 reales.
 
-Si el *Product Owner* se considera *muy satisfecho*, la calificación en
-este apartado será siempre superior a los 3/4 de los puntos asignados a
-este apartado. Si el *Product Owner* se considera *satisfecho*, la
-calificación en este apartado será siempre superior a 1/2 de los puntos
-asignados a este apartado, e inferior a los 3/4. Si el *Product Owner*
-se considera *algo insatisfecho*, la calificación en este apartado será
-siempre inferior a 1/2 de los puntos asignados a este apartado, pero
-superior a 1/4. Por último, si el *Product Owner* se considera *muy
-insatisfecho*, la calificación en este apartado será inferior a 1/4 de
-los puntos asignados a este apartado.
+Si el *Product Owner* se considera *muy satisfecho*, la calificación en este apartado será siempre superior a los 3/4 de los puntos asignados a este apartado. Si el *Product Owner* se considera *satisfecho*, la calificación en este apartado será siempre superior a 1/2 de los puntos asignados a este apartado, e inferior a los 3/4. Si el *Product Owner* se considera *algo insatisfecho*, la calificación en este apartado será siempre inferior a 1/2 de los puntos asignados a este apartado, pero superior a 1/4. Por último, si el *Product Owner* se considera *muy insatisfecho*, la calificación en este apartado será inferior a 1/4 de los puntos asignados a este apartado.
 
-En el último *sprint, la calificación de este ítem vendrá determinada
-fundamentalmente por la capacidad del equipo de atender las sugerencias
-de mejora realizadas por el*Product Owner\* en los *sprints* anteriores.
+En el último *sprint*, la calificación de este ítem vendrá determinada fundamentalmente por la capacidad del equipo de atender las sugerencias de mejora realizadas por el *Product Owner* en los *sprints* anteriores.
 
 ### Ejecución de la Retrospectiva
 
@@ -471,30 +397,16 @@ de mejora realizadas por el*Product Owner\* en los *sprints* anteriores.
 | -------------- | ----------- |
 | Común al grupo | [Sprint Retrospective](actividadesScrum#sprint-retrospective)  |
 
-En este ítem se evaluará que la *retrospectiva* de un determinado
-*sprint* haya estado correctamente organizada y ejecutada. Para ello, el
-grupo deberá haber seleccionado una dinámica de grupo orientada a la
-generación de ideas y haber ejecutado dicha dinámica correctamente de
-acuerdo con sus reglas. Para ello, se prestará especial atención a que:
+En este ítem se evaluará que la *retrospectiva* de un determinado *sprint* haya estado correctamente organizada y ejecutada. Para ello, el grupo deberá haber seleccionado una dinámica de grupo orientada a la generación de ideas y haber ejecutado dicha dinámica correctamente conforme a sus reglas. Para ello, se verificará que:
 
-1.  La *retrospectiva* haya estado planificada.
-2.  La *retrospectiva* haya estado coordinada.
-3.  La dinámica seleccionada para ejecutar la *retrospectiva* sea
-    adecuada.
-4.  La dinámica se haya desarrollado conforme sus reglas.
-5.  Los miembros del equipo hayan mostrado una actitud profesional
-    durante toda la dinámica que favorezca la productividad y
-    efectividad de la actividad.
-6.  Los miembros del equipo se hayan esforzado por realizar
-    intervenciones precisas y sintéticas.
+1. La *retrospectiva* esté correctamente planificada.
+2. La *retrospectiva* esté correctamente coordinada.
+3. La dinámica seleccionada para ejecutar la *retrospectiva* es adecuada.
+4. La dinámica se ha desarrollado conforme sus reglas.
+5. Los miembros del equipo han mostrado durante toda la dinámica una actitud profesional que favorece la productividad y la efectividad de la actividad.
+6. Los miembros del equipo se han esforzado por realizar intervenciones precisas y sintéticas.
 
-El incumplimiento de los puntos 1 ó 2 supondrá una calificación de cero
-puntos en este apartado. El incumplimiento del punto 3 supondrá una
-penalización de hasta 2/3 de los puntos asignados a este apartado. Cada
-violación del punto 4 supondrá una penalización de 1/4 de los puntos
-asignados a este apartado. Las violaciones del punto 5 podrán suponer,
-como máximo, una penalización global de hasta 1/3 de los puntos
-asignados a este apartado.
+El incumplimiento de los puntos 1 ó 2 supondrá una calificación de cero puntos en este apartado. El incumplimiento del punto 3 supondrá una penalización de hasta 2/3 de los puntos asignados a este apartado. Cada violación del punto 4 supondrá una penalización de 1/4 de los puntos asignados a este apartado. Las violaciones del punto 5 y 6 podrán suponer, como máximo, una penalización global de hasta 1/3 de los puntos asignados a este apartado.
 
 ### Resultados de la Retrospectiva
 
@@ -502,51 +414,19 @@ asignados a este apartado.
 | -------------- | ----------- |
 | Común al grupo | [Sprint Retrospective](actividadesScrum#sprint-retrospective)  |
 
-En este ítem se evaluará que, como resultado de ejecutar cada
-*retrospectiva* se generen planes de acciones adecuados para un número
-adecuado de aspectos tanto positivos como negativos a potenciar o
-mitigar durante el siguiente *sprint*. Para ello, se prestará especial
-atención a que:
+En este ítem se evaluará que, como resultado de ejecutar cada *retrospectiva*, se generen planes de mejora continua adecuados para un número adecuado de aspectos tanto positivos como negativos a potenciar o mitigar durante el siguiente *sprint*. Para ello, se prestará especial atención a que:
 
-1.  Los resultados de la retrospectiva sean conformes a la plantilla
-    proporcionada.
-2.  Los aspectos positivos y negativos identificados durante las
-    *retrospectivas* contengan elementos que durante el desarrollo del
-    *sprint* haya resultado obvio que eran beneficiosos o
-    perjudiciales.
-3.  El número de aspectos tanto positivos como negativos identificados
-    es amplio. Con carácter general, se considerará un número
-    *suficientemente amplio* cuando haya al menos un aspecto positivo
-    y un aspecto negativo identificado por cada miembro de un equipo;
-    y un *número adecuadamente amplio* cuando haya al menos un aspecto
-    positivo o un aspecto negativo por cada miembro del grupo.
-4.  Los planes de acción tanto para los aspectos positivos como
-    negativos contienen acciones concretas a realizar en el siguiente
-    *sprint* y no se quedan en simples *propósitos de año nuevo*.
-5.  El plan de acción cada aspecto positivo o negativo contiene una
-    solución coherente que permite potenciar o mitigar,
-    respectivamente, dicho aspecto.
-6.  La descripción de cada aspecto positivo o negativo sea correcta y
-    fácil de entender.
-7.  La descripción de cada aspecto positivo o negativo es precisa y
-    sintética.
+1.  Los resultados de la retrospectiva sean conformes a la plantilla    proporcionada.
+2.  Los aspectos positivos y negativos identificados durante las   *retrospectivas* incluyen elementos que durante el desarrollo del *sprint* haya resultado obvio que eran beneficiosos o perjudiciales.
+3.  El número de aspectos tanto positivos como negativos identificados es amplio. Con carácter general, se considerará un número *suficientemente amplio* cuando haya al menos un aspecto positivo y un aspecto negativo identificado por cada miembro de un equipo; y un *número adecuadamente amplio* cuando haya al menos un aspecto positivo o un aspecto negativo por cada miembro del grupo.
+4.  Los planes de acción tanto para los aspectos positivos como negativos contienen acciones concretas a realizar en el siguiente *sprint* y no se quedan en simples *propósitos de año nuevo*.
+5.  El plan de acción cada aspecto positivo o negativo contiene una solución coherente que permite potenciar o mitigar, respectivamente, dicho aspecto.
+6.  La descripción de cada aspecto positivo o negativo es correcta y fácil de entender.
+7.  La descripción de cada aspecto positivo o negativo es precisa y sintética.
 
-El incumplimiento del punto 1 supondrá una calificación de cero puntos
-en este apartado. Cada violación del punto 2 supondrá una penalización
-de 1/2 de los puntos asignados a este apartado. Respecto al punto 3,
-cuando el número de aspectos identificados se considere *suficientemente
-amplio* no se aplicará penalización alguna. Cuando el número de aspectos
-identificados sea simplemente *adecuadamente amplio* se aplicará una
-penalización de 1/3 de los puntos asignados a este apartado. Cuando el
-número de aspectos identificados no se pueda considerar *adecuadamente
-amplio*, se aplicará una penalización de 3/4 de los puntos asignados a
-este apartado.
+El incumplimiento del punto 1 supondrá una calificación de cero puntos en este apartado. Cada violación del punto 2 supondrá una penalización de 1/2 de los puntos asignados a este apartado. Respecto al punto 3, cuando el número de aspectos identificados se considere *suficientemente amplio* no se aplicará penalización alguna. Cuando el número de aspectos identificados sea simplemente *adecuadamente amplio* se aplicará una penalización de 1/4 de los puntos asignados a este apartado. Cuando el número de aspectos identificados no se pueda considerar *adecuadamente amplio*, se aplicará una penalización de 3/4 de los puntos asignados a este apartado.
 
-Cada violación del punto 4 ó 5 supondrá una penalización de 1/8 de los
-puntos asignados a este apartado. Finalmente, cada violación de los
-puntos 6 ó 7 supondrá una penalización de 1/10 de los puntos asignados a
-este apartado, no pudiendo exceder el total de estas penalizaciones 1/2
-de los puntos asignados a este apartado.
+Cada violación del punto 4 ó 5 supondrá una penalización de 10 puntos. Finalmente, cada violación de los puntos 6 ó 7 supondrá una penalización de 5 de los puntos asignados a este apartado, no pudiendo exceder el total de estas penalizaciones 1/2 de los puntos asignados a este apartado.
 
 ### Manual de Usuario
 
@@ -554,26 +434,16 @@ de los puntos asignados a este apartado.
 | -------------- | ----------- |
 | Común al grupo | [Product Review](actividadesScrum#product-review) |
 
-Este ítem evalúa la claridad y corrección del manual de usuario creado
-para *historia de usuario* desarrollada. Para ello, se verificará que:
+Este ítem evalúa la claridad y corrección del manual de usuario creado para las *historias de usuario* desarrolladas. Para ello, se verificará que:
 
-1.  Por cada *historia de usuario* exista una entrada adecuada en el
-    manual de usuario donde se explique el funcionamiento de dicha
-    historia de usuario.
-2.  En el caso de manuales escritos, las capturas de pantalla indican
-    claramente, de manera resaltada, los lugares referenciados desde
-    el texto.
-3.  En el caso de manuales en formato vídeo, se puede ver con
-    precisión qué acciones hay que realizar.
+1.  Por cada *historia de usuario* exista una entrada adecuada en el manual de usuario donde se explique el funcionamiento de dicha historia de usuario.
+2.  En el caso de manuales escritos, las capturas de pantalla indican claramente, de manera resaltada, los lugares referenciados desde el texto.
+3.  En el caso de manuales en formato vídeo, se puede ver con precisión qué acciones hay que realizar.
 4.  La calidad de las imágenes es adecuada y favorece su legibilidad.
 5.  Las descripciones proporcionadas son fáciles de seguir y entender.
 6.  Las descripciones proporcionadas son precisas y sintéticas.
 
-El incumplimiento del punto 1 supondrá una calificación de cero puntos
-en este apartado. Cada violación de los puntos 2, 3 ó 4 supondrá una
-penalización de 1/3 de los puntos asignados a este apartado. Cada tres
-violaciones de los puntos 5 ó 6 supondrán una penalización de 1/3 de los
-puntos asignados a este apartado.
+El incumplimiento del punto 1 supondrá una calificación de cero puntos en este apartado. Cada violación de los puntos 2, 3 ó 4 supondrá una penalización de 1/3 de los puntos asignados a este apartado. Cada tres violaciones de los puntos 5 ó 6 supondrán una penalización de 1/3 de los puntos asignados a este apartado.
 
 ### Test sobre Metodologías Ágiles
 
@@ -581,33 +451,12 @@ puntos asignados a este apartado.
 | -------------- | ----------- |
 | Común al grupo |  Prueba Escrita |
 
-Una vez finalizado los *sprints*, se realizará una pequeña prueba
-escrita con dos objetivos separados: (1) confirmar que cada alumno ha
-participado de manera activa en el desarrollo del proyecto integrado y
-no se ha limitado a vivir del trabajo de sus compañeros de equipo; y,
-(2) verificar que el alumno entiende ciertos principios de las técnicas
-ágiles.
+Una vez finalizado los *sprints*, se realizará una pequeña prueba escrita con dos objetivos separados: (1) confirmar que cada alumno ha participado de manera activa en el desarrollo del proyecto integrado y no se ha limitado a vivir del trabajo de sus compañeros de equipo; y, (2) verificar que el alumno entiende ciertos principios de las técnicas ágiles.
 
-Para verificar estos dos objetivos, el alumno deberá responder a 6
-preguntas cortas elaborando para ello un cierto razonamiento. Algunas de
-estas preguntas se podrán responder fácilmente a partir de la
-experiencia adquirida durante el desarrollo del proyecto integrado ya
-que se referirán a acciones que el alumno, en caso de que haya
-participado activamente en el proyecto, deberá haber ejecutado en
-diversas ocasiones. Otras preguntas cuestionarán el porqué de ciertas
-prácticas ágiles, sirviendo para demostrar que el alumno además de haber
-realizado ciertas actividades, comprende el fundamento del por qué esas
-actividades son como son, no habiéndose limitado simplemente a seguir
+Para verificar estos dos objetivos, el alumno deberá responder a 8 preguntas cortas elaborando para ello un cierto razonamiento. Cuatro de estas preguntas se podrán responder fácilmente a partir de la experiencia adquirida durante el desarrollo del proyecto integrado ya que se referirán a acciones que el alumno, en caso de que haya participado activamente en el proyecto, deberá haber ejecutado en diversas ocasiones. Las otras cuatro preguntas cuestionarán el porqué de ciertas prácticas ágiles, sirviendo para demostrar que el alumno además de haber realizado ciertas actividades, comprende el fundamento del por qué esas actividades son como son, no habiéndose limitado simplemente a seguir
 órdenes como si de un autómata se tratase.
 
-Una calificación inferior a 3 en esta prueba indicaría que el alumno o
-bien no ha participado activamente en el proyecto integrado, habiéndose
-simplemente beneficiado del trabajo de sus compañeros; o bien ha
-adquirido un muy escaso conocimiento de las técnicas de desarrollo ágil,
-o ambas cosas a la vez. En cualquier caso, si se diese esta situación,
-el alumno tendría el proyecto integrado temporalmente suspenso, hasta
-que el equipo docente analice en detalle la situación y decida sobre la
-solución más adecuada para cada caso en particular.
+Una calificación inferior a 4 en esta prueba indicaría que el alumno no ha participado activamente en el proyecto integrado, habiéndose simplemente beneficiado del trabajo de sus compañeros. Si se diese esta situación el alumno tendría el proyecto integrado temporalmente suspenso, hasta que el equipo docente analice en detalle la situación y decida sobre la solución más adecuada para cada caso en particular.
 
 <!-- | Calificación   | Actividades |
 | -------------- | ----------- |
