@@ -35,7 +35,8 @@ Como mínimo, esta carpeta deberá contener:
     resaltando las conexiones entre las clases de la *vista*, el
     *modelo*, y el *presentador*; mediante un diagrama de clases UML.
 
-Ambos modelos se almacenarán en forma de modelo MagicDraw.
+Para realizar ambos modelos se podrá utilizar la herramienta que se considere oportuna.
+Se recomienda utilizar el formato utilizado en los modelos iniciales suministrados
 
 ### Carpeta `Tutorials`
 
