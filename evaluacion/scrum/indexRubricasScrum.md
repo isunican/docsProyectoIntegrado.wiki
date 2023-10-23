@@ -374,7 +374,7 @@ de 10 de los puntos asignados a este apartado.
 
 En este elemento se evaluará que el desarrollo de cada elemento del *Product Backlog* incluido dentro de un *sprint* determinado satisfaga la [definición de completado](definicionCompletado).
 
-Cada incumplimiento de un punto entero de la definición de completado supondrá una penalización de 2/3 de los puntos asignados a este apartado. Este sería el caso, por ejemplo, en el que una *historia de usuario* desarrollada carezca de su correspondiente informe de calidad.
+Cada incumplimiento de un punto entero de la definición de completado supondrá una penalización de 2/3 de los puntos asignados a este apartado. Este sería el caso, por ejemplo, en el que el sprint carezca de su correspondiente informe de calidad.
 
 Cada incumplimiento parcial de un punto de la definición de completado supondrá una penalización de 1/3 de los puntos asignados a este apartado. Este sería el caso, por ejemplo, en el que faltase implementar una prueba de las definidas para una *historia de usuario* a desarrollar.
 
