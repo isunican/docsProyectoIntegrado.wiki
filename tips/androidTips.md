@@ -5,6 +5,7 @@
 Estas son funcionalidades básicas que se **asumen conocidas** a la hora de estimar los **esfuerzos** de las historias de usuario
 
 - Obtener geolocalización actual: https://developer.android.com/training/location/retrieve-current
+  - Se recomienda usar el método `getCurrentLocation` en vez de `getLastLocation`
 
 - Cargar una imagen a partir de su URL en un ImageView: 
   - `Picasso.get().load("URL de la imagen").into(imageView);`
