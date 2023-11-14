@@ -45,14 +45,11 @@ Con posterioridad a la realización de los sprints, cada grupo tendrá que prepa
   - Arquitectura de la aplicación
   - Modelo de datos
 - Capturas de pantalla de la interfaz gráfica de usuario
-- Principales problemas encontrados y soluciones encontradas
+- Principales problemas de calidad interna, externa y en uso encontrados
 
 Finalizada la presentación de un grupo se pasará a un turno de preguntas en el que tanto profesores como el resto de grupos podrán realizar preguntas.
 
-Para la evaluación de este elemento se tendrán en cuenta los siguientes aspectos:
-- Presentación
-- Calidad de producto de la aplicación, tanto la calidad final, como su evolución a lo largo de los sprints
-- Inspección del código final
+Para la evaluación de este elemento se tendrán en cuenta los contenidos de la presentación.
 
 
 ## Realización de Checklist 
