@@ -10,9 +10,9 @@ En la siguiente tabla se especifican los elementos del Proyecto Integrado que se
 |-------------------------------------------------------|:----------:|-----------------|:----------------------------------:|
 | [Informes de Calidad](#informes-de-calidad)           | Grupo      | Durante Sprints | 10%                                |
 | [Evaluación SonarCloud](#evaluación-sonarcloud)       | Individual | Durante Sprints | 10%                                |
-| [Calidad de la Aplicación](#calidad-de-la-aplicación) | Grupo      | Después Sprints | 20%                                |
-| [Realización de Checklist](#realización-de-checklist) | Grupo      | Después Sprints | 10%                                |
-| [Realización de Auditoría](#realización-de-auditoría) | Grupo      | Después Sprints | 10%                                |
+| [Calidad de Producto](#calidad-de-la-aplicación) | Grupo      | Después Sprints | 20%                                |
+| [Calidad de Proceso: Checklist](#realización-de-checklist) | Grupo      | Después Sprints | 10%                                |
+| [Calidad de Proceso: Auditoría](#realización-de-auditoría) | Grupo      | Después Sprints | 10%                                |
 
 
 ## Informes de Calidad
