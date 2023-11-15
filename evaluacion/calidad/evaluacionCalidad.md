@@ -36,7 +36,7 @@ Esta evaluación se realizará de manera individual a cada miembro, a lo largo d
 
 ## Calidad de la Aplicación 
 
-El objetivo de este elemento es evaluar la calidad de la aplicación resultante una vez terminados todos los sprints.
+El objetivo de este elemento es evaluar la calidad de la aplicación a lo largo de los sprints.
 
 Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describan los siguientes puntos:
 
