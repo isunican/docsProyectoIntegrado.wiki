@@ -140,7 +140,7 @@ configuración `test.yml`.
 
 Los alumnos deberán comprobar que se realiza la integración continua de
 su proyecto inicial de forma satisfactoria. Para ello deberán subir
-algún cambio al repositorio github (en la rama `master` o `develop`) y
+algún cambio al repositorio github (en la rama `main` o `develop`) y
 comprobar el resultado de la integración en la interfaz de GitHub.
 
 ## SourceTree/GitKraken/SmartGit

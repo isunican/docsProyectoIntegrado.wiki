@@ -50,7 +50,7 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
 - [ ] Se ha generado un fichero *.apk* que contiene el producto completo
     desarrollado hasta el momento más el nuevo elemento del *Product
     Backlog* implementado.
-- [ ] La nueva versión del producto está integrada en la rama `master` y
+- [ ] La nueva versión del producto está integrada en la rama `main` y
     convenientemente etiquetada.
 - [ ] El *Product Owner* ha confirmado que el nuevo elemento del *Product
     Backlog* implementado se ajusta a lo esperado y acordado.

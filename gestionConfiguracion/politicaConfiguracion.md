@@ -11,7 +11,7 @@ deberán existir las ramas que se describen a continuación.
 
 **Ramas Principales**
 
-`master`
+`main`
 
 > Constituye la rama principal del proyecto. Esta rama debe contener
 > únicamente versiones del producto software que sean resultados
@@ -56,7 +56,7 @@ deberán existir las ramas que se describen a continuación.
 > Una `release branches` se utiliza para realizar en ella todas las
 > tareas que sean comunes a la preparación de una nueva versión
 > operativa del producto, de manera previa a su integración en
-> `master`. Ejemplos de estos trabajos para el caso concreto del
+> `main`. Ejemplos de estos trabajos para el caso concreto del
 > proyecto integrado se detallan en la sección [trabajos en la release
 > branch](#trabajos-en-la-release-branch). El tiempo de vida de una
 > `release branch` está limitado a un *sprint*.
@@ -67,7 +67,7 @@ deberán existir las ramas que se describen a continuación.
 > detectados en versiones en producción del producto y que necesitan
 > ser solucionados de manera urgente, sin poder esperar a ser
 > planificados para su desarrollo dentro de un *sprint*. En este caso,
-> se crea una rama directamente desde la versión de `master` que haya
+> se crea una rama directamente desde la versión de `main` que haya
 > que corregir y se realiza en ella todo el trabajo que sea necesario
 > para eliminar el *bug* detectado. Aunque el *bug* se corrija sin
 > planificación previa, es convenientemente que satisfaga también la
@@ -79,7 +79,7 @@ deberán existir las ramas que se describen a continuación.
 
 ## Reglas de Gestión de la Configuración
 
-> :ledger: **NOTA** <br/> Estas reglas asumen que las ramas `master` y `develop` existen en el
+> :ledger: **NOTA** <br/> Estas reglas asumen que las ramas `main` y `develop` existen en el
 repositorio centralizado del equipo.
 
 1.  Cada elemento del *Product Backlog* a desarrollar deberá
@@ -118,12 +118,12 @@ repositorio centralizado del equipo.
     Estos trabajos se detallan en la sección [trabajos en la release
     branch](#trabajos-en-la-release-branch).
 6.  Cuando el trabajo contenido en la rama `release` esté terminado,
-    dicha rama se fusionará con las ramas `master` y `develop`. En ambos
+    dicha rama se fusionará con las ramas `main` y `develop`. En ambos
     casos la fusión debe hacerse siempre de forma recursiva[^2], por lo
     que deberá aparecer un único *commit* nuevo en la rama destino como
     resultado de la fusión.
-7.  Tras integrar la `release branch` en `master`, el *commit* generado
-    en la rama *master* deberá etiquetarse como `vXX.YY.ZZ`, donde
+7.  Tras integrar la `release branch` en `main`, el *commit* generado
+    en la rama *main* deberá etiquetarse como `vXX.YY.ZZ`, donde
     `XX.YY.ZZ` es el correspondiente número de versión. Este número de
     versión deberá ser conforme al [esquema de
     versionado](#esquema-de-versionado) del proyecto integrado.

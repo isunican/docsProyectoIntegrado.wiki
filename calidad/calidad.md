@@ -70,7 +70,7 @@ como herramienta de análisis de calidad del producto, y SonarCloud
 como lugar en el que almacenar los resultados.
 
 El análisis se lanza automáticamente en cada integración en las ramas
-`develop` y `master`, mediante la configuración de Github Actions ya
+`develop` y `main`, mediante la configuración de Github Actions ya
 establecida. El análisis también puede lanzarse de manera local mediante
 el siguiente comando, que debe ser lanzado desde el directorio raíz del
 proyecto Android:
