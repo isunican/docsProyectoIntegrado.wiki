@@ -133,8 +133,8 @@ sonar {
         property "sonar.host.url", "https://sonarcloud.io"
         property "sonar.organization", "isuc"
         property "sonar.login", "120537998e2c122476f30cade8d4a25865210fa6"
-        property "sonar.projectKey", "App-Calculadora-Juan"
-        property "sonar.projectName", "App-Calculadora-Juan"
+        property "sonar.projectKey", "Nombre-Proyecto"  // cambiar a tu propio nombre
+        property "sonar.projectName", "Nombre-Proyecto" // cambiar a tu propio nombre
 
         // I need this property to avoid the error where sonarqube does not close some files and
         // prevents a clean afterwards
