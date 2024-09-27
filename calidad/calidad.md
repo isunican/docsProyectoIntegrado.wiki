@@ -96,14 +96,15 @@ análisis de SonarQube.
 ```groovy
 plugins {
     id 'com.android.application'
-    id "org.sonarqube" version "4.0.0.2929"
-    id 'jacoco'
+
+    id "org.sonarqube" version "5.1.0.4882"
+    id "jacoco"
 }
 
 apply plugin: "jacoco"
 
 jacoco {
-    toolVersion = '0.8.10'
+    toolVersion = '0.8.12'
 }
 
 tasks.withType(Test) {
@@ -118,23 +119,22 @@ task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest']) {
         html.required = true
     }
 
-    def fileFilter = ['**/R.class', '**/R$*.class', '**/BuildConfig.*', '**/Manifest*.*', '**/*Test*.*', 'android/**/*.*']
+    def fileFilter = ['**/R.class', '**/R$*.class', '**/BuildConfig.*', '**/Manifest*.*', '**/*Test*.*', 'android/**/*.*', 'hilt**', 'dagger']
     def mainSrc = "$project.projectDir/src/main/java"
-    def javaTree = fileTree(dir: "$project.buildDir/intermediates/javac/debug/classes", excludes: fileFilter)
+    def javaTree = fileTree(dir: "$project.buildDir/intermediates/javac/debug/compileDebugJavaWithJavac/classes", excludes: fileFilter)
 
     sourceDirectories.setFrom(files([mainSrc]))
     classDirectories.setFrom(files([javaTree]))
     executionData.setFrom(fileTree(dir: project.buildDir, includes: ['jacoco/testDebugUnitTest.exec', 'outputs/code-coverage/connected/*coverage.ec']))
 }
 
-// to launch sonar: ./gradlew clean jacocoTestReport sonarqube
 sonar {
     properties {
         property "sonar.host.url", "https://sonarcloud.io"
         property "sonar.organization", "isuc"
         property "sonar.login", "120537998e2c122476f30cade8d4a25865210fa6"
-        property "sonar.projectKey", "Calculadora-Juan"
-        property "sonar.projectName", "Calculadora-Juan"
+        property "sonar.projectKey", "App-Calculadora-Juan"
+        property "sonar.projectName", "App-Calculadora-Juan"
 
         // I need this property to avoid the error where sonarqube does not close some files and
         // prevents a clean afterwards
