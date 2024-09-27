@@ -91,7 +91,7 @@ Asimismo se integra la librería Jacoco (Java Code Coverage), para capturar
 los resultados de la cobertura de los tests, e integrarlos dentro del 
 análisis de SonarQube.
 
-**build.gradle (module)**
+**build.gradle (module :app)**
 
 ```groovy
 plugins {
