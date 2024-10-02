@@ -148,6 +148,20 @@ sonar {
 
 ```
 
+Para que en sonarcloud aparezca la información de la cobertura de pruebas de interfaz de usuario, asegurarse también de que en la sección `BuildTypes` aparece `testCoverageEnabled true`:
+
+```groovy
+buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            testCoverageEnabled true
+        }
+    }
+```
+
 ### Complemento SonarLint para Android Studio
 
 Existe un complemento que podemos instalar en Android Studio para
