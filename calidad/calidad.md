@@ -112,7 +112,7 @@ tasks.withType(Test) {
     jacoco.excludes = ['jdk.internal.*'] // needed to support roboelectric with jacoco
 }
 
-task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest']) {
+task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest', 'connectedAndroidTest']) {
 
     reports {
         xml.required = true
@@ -125,16 +125,16 @@ task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest']) {
 
     sourceDirectories.setFrom(files([mainSrc]))
     classDirectories.setFrom(files([javaTree]))
-    executionData.setFrom(fileTree(dir: project.buildDir, includes: ['jacoco/testDebugUnitTest.exec', 'outputs/code-coverage/connected/*coverage.ec']))
+    executionData.setFrom(fileTree(dir: project.buildDir, includes: ['outputs/unit_test_code_coverage/debugUnitTest/testDebugUnitTest.exec', 'outputs/code_coverage/debugAndroidTest/connected/*/coverage.ec']))
 }
 
 sonar {
     properties {
         property "sonar.host.url", "https://sonarcloud.io"
         property "sonar.organization", "isuc"
-        property "sonar.login", "120537998e2c122476f30cade8d4a25865210fa6"
-        property "sonar.projectKey", "Nombre-Proyecto"  // cambiar a tu propio nombre
-        property "sonar.projectName", "Nombre-Proyecto" // cambiar a tu propio nombre
+        property "sonar.token", "120537998e2c122476f30cade8d4a25865210fa6"
+        property "sonar.projectKey", "App-Gasolineras-Grupo1"
+        property "sonar.projectName", "App-Gasolineras-Grupo1"
 
         // I need this property to avoid the error where sonarqube does not close some files and
         // prevents a clean afterwards
@@ -142,9 +142,10 @@ sonar {
 
         // this property is deprecated, now I use the xml file defined below it
         // property "sonar.jacoco.reportPaths", "${project.buildDir}/jacoco/testDebugUnitTest.exec"
-        property "sonar.coverage.jacoco.xmlReportPaths", "${project.buildDir}/reports/jacoco/jacocoTestReport/jacocoTestReport.xml"
+        property "sonar.coverage.jacoco.xmlReportPaths", "${project.buildDir}/reports/jacoco/jacocoTestReport/jacocoTestReport.xml, ${project.buildDir}/reports/coverage/androidTest/debug/connected/report.xml"
     }
 }
+
 ```
 
 ### Complemento SonarLint para Android Studio
