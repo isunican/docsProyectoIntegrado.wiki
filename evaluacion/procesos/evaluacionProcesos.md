@@ -40,12 +40,12 @@ sprints y la evolución del grupo a lo largo del desarrollo del proyecto.
 Cada historia de usuario ha de contar con un plan de pruebas, que
 incluirá:
 
-1.  La especificación de las pruebas de aceptación acordadas con el
-    *Product Owner*.
+1.  El nombre e identificador de la historia de usuario (para poder consultar las pruebas de aceptación acordadas con el
+    *Product Owner*).
 2.  La especificación de las pruebas de interfaz de usuario.
 3.  La enumeración de aquellos métodos que sean susceptibles de prueba
-    unitaria (o de integración) a consecuencia de la implementación de
-    la historia de usuario, bien por ser nuevos o por ser necesario
+    unitaria o de integración a consecuencia de la implementación de
+    la historia de usuario, bien por ser nuevos o por
     modificar su comportamiento.
 4.  De los métodos enumerados en el apartado anterior, la
     especificación de los casos de prueba unitarios o de integración
@@ -78,7 +78,7 @@ que sean fácilmente identificables el/los caso/s de prueba que cada test
 implementa.
 
 Se exige que cada historia de usuario tenga codificados y ejecutados al
-menos dos tests unitarios o de integración y uno de interfaz de usuario.
+menos dos tests unitarios o de integración y uno de interfaz de usuario o, en su defecto, se justifique la ausencia de necesidad de realización de nuevas pruebas. Esta justificación deberá realizarse en la validación del plan de pruebas de la primera semana del Sprint.
 
 ## Mecanismo para mejorar la calificación individual obtenida en un sprint
 
@@ -108,3 +108,5 @@ dos opciones:
         anterior).
     -   Esa rama, una vez resueltos los errores, se fusionará con la
         rama develop en el sprint actual.
+    
+    Si se elige esta opción la nota máxima a la que se podrá optar en ese apartado será de 8.
