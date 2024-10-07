@@ -30,6 +30,7 @@
     * [SourceTree/GitKraken/SmartGit](herramientas#sourcetreegitkrakensmartgit)
     * [Android Studio](herramientas#android-studio)
     * [SonarQube para proyectos Android](herramientas#sonarqube-para-proyectos-android)
+    * [PlantUML](herramientas#plantuml)
     * [Magic Draw](herramientas#magic-draw)
     * [Acceder a servicio REST](herramientas#acceder-a-servicio-rest)
 * [Trucos y Recursos](tips)
