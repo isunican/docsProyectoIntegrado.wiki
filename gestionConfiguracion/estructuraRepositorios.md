@@ -39,8 +39,8 @@ Para realizar ambos modelos se podrá utilizar la herramienta que se considere o
 Se recomienda utilizar el formato utilizado en los modelos iniciales suministrados.
 
 Los diagramas iniciales están creados con [PlantUML](https://plantuml.com/class-diagram).
-Para generar una imagen png o jpg de estos diagramas `.puml` se puede utilizar el 
-[servidor oficial de PlantUML](https://www.plantuml.com/plantuml/uml/)
+Para generar una imagen png a partir de estos ficheros `.puml` se puede utilizar el 
+[servidor oficial de PlantUML](https://www.plantuml.com/plantuml/uml/).
 
 ### Carpeta `Tutorials`
 
