@@ -195,32 +195,24 @@ análisis y gestión de las incidencias de calidad, pudiendo además
 sincronizar dicho complemento con nuestro servidor de modo que se
 utilicen las reglas definidas en nuestra organización.
 
-> :ledger: **NOTA** <br/> Durante el desarrollo del proyecto integrado, no será necesario que el
-alumno lance el analizador desde terminal, ya que en el proceso de
-integración continua se realiza automáticamente, tal y como está
-configurado en el fichero `test.yml` proporcionado en el proyecto
-inicial.
+> :ledger: **NOTA** <br/> Durante el desarrollo del proyecto integrado, 
+no será necesario que el alumno lance el analizador desde la terminal, 
+ya que este análisis ya se lanza automáticamente durante el proceso de
+integración continua, tal y como está configurado en el fichero de 
+configuración de Github Actions.
 
 ### Acciones Requeridas
 
--   Los alumnos deberán ser capaces de lanzar un análisis desde línea de
-    comandos y subirlo al servidor SonarCloud. Para ello, en el proyecto
-    inicial se les propocionará el fichero `gradle.build` con la
-    configuración necesaria, de modo que únicamente deberán ejecutar el
-    comando `gradlew.bat clean jacocoTestReport sonarqube` o
-    `./gradlew clean jacocoTestReport sonarqube` en la raíz del
-    proyecto.
-
-> :ledger: **NOTA** <br/> Para hacer que el informe de sonar incluya la cobertura de pruebas habrá
-que lanzar antes `gradlew.bat test` para que genere los ficheros
-correspondientes. El resto de parámetros de configuración necesarios ya
-estan incluidos en el fichero `gradle.build`.
+Los alumnos no deben realizar ninguna configuración para que el análisis de 
+calidad de sonar se realice, ya que esto ya viene configurado en el
+fichero `.yml` de GitHub Actions. Esta configuración sigue las pautas establecidas
+en la [Configuración del Cliente](calidad#configuración-del-cliente)
 
 -   Los alumnos deberán comprobar que en el servidor SonarCloud, dentro
     de la organización
     [isuc](https://sonarcloud.io/organizations/isuc/projects), aparece
     el informe del análisis que han lanzado.
--   Los alumnos deberán tener instalado el complemento SonarLint para
+-   Los alumnos pueden optar a tener instalado el complemento SonarLint para
     Android Studio y tener configurada la conexión con nuestro servidor
     de SonarCloud de modo que se utilicen las reglas de calidad
     definidas en nuestra organización.
