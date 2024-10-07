@@ -36,7 +36,11 @@ Como mínimo, esta carpeta deberá contener:
     *modelo*, y el *presentador*; mediante un diagrama de clases UML.
 
 Para realizar ambos modelos se podrá utilizar la herramienta que se considere oportuna.
-Se recomienda utilizar el formato utilizado en los modelos iniciales suministrados
+Se recomienda utilizar el formato utilizado en los modelos iniciales suministrados.
+
+Los diagramas iniciales están creados con [PlantUML](https://plantuml.com/class-diagram).
+Para generar una imagen png o jpg de estos diagramas `.puml` se puede utilizar el 
+[servidor oficial de PlantUML](https://www.plantuml.com/plantuml/uml/)
 
 ### Carpeta `Tutorials`
 
