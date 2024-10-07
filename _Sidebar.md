@@ -33,7 +33,7 @@
     * [Magic Draw](herramientas#magic-draw)
     * [Acceder a servicio REST](herramientas#acceder-a-servicio-rest)
 * [Trucos y Recursos](tips)
-    * [Android](androidTips)
+    * [Android (funcionalidades que se asumen conocidas)](androidTips)
     * [Roboelectric](robolectricTips)
     * [Espresso](espressoTips)
 * [Miscelánea](misc)
