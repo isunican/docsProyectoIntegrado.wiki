@@ -199,7 +199,7 @@ El formato del **informe de calidad** es libre. En cuanto al contenido, deben ap
 - **Metadatos** del informe:
     - Número de grupo y de Sprint.
     - Fecha de realización.
-    - Debe ser claramente visible el hash del commit sobre el que se Sonar ha realizado el análisis.
+    - Debe ser claramente visible el hash del commit sobre el que Sonar ha realizado el análisis.
 
 - **Capturas de SonarCloud y Scrumdesk**: lo primero que debe leerse al consultar un informe de calidad son una serie de capturas de la información generada por SonarCloud y Scrumdesk, lo que permitiría de un vistazo hacerse una idea de la situación actual de la calidad del repositorio. Dichas capturas solamente deberían ir acompañadas de un título o leyenda indicando su contenido. Las capturas serían las siguientes:
 
