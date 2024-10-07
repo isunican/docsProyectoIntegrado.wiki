@@ -217,6 +217,25 @@ en la [Configuración del Cliente](calidad#configuración-del-cliente)
     de SonarCloud de modo que se utilicen las reglas de calidad
     definidas en nuestra organización.
 
+## PlantUML
+
+[PlantUML] es una herramienta para generar diagramas de distintos aspectos
+relacionados con la Ingeniería del Software, entre ellos 
+[diagramas de clases](https://plantuml.com/class-diagram) o 
+[diagramas de secuencia](https://plantuml.com/sequence-diagram).
+
+Los ficheros de PlantUML (extensión `.puml`) siguen un formato determinado
+para crear los diagramas a partir de un fichero de texto plano. 
+
+Para generar una imagen a partir de estos ficheros `.puml` se puede utilizar el
+propio [ejecutable oficial](https://plantuml.com/download), o el propio
+[servidor online oficial](https://www.plantuml.com/plantuml/uml/) que
+ofrece PlantUML.
+
+Alternativamente,
+existe un [plugin de PlantUML para Visual Studio code](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
+que también puede utilizarse para generar las imágenes.
+
 ## Magic Draw
 
 [Magic Draw](https://www.nomagic.com/products/magicdraw) es una
