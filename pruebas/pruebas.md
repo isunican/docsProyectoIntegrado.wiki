@@ -32,16 +32,17 @@ Las clases de prueba correspondientes a pruebas unitarias:
 
 -   Se almacenan en el directorio `test`.
 -   Se denominan`<NombreClase>Test.java` donde `<NombreClase>` es el
-    nombre de la clase bajo prueba y se definen en un paquete de igual nombre que
-    la clase bajo prueba.
+    nombre de la clase bajo prueba.
+-   Se definen en un paquete de igual nombre que el paquete donde se encuentra la clase bajo prueba.
 
 Las clases de prueba correspondientes a pruebas de integración:
 
 -   Se almacenan en el directorio `test`.
--   El nombre de la clase de prueba será `<NombreClase>ITest.java` donde `<NombreClase>` es el nombre de la clase bajo prueba principal (en el sentido de que es ella quién usa al resto de clases de la prueba, por ejemplo, si se prueba la interaccción entre una clase de negocio y una clase DAO, la clase principal sería la de negocio, pues serían sus métodos los que se invocaría de manera directa). En este caso se definirá en el mismo paquete que la clase de prueba principal.
+-   Se denominan `<NombreClase>ITest.java` donde `<NombreClase>` es el nombre de la clase bajo prueba principal (en el sentido de que es ella quién usa al resto de clases de la prueba, por ejemplo, si se prueba la interaccción entre una clase de negocio y una clase DAO, la clase principal sería la de negocio, pues serían sus métodos los que se invocaría de manera directa). 
+-   Se definen en un paquete de igual nombre que el paquete donde se encuentra la clase bajo prueba.
 
 Las clases de prueba correspondientes a pruebas de interfaz de usuario:
 
 -   Se almacenan en el directorio `androidTest`.
--   Se denominan `<NombreEscenario>UITest.java` y se almacenan en el
-    mismo paquete dónde esté almacenada la vista que lanza el escenario.
+-   Se denominan `<NombreEscenario>UITest.java` donde `<NombreEscenario>`es un identificador de uno de los escenarios correspondientes a las pruebas de aceptación de una historia de usuario. Por ejemplo, para una historia de usuario "Eliminar usuario", podrían definirse escenarios "EliminarUsuarioExito", "EliminarUsuarioNoExiste", etc. 
+-   Se definen en un paquete de igual nombre al paquete dónde esté almacenada la vista que lanza el escenario.
