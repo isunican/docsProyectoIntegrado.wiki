@@ -13,7 +13,7 @@ Los niveles de prueba a aplicar son los siguientes:
     Robolectric.
 -   Pruebas de integración. Estas pruebas verifican la interacción entre
     clases. Se llevarán a cabo usando el framework JUnit y las librerías
-    Mockito, PowerMock o Robolectric si fuesen necesarias.
+    Mockito o Robolectric si fuesen necesarias.
 -   Pruebas de interfaz de usuario (UI Tests). Estas pruebas se pueden
     ver cómo el nivel más avanzado de las pruebas de integración, cuando
     se prueba la funcionalidad de todos los componentes de la aplicación
@@ -21,7 +21,7 @@ Los niveles de prueba a aplicar son los siguientes:
     sobre JUnit.
 -   Pruebas de aceptación. Son las pruebas llevadas a cabo por el
     Product Owner durante el Sprint Review para comprobar si las
-    historias de usuario elegidas para el Sprint se han realizado
+    historias de usuario elegidas para el Sprint se han implementado
     correctamente. Se ejecutarán de forma manual en el propio
     dispositivo del Product Owner u otro que se le proporcione. Las
     pruebas a realizar deberán definirse durante el Sprint Meeting.
