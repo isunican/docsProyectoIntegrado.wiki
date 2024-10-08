@@ -9,7 +9,7 @@ Los niveles de prueba a aplicar son los siguientes:
 
 -   Pruebas unitarias. Estas pruebas verifican el comportamiento de
     clases de manera aislada, usando para ello el framework JUnit y, en
-    caso de ser necesario, las librerías Mockito, PowerMock o
+    caso de ser necesario, las librerías Mockito o
     Robolectric.
 -   Pruebas de integración. Estas pruebas verifican la interacción entre
     clases. Se llevarán a cabo usando el framework JUnit y las librerías
