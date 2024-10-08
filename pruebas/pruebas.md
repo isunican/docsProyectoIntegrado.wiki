@@ -39,7 +39,7 @@ Las clases de prueba correspondientes a pruebas de integración:
 
 -   Se almacenan en el directorio `test`.
 -   Se denominan `<NombreClase>ITest.java` donde `<NombreClase>` es el nombre de la clase bajo prueba principal (en el sentido de que es ella quién usa al resto de clases de la prueba, por ejemplo, si se prueba la interaccción entre una clase de negocio y una clase DAO, la clase principal sería la de negocio, pues serían sus métodos los que se invocaría de manera directa en la clase de prueba). 
--   Se definen en un paquete de igual nombre que el paquete donde se encuentra la clase bajo prueba.
+-   Se definen en un paquete de igual nombre que el paquete donde se encuentra la clase bajo prueba principal.
 
 Las clases de prueba correspondientes a pruebas de interfaz de usuario:
 
