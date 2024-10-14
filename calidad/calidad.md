@@ -201,7 +201,7 @@ El formato del **informe de calidad** es libre. En cuanto al contenido, deben ap
     - Fecha de realización.
     - Debe ser claramente visible el hash del commit sobre el que Sonar ha realizado el análisis.
 
-- **Capturas de SonarCloud y Scrumdesk**: lo primero que debe leerse al consultar un informe de calidad son una serie de capturas de la información generada por SonarCloud y Scrumdesk, lo que permitiría de un vistazo hacerse una idea de la situación actual de la calidad del repositorio. Dichas capturas solamente deberían ir acompañadas de un título o leyenda indicando su contenido. Las capturas serían las siguientes:
+- **Capturas de SonarCloud y Scrumdesk**: lo primero que debe leerse al consultar un informe de calidad son una serie de capturas de la información generada por [SonarCloud](https://sonarcloud.io/organizations/isuc/projects) y [Scrumdesk](https://app.scrumdesk.com/#/projects), lo que permitiría de un vistazo hacerse una idea de la situación actual de la calidad del repositorio. Dichas capturas solamente deberían ir acompañadas de un título o leyenda indicando su contenido. Las capturas serían las siguientes:
 
     - Captura resumen del análisis: indica si el quality gate ha pasado. Si alguno de los elementos principales del análisis no cumple el quality gate (Security, Reliability, Maintainability), también muestra esta información. Obtenido en la pestaña *Summary > Overall Code*.
     ![](calidad/img/summary.png)
