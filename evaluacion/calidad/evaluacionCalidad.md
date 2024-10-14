@@ -38,7 +38,7 @@ Esta evaluación se realizará de manera individual a cada miembro, a lo largo d
 
 El objetivo de este elemento es evaluar la calidad de la aplicación a lo largo de los sprints.
 
-Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describan los siguientes puntos:
+Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describirán los siguientes puntos:
 
 - Requisitos que fueron implementados
 - Diseño
@@ -49,7 +49,7 @@ Con posterioridad a la realización de los sprints, cada grupo tendrá que prepa
 
 Finalizada la presentación de un grupo se pasará a un turno de preguntas en el que tanto profesores como el resto de grupos podrán realizar preguntas.
 
-Para la evaluación de este elemento se tendrán en cuenta los contenidos de la presentación.
+Para la evaluación de este elemento se tendrán en cuenta tanto la calidad de la aplicación, como los contenidos de la presentación.
 
 
 ## Realización de Checklist 
