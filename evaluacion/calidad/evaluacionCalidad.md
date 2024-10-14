@@ -34,7 +34,7 @@ El objetivo de este elemento es evaluar la capacidad de cada miembro del grupo d
 
 Esta evaluación se realizará de manera individual a cada miembro, a lo largo de los Sprints. El alumno que quiera realizar esta evaluación, deberá comunicarselo al profesor. En total el alumno dispondrá de 3 intentos para realizar esta evaluación, siendo la última nota obtenida la que se tendrá en cuenta.
 
-## Calidad de la Aplicación 
+## Calidad de Producto: Presentación Apps
 
 El objetivo de este elemento es evaluar la calidad de la aplicación a lo largo de los sprints.
 
