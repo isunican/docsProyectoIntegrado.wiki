@@ -46,7 +46,7 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
 - [ ] Se han generado el correspondiente [informe de
     calidad](evaluacionCalidad#informes-de-calidad) para ese
     *sprint*.
-- [ ] Se ha actualizado el *manual de usuario* de la aplicación para que
+- [ ] Se ha actualizado el [manual de usuario](estructuraRepositorios#carpeta-tutorials) de la aplicación para que
     refleje el nuevo elemento del *Product Backlog* implementado.
 - [ ] Se ha generado un fichero *.apk* que contiene el producto completo
     desarrollado hasta el momento más el nuevo elemento del *Product
