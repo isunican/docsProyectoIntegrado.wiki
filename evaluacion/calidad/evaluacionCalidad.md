@@ -38,7 +38,7 @@ Esta evaluación se realizará de manera individual a cada miembro, a lo largo d
 
 El objetivo de esta actividad es la de evaluar la calidad de la aplicación producida durante el Proyecto Integrado.
 
-Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 15 minutos donde se describirán los siguientes puntos:
+Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describirán los siguientes puntos:
 
 - Requisitos que fueron implementados
   - Es aconsejable incluir capturas de pantalla y/o videos
