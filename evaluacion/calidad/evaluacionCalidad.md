@@ -38,14 +38,15 @@ Esta evaluación se realizará de manera individual a cada miembro, a lo largo d
 
 El objetivo de este elemento es evaluar la calidad de la aplicación a lo largo de los sprints.
 
-Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describirán los siguientes puntos:
+Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 15 minutos donde se describirán los siguientes puntos:
 
 - Requisitos que fueron implementados
-- Diseño
-  - Arquitectura de la aplicación
-  - Modelo de datos
-- Capturas de pantalla de la interfaz gráfica de usuario
+  - Es aconsejable incluir capturas de pantalla y/o videos
 - Principales problemas de calidad interna, externa y en uso encontrados
+- Evolución de las dos métricas principales que miden la Deuda Técnica
+  - Complejidad Ciclomática
+  - Duplicación de código
+- Estado final de SonarCloud
 
 Finalizada la presentación de un grupo se pasará a un turno de preguntas en el que tanto profesores como el resto de grupos podrán realizar preguntas.
 
