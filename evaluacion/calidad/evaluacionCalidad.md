@@ -36,7 +36,7 @@ Esta evaluación se realizará de manera individual a cada miembro, a lo largo d
 
 ## Calidad de Producto: Presentación Apps
 
-El objetivo de este elemento es evaluar la calidad de la aplicación a lo largo de los sprints.
+El objetivo de esta actividad es la de evaluar la calidad de la aplicación producida durante el Proyecto Integrado.
 
 Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 15 minutos donde se describirán los siguientes puntos:
 
