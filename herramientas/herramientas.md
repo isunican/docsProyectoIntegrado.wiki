@@ -223,6 +223,21 @@ en la [Configuración del Cliente](calidad#configuración-del-cliente)
 relacionados con la Ingeniería del Software, entre ellos 
 diagramas de clases o diagramas de componentes
 
+## Acceder a servicio REST
+
+> :ledger: **NOTA** <br/> La utilización de esta herramienta es opcional, aunque la utilización de
+una herramienta de este tipo puede ayudar a reducir la carga de trabajo
+asociada al desarrollo del proyecto.
+
+[Reqbin](https://reqbin.com/) es una aplicación web sencilla que permite
+generar de forma cómoda e intuitiva peticiones HTTP para acceder a
+servicios REST, y observar sus resultados. Puede resultar de utilidad
+para ver qué está retornando la fuente externa de datos con la que se
+trabajará durante el proyecto.
+
+Otra herramienta similar es [Postman](https://go.postman.co/home/) o [Insomnia](https://insomnia.rest/)
+
+
 <!-- ## PlantUML
 
 [PlantUML] es una herramienta para generar diagramas de distintos aspectos
@@ -249,7 +264,7 @@ herramienta para la creación de modelos UML. En comparación con otras
 herramientas es bastante ligera, cómoda y fácil de utilizar. MagicDraw
 es una herramienta de pago para la que disponemos de licencia académica,
 la cual estará disponible a través de los cursos de Moodle de cada una
-de las asignaturas que conforman el proyecto integrado. -->
+de las asignaturas que conforman el proyecto integrado. 
 
 ### Acción Requerida
 
@@ -257,18 +272,4 @@ MagicDraw deberá estar instalado y funcionando correctamente en la
 computadora personal de cada alumno antes del comienzo del proyecto.
 
 > :warning: **ADVERTENCIA** <br/> Actualmente dispobemos de licencia para la versión Personal Edition
-18.0, por lo que los alumnos deberán descargarse dicha versión.
-
-## Acceder a servicio REST
-
-> :ledger: **NOTA** <br/> La utilización de esta herramienta es opcional, aunque la utilización de
-una herramienta de este tipo puede ayudar a reducir la carga de trabajo
-asociada al desarrollo del proyecto.
-
-[Reqbin](https://reqbin.com/) es una aplicación web sencilla que permite
-generar de forma cómoda e intuitiva peticiones HTTP para acceder a
-servicios REST, y observar sus resultados. Puede resultar de utilidad
-para ver qué está retornando la fuente externa de datos con la que se
-trabajará durante el proyecto.
-
-Otra herramienta similar es [Postman](https://go.postman.co/home/) o [Insomnia](https://insomnia.rest/)
+18.0, por lo que los alumnos deberán descargarse dicha versión. -->
