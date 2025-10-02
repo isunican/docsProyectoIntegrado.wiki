@@ -38,7 +38,7 @@ sprints y la evolución del grupo a lo largo del desarrollo del proyecto.
 Cada historia de usuario ha de contar con un plan de pruebas, que
 incluirá:
 
-1.  El nombre e identificador de la historia de usuario (para poder consultar las pruebas de aceptación acordadas con el
+1.  El nombre e identificador de la historia de usuario (para poder consultar los criterios de aceptación acordados con el
     *Product Owner*).
 2.  La especificación de las pruebas de interfaz de usuario.
 3.  La enumeración de aquellos métodos que sean susceptibles de prueba
