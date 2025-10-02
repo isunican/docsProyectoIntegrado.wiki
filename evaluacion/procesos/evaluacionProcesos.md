@@ -12,7 +12,7 @@ Ingeniería Software se calcula del siguiente modo:
         Prueba](#planes-de-prueba)).
     -   La organización y nomenclatura de las clases de prueba dentro
         del proyecto Android.
-    -   La coherencia del modelo de diseño (MagicDraw) con el código y
+    -   La coherencia del modelo de diseño (arquitectura y diseño detallado) con el código y
         con el plan de pruebas.
     -   La validación del plan de pruebas con el profesor durante la
         primera semana del Sprint (ver [Planes de
