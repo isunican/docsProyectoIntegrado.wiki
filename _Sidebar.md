@@ -31,7 +31,6 @@
     * [Android Studio](herramientas#android-studio)
     * [SonarQube para proyectos Android](herramientas#sonarqube-para-proyectos-android)
     * [Draw.io](herramientas#drawio)
-    * [Magic Draw](herramientas#magic-draw)
     * [Acceder a servicio REST](herramientas#acceder-a-servicio-rest)
 * [Trucos y Recursos](tips)
     * [Android (funcionalidades que se asumen conocidas)](androidTips)
