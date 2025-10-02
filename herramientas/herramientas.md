@@ -167,6 +167,11 @@ privados, por lo que si algún grupo optase por utilizar dicha opción, la
 opción recomendada para los alumnos que trabajen desde Linux sería
 SmartGit en lugar de GitKraken.
 
+## Draw.io
+[Draw.io] (https://www.drawio.com/) es una herramienta para generar diagramas de distintos aspectos
+relacionados con la Ingeniería del Software, entre ellos 
+diagramas de clases o diagramas de componentes
+
 ## Android Studio
 
 [Android Studio](https://developer.android.com/studio/) es el entorno de
