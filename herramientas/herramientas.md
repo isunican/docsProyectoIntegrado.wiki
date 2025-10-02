@@ -223,6 +223,9 @@ en la [Configuración del Cliente](calidad#configuración-del-cliente)
 relacionados con la Ingeniería del Software, entre ellos 
 diagramas de clases o diagramas de componentes.
 
+Los ficheros de Draw.io (extensión `.drawio`) siguen un formato determinado
+para crear los diagramas y se pueden editar y/o exportar a imagen desde la propia herramienta online. 
+
 ## Acceder a servicio REST
 
 > :ledger: **NOTA** <br/> La utilización de esta herramienta es opcional, aunque la utilización de
