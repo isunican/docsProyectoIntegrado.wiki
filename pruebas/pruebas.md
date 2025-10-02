@@ -24,7 +24,7 @@ Los niveles de prueba a aplicar son los siguientes:
     historias de usuario elegidas para el Sprint se han implementado
     correctamente. Se ejecutarán de forma manual en el propio
     dispositivo del Product Owner u otro que se le proporcione. Las
-    pruebas a realizar deberán definirse durante el Sprint Meeting.
+    pruebas a realizar deberán definirse durante el Sprint Planning Meeting I.
 
 ## Nomenclatura y organización de las clases de prueba
 
