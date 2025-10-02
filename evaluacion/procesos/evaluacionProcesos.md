@@ -22,11 +22,9 @@ Ingeniería Software se calcula del siguiente modo:
     haberse hecho cargo de, al menos:
     -   La especificación del plan de pruebas de UNA historia de
         usuario.
-    -   La codificación y ejecución de DOS pruebas unitarias, o UNA
-        unitaria y UNA de integración (incluso del mismo método). En las
-        pruebas unitarias, al menos una, debería incluir el uso de
-        Mocks.
-    -   La codificación y ejecución de una prueba de interfaz de usuario
+    -   La codificación y ejecución de, al menos, UNA prueba unitaria o de
+        integración, que requiera el uso de Mocks.
+    -   La codificación y ejecución de, al menos, dos pruebas de interfaz de usuario
         utilizando Espresso.
 
 A lo largo del desarrollo de cada sprint el grupo puede pedir asesoría
