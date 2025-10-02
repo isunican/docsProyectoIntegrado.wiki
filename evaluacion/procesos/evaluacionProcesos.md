@@ -75,8 +75,8 @@ organización del código correspondiente a pruebas, siendo muy importante
 que sean fácilmente identificables el/los caso/s de prueba que cada test
 implementa.
 
-Se exige que cada historia de usuario tenga codificados y ejecutados al
-menos dos tests unitarios o de integración y uno de interfaz de usuario o, en su defecto, se justifique la ausencia de necesidad de realización de nuevas pruebas. Esta justificación deberá realizarse en la validación del plan de pruebas de la primera semana del Sprint.
+Se exige que cada historia de usuario tenga codificadas y ejecutadas al
+menos una prueba unitaria o de integración y dos de interfaz de usuario o, en su defecto, se justifique la ausencia de necesidad de realización de nuevas pruebas. Esta justificación deberá realizarse en la validación del plan de pruebas de la primera semana del Sprint.
 
 ## Mecanismo para mejorar la calificación individual obtenida en un sprint
 
