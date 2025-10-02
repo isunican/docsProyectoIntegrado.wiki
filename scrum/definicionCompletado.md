@@ -16,7 +16,7 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
     aprobado por el correspondiente comité, compuesto en este caso por
     los profesores de la asignatura de *Procesos de Ingeniería
     Software*.
-- [ ] La implementación creada supera satisfactoriamente al menos dos de
+- [ ] La implementación creada supera satisfactoriamente al menos una de
     las pruebas unitarias contempladas en el [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) de
     dicho elemento del *Product Backlog*.
