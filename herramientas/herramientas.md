@@ -217,7 +217,7 @@ en la [Configuración del Cliente](calidad#configuración-del-cliente)
     de SonarCloud de modo que se utilicen las reglas de calidad
     definidas en nuestra organización.
 
-## PlantUML
+<!-- ## PlantUML
 
 [PlantUML] es una herramienta para generar diagramas de distintos aspectos
 relacionados con la Ingeniería del Software, entre ellos 
@@ -243,7 +243,7 @@ herramienta para la creación de modelos UML. En comparación con otras
 herramientas es bastante ligera, cómoda y fácil de utilizar. MagicDraw
 es una herramienta de pago para la que disponemos de licencia académica,
 la cual estará disponible a través de los cursos de Moodle de cada una
-de las asignaturas que conforman el proyecto integrado.
+de las asignaturas que conforman el proyecto integrado. -->
 
 ### Acción Requerida
 
