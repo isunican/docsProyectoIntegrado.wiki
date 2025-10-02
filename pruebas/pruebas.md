@@ -13,7 +13,7 @@ Los niveles de prueba a aplicar son los siguientes:
     Robolectric.
 -   Pruebas de integración. Estas pruebas verifican la interacción entre
     clases. Se llevarán a cabo usando el framework JUnit y las librerías
-    Mockito o Robolectric si fuesen necesarias.
+    Mockito y/o Robolectric si fuesen necesarias.
 -   Pruebas de interfaz de usuario (UI Tests). Estas pruebas se pueden
     ver cómo el nivel más avanzado de las pruebas de integración, cuando
     se prueba la funcionalidad de todos los componentes de la aplicación
