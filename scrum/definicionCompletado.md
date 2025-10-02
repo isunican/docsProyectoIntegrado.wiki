@@ -20,10 +20,10 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
     las pruebas unitarias contempladas en el [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) de
     dicho elemento del *Product Backlog*.
-- [ ] La implementación creada supera satisfactoriamente al menos una de
+- [ ] La implementación creada supera satisfactoriamente al menos dos de
     las pruebas de interfaz de usuario contempladas en el [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) de
-    dicho elemento del *Product Backlog*.
+    dicho elemento del *Product Backlog*. Una de esas pruebas será la del caso de éxito.
 - [ ] La implementación creada supera satisfactoriamente las pruebas de
     aceptación contempladas en el [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) de
