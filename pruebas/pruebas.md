@@ -1,4 +1,4 @@
-# Pruebas de Software
+# Pruebas en aplicaciones Android
 
 * [Niveles de prueba](#niveles-de-prueba)
 * [Nomenclatura y organización de las clases de prueba](#nomenclatura-y-organización-de-las-clases-de-prueba)
