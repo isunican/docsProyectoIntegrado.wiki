@@ -219,7 +219,7 @@ en la [Configuración del Cliente](calidad#configuración-del-cliente)
     definidas en nuestra organización.
 
 ## Draw.io
-[Draw.io] (https://www.drawio.com/) es una herramienta para generar diagramas de distintos aspectos
+[Draw.io](https://www.drawio.com/) es una herramienta para generar diagramas de distintos aspectos
 relacionados con la Ingeniería del Software, entre ellos 
 diagramas de clases o diagramas de componentes.
 
