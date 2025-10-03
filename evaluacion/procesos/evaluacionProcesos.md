@@ -75,7 +75,7 @@ que sean fácilmente identificables el/los caso/s de prueba que cada test
 implementa.
 
 Se exige que cada historia de usuario tenga codificadas y ejecutadas al
-menos una prueba unitaria o de integración y dos de interfaz de usuario o, en su defecto, se justifique la ausencia de necesidad de realización de nuevas pruebas. Esta justificación deberá realizarse en la validación del plan de pruebas de la primera semana del Sprint.
+menos una prueba unitaria o de integración y dos de interfaz de usuario (una de las cuales deberá ser la de éxito) o, en su defecto, se justifique la ausencia de necesidad de realización de nuevas pruebas. Esta justificación deberá realizarse en la validación del plan de pruebas de la primera semana del Sprint.
 
 ## Mecanismo para mejorar la calificación individual obtenida en un sprint
 
