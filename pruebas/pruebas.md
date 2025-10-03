@@ -44,5 +44,5 @@ Las clases de prueba correspondientes a pruebas de integración:
 Las clases de prueba correspondientes a pruebas de interfaz de usuario:
 
 -   Se almacenan en el directorio `androidTest`.
--   Se denominan `<NombreEscenario>UITest.java` donde `<NombreEscenario>`es un identificador de uno de los criterios de aceptación de la historia de usuario a la que pertenece la prueba. Por ejemplo, para una historia de usuario "Eliminar usuario", podrían definirse escenarios "EliminarUsuarioExito", "EliminarUsuarioNoExiste", etc. 
+-   Se denominan `<CriterioAceptación>UITest.java` donde `<CriterioAceptación>`es el identificador de uno de los criterios de aceptación de la historia de usuario a la que pertenece la prueba. Por ejemplo, para una historia de usuario "Eliminar usuario", podrían definirse escenarios "EliminarUsuarioExito", "EliminarUsuarioNoExiste", etc. 
 -   Se definen en un paquete de igual nombre al paquete dónde esté almacenada la vista que lanza el escenario.
