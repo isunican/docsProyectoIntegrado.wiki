@@ -47,8 +47,7 @@ incluirá:
     modificar su comportamiento.
 4.  De los métodos enumerados en el apartado anterior, la
     especificación de los casos de prueba unitarios o de integración
-    de DOS métodos (no puede ser la misma prueba a nivel unitaria y de
-    integración, pues los casos de prueba serían los mismos).
+    de **UN** método.
 5.  Un reporte final que describa el resultado de la ejecución de las
     pruebas para la historia de usuario, indicando los responsables
     (autores y/o ejecutores) de cada artefacto (si no son el mismo que
