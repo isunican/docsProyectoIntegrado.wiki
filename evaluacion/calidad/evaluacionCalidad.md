@@ -4,7 +4,7 @@ Algunas tareas realizadas durante el Proyecto Integrado son evaluadas como parte
 
 ## Elementos Evaluables
 
-En la siguiente tabla se especifican los elementos del Proyecto Integrado que se evaluarán como parte de la asignatura Calidad y Auditoría. Estos elementos se corresponden con un 60% de la nota total de la asignatura. El 40% restante se corresponden con actividades que se realizan fuera del Proyecto Integrado.
+En la siguiente tabla se especifican los elementos del Proyecto Integrado que se evaluarán como parte de la asignatura Calidad y Auditoría. Estos elementos se corresponden con un 60% de la nota total de la asignatura. El 40% restante se corresponden con actividades que se realizan antes y después del Proyecto Integrado.
 
 | Elemento                                              | Tipo       | Momento         |  % sobre el total de la asignatura |
 |-------------------------------------------------------|:----------:|-----------------|:----------------------------------:|
