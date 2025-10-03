@@ -20,11 +20,11 @@ Ingeniería Software se calcula del siguiente modo:
 -   Un 80% refleja el esfuerzo personal de cada alumno. Para la
     evaluación personal, al terminar el proyecto cada alumno deberá
     haberse hecho cargo de, al menos:
-    -   La especificación del plan de pruebas de UNA historia de
+    -   La especificación del plan de pruebas de **UNA** historia de
         usuario.
-    -   La codificación y ejecución de, al menos, UNA prueba unitaria o de
+    -   La codificación y ejecución de, al menos, **UNA** prueba unitaria o de
         integración, que requiera el uso de Mocks.
-    -   La codificación y ejecución de, al menos, dos pruebas de interfaz de usuario
+    -   La codificación y ejecución de, al menos, **DOS** pruebas de interfaz de usuario
         utilizando Espresso.
 
 A lo largo del desarrollo de cada sprint el grupo puede pedir asesoría
