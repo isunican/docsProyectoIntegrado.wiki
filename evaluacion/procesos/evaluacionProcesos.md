@@ -67,6 +67,8 @@ arquitectura a utilizar para implementar la historia de usuario. La
 versión final, con el plan de pruebas completo, se entrega al final de
 cada sprint.
 
+En el caso de abordarse un ticket de mantenimiento en un Sprint, deberá revisarse el plan (o planes) de prueba a los que afecte su implementación. En caso de requerir cambios, deberán quedar debidamente señalados en el propio plan de pruebas (se puede añadir un apartado "Ticket de mantenimiento <IdTicket>: Cambios realizados").
+
 ## Implementación y ejecución de las pruebas
 
 Es responsabilidad de cada grupo seguir los criterios indicados para la
