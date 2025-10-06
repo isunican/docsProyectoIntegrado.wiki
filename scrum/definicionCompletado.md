@@ -7,10 +7,7 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
 - [ ] Se ha creado una implementación para dicho elemento del *Product
     Backlog*.
 - [ ] Se han documentado (`javadoc`) todos los métodos que se han añadido o modificado durante el Sprint.
-- [ ] Se ha definido un [plan de
-    pruebas](evaluacionProcesos#planes-de-prueba) para
-    los elementos que forman parte de la implementación de dicho
-    elemento del *Product Backlog*.
+- [ ] Se ha definido un [plan de pruebas](evaluacionProcesos#planes-de-prueba) para los elementos que forman parte de la implementación de dicho elemento del *Product Backlog*. Si se trata de un ticket de mantenimiento, no es necesario hacer un nuevo plan de pruebas, pero sí revisar, y en su caso, modificar, aquellos planes de prueba que puedan verse afectados por su implementación.
 - [ ] El [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) ha sido
     aprobado por el correspondiente comité, compuesto en este caso por
