@@ -8,8 +8,8 @@ Tomando ese valor de referencia, el resto de _historias de usuario_ se estimará
 
 Merece la pena recordar que si el _Scrum Team_ no tiene los conocimientos técnicos necesarios para realizar una historia de usuario, o no tiene la información suficiente para estimarla, debe asignarse a dicha historia un valor de esfuerzo de infinito. Por ejemplo, si hubiese una historia de usuario que fuese _trazar una ruta en Google Maps_ y el _Scrum Team_ nunca ha trabajado con _Google Maps_, dicha historia de usuario debe tener como valor de esfuerzo infinito, el cual se representa como 100 en _Scrumdesk_. La creación de una historia de usuario con esfuerzo infinito implica automáticamente la creación de una _tarjeta de research_ asociada que permita adquirir los conocimientos mínimos y necesarios para poder desarrollar la _historia de usuario_ de esfuerzo infinito y estimarla. La _tarjeta de research_ creada tendrá un valor de esfuerzo a decidir por el _Scrum Team_ y el mismo _business value_ que la historia de usuario que la genera.
 
-[!NOTE]
-La lista de elementos técnicos, aparte de los básicos y normales, que se suponen conocidos por cada _Scrum Team_ pueden encontrarse en la siguiente [lista de funcionalidades básicas](https://github.com/isunican/docsProyectoIntegrado/wiki/androidTips#funcionalidades-b%C3%A1sicas).
+> [!NOTE]
+> La lista de elementos técnicos, aparte de los básicos y normales, que se suponen conocidos por cada _Scrum Team_ pueden encontrarse en la siguiente [lista de funcionalidades básicas](https://github.com/isunican/docsProyectoIntegrado/wiki/androidTips#funcionalidades-b%C3%A1sicas).
 
 ## Cálculo de la Velocidad de Equipo
 
