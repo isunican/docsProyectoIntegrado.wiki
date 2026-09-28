@@ -281,7 +281,7 @@ Finalmente, cada violación del punto 4 supondrá una penalización de aproximad
 
 | Calificación   | Actividades |
 | -------------- | ----------- |
-| Común al grupo | [Sprint Planning Meeting I](actividadesScrum#sprint-planning-meeting-i) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) |
+| Común al grupo | [Sprint Planning Meeting II](actividadesScrum#sprint-planning-meeting-ii) <br /> [Product Backlog Refinement](actividadesScrum#product-backlog-refinement) <br /> [Product Review](actividadesScrum#product-review) |
 
 En este apartado se evaluará que cada *Scrum Team* sea capaz de ejecutar un *Planning Poker* con corrección. Para ello, se verificará que:
 

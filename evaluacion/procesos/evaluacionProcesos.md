@@ -12,7 +12,7 @@ Ingeniería Software se calcula del siguiente modo:
         Prueba](#planes-de-prueba)).
     -   La organización y nomenclatura de las clases de prueba dentro
         del proyecto Android.
-    -   La coherencia del modelo de diseño (MagicDraw) con el código y
+    -   La coherencia del modelo de diseño (arquitectura y diseño detallado) con el código y
         con el plan de pruebas.
     -   La validación del plan de pruebas con el profesor durante la
         primera semana del Sprint (ver [Planes de
@@ -20,13 +20,11 @@ Ingeniería Software se calcula del siguiente modo:
 -   Un 80% refleja el esfuerzo personal de cada alumno. Para la
     evaluación personal, al terminar el proyecto cada alumno deberá
     haberse hecho cargo de, al menos:
-    -   La especificación del plan de pruebas de UNA historia de
+    -   La especificación del plan de pruebas de **UNA** historia de
         usuario.
-    -   La codificación y ejecución de DOS pruebas unitarias, o UNA
-        unitaria y UNA de integración (incluso del mismo método). En las
-        pruebas unitarias, al menos una, debería incluir el uso de
-        Mocks.
-    -   La codificación y ejecución de una prueba de interfaz de usuario
+    -   La codificación y ejecución de, al menos, **UNA** prueba unitaria o de
+        integración, que requiera el uso de Mocks.
+    -   La codificación y ejecución de, al menos, **DOS** pruebas de interfaz de usuario
         utilizando Espresso.
 
 A lo largo del desarrollo de cada sprint el grupo puede pedir asesoría
@@ -40,17 +38,16 @@ sprints y la evolución del grupo a lo largo del desarrollo del proyecto.
 Cada historia de usuario ha de contar con un plan de pruebas, que
 incluirá:
 
-1.  La especificación de las pruebas de aceptación acordadas con el
-    *Product Owner*.
+1.  El nombre e identificador de la historia de usuario (para poder consultar los criterios de aceptación acordados con el
+    *Product Owner*).
 2.  La especificación de las pruebas de interfaz de usuario.
 3.  La enumeración de aquellos métodos que sean susceptibles de prueba
-    unitaria (o de integración) a consecuencia de la implementación de
-    la historia de usuario, bien por ser nuevos o por ser necesario
+    unitaria o de integración a consecuencia de la implementación de
+    la historia de usuario, bien por ser nuevos o por
     modificar su comportamiento.
 4.  De los métodos enumerados en el apartado anterior, la
     especificación de los casos de prueba unitarios o de integración
-    de DOS métodos (no puede ser la misma prueba a nivel unitaria y de
-    integración, pues los casos de prueba serían los mismos).
+    de **UN** método.
 5.  Un reporte final que describa el resultado de la ejecución de las
     pruebas para la historia de usuario, indicando los responsables
     (autores y/o ejecutores) de cada artefacto (si no son el mismo que
@@ -70,6 +67,8 @@ arquitectura a utilizar para implementar la historia de usuario. La
 versión final, con el plan de pruebas completo, se entrega al final de
 cada sprint.
 
+En el caso de abordarse un ticket de mantenimiento en un Sprint, deberá revisarse el plan (o planes) de prueba a los que afecte su implementación. En caso de requerir cambios, deberán quedar debidamente señalados en el propio plan de pruebas (se puede añadir un apartado "Ticket de mantenimiento <IdTicket>: Cambios realizados").
+
 ## Implementación y ejecución de las pruebas
 
 Es responsabilidad de cada grupo seguir los criterios indicados para la
@@ -77,8 +76,8 @@ organización del código correspondiente a pruebas, siendo muy importante
 que sean fácilmente identificables el/los caso/s de prueba que cada test
 implementa.
 
-Se exige que cada historia de usuario tenga codificados y ejecutados al
-menos dos tests unitarios o de integración y uno de interfaz de usuario.
+Se exige que cada historia de usuario tenga codificadas y ejecutadas al
+menos una prueba unitaria o de integración y dos de interfaz de usuario (una de las cuales deberá ser la de éxito) o, en su defecto, se justifique la ausencia de necesidad de realización de nuevas pruebas. Esta justificación deberá realizarse en la validación del plan de pruebas de la primera semana del Sprint.
 
 ## Mecanismo para mejorar la calificación individual obtenida en un sprint
 
@@ -108,3 +107,5 @@ dos opciones:
         anterior).
     -   Esa rama, una vez resueltos los errores, se fusionará con la
         rama develop en el sprint actual.
+    
+    Si se elige esta opción la nota máxima a la que se podrá optar en ese apartado será de 8.

@@ -10,9 +10,9 @@ En la siguiente tabla se especifican los elementos del Proyecto Integrado que se
 |-------------------------------------------------------|:----------:|-----------------|:----------------------------------:|
 | [Informes de Calidad](#informes-de-calidad)           | Grupo      | Durante Sprints | 10%                                |
 | [Evaluación SonarCloud](#evaluación-sonarcloud)       | Individual | Durante Sprints | 10%                                |
-| [Calidad de la Aplicación](#calidad-de-la-aplicación) | Grupo      | Después Sprints | 20%                                |
-| [Realización de Checklist](#realización-de-checklist) | Grupo      | Después Sprints | 10%                                |
-| [Realización de Auditoría](#realización-de-auditoría) | Grupo      | Después Sprints | 10%                                |
+| [Calidad de Producto: Presentación Apps](#calidad-de-producto-presentación-apps) | Grupo      | Después Sprints | 20%     |            
+| [Calidad de Proceso: Checklist](#realización-de-checklist) | Grupo      | Después Sprints | 10%                                |
+| [Calidad de Proceso: Auditoría](#realización-de-auditoría) | Grupo      | Después Sprints | 10%                                |
 
 
 ## Informes de Calidad
@@ -34,25 +34,23 @@ El objetivo de este elemento es evaluar la capacidad de cada miembro del grupo d
 
 Esta evaluación se realizará de manera individual a cada miembro, a lo largo de los Sprints. El alumno que quiera realizar esta evaluación, deberá comunicarselo al profesor. En total el alumno dispondrá de 3 intentos para realizar esta evaluación, siendo la última nota obtenida la que se tendrá en cuenta.
 
-## Calidad de la Aplicación 
+## Calidad de Producto: Presentación Apps
 
-El objetivo de este elemento es evaluar la calidad de la aplicación resultante una vez terminados todos los sprints.
+El objetivo de esta actividad es la de evaluar la calidad de la aplicación producida durante el Proyecto Integrado.
 
-Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describan los siguientes puntos:
+Con posterioridad a la realización de los sprints, cada grupo tendrá que preparar una presentación de máximo 20 minutos donde se describirán los siguientes puntos:
 
 - Requisitos que fueron implementados
-- Diseño
-  - Arquitectura de la aplicación
-  - Modelo de datos
-- Capturas de pantalla de la interfaz gráfica de usuario
-- Principales problemas encontrados y soluciones encontradas
+  - Es aconsejable incluir capturas de pantalla y/o videos
+- Principales problemas de calidad interna, externa y en uso encontrados
+- Evolución de las dos métricas principales que miden la Deuda Técnica
+  - Complejidad Ciclomática
+  - Duplicación de código
+- Estado final de SonarCloud
 
 Finalizada la presentación de un grupo se pasará a un turno de preguntas en el que tanto profesores como el resto de grupos podrán realizar preguntas.
 
-Para la evaluación de este elemento se tendrán en cuenta los siguientes aspectos:
-- Presentación
-- Calidad de producto de la aplicación, tanto la calidad final, como su evolución a lo largo de los sprints
-- Inspección del código final
+Para la evaluación de este elemento se tendrán en cuenta tanto la calidad de la aplicación, como los contenidos de la presentación.
 
 
 ## Realización de Checklist 

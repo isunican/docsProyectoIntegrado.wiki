@@ -140,7 +140,7 @@ configuración `test.yml`.
 
 Los alumnos deberán comprobar que se realiza la integración continua de
 su proyecto inicial de forma satisfactoria. Para ello deberán subir
-algún cambio al repositorio github (en la rama `master` o `develop`) y
+algún cambio al repositorio github (en la rama `main` o `develop`) y
 comprobar el resultado de la integración en la interfaz de GitHub.
 
 ## SourceTree/GitKraken/SmartGit
@@ -166,6 +166,7 @@ GitKraken, en su versión gratuita, no permite trabajar con repositorios
 privados, por lo que si algún grupo optase por utilizar dicha opción, la
 opción recomendada para los alumnos que trabajen desde Linux sería
 SmartGit en lugar de GitKraken.
+
 
 ## Android Studio
 
@@ -195,52 +196,35 @@ análisis y gestión de las incidencias de calidad, pudiendo además
 sincronizar dicho complemento con nuestro servidor de modo que se
 utilicen las reglas definidas en nuestra organización.
 
-> :ledger: **NOTA** <br/> Durante el desarrollo del proyecto integrado, no será necesario que el
-alumno lance el analizador desde terminal, ya que en el proceso de
-integración continua se realiza automáticamente, tal y como está
-configurado en el fichero `test.yml` proporcionado en el proyecto
-inicial.
+> :ledger: **NOTA** <br/> Durante el desarrollo del proyecto integrado, 
+no será necesario que el alumno lance el analizador desde la terminal, 
+ya que este análisis ya se lanza automáticamente durante el proceso de
+integración continua, tal y como está configurado en el fichero de 
+configuración de Github Actions.
 
 ### Acciones Requeridas
 
--   Los alumnos deberán ser capaces de lanzar un análisis desde línea de
-    comandos y subirlo al servidor SonarCloud. Para ello, en el proyecto
-    inicial se les propocionará el fichero `gradle.build` con la
-    configuración necesaria, de modo que únicamente deberán ejecutar el
-    comando `gradlew.bat clean jacocoTestReport sonarqube` o
-    `./gradlew clean jacocoTestReport sonarqube` en la raíz del
-    proyecto.
-
-> :ledger: **NOTA** <br/> Para hacer que el informe de sonar incluya la cobertura de pruebas habrá
-que lanzar antes `gradlew.bat test` para que genere los ficheros
-correspondientes. El resto de parámetros de configuración necesarios ya
-estan incluidos en el fichero `gradle.build`.
+Los alumnos no deben realizar ninguna configuración para que el análisis de 
+calidad de sonar se realice, ya que esto ya viene configurado en el
+fichero `.yml` de GitHub Actions. Esta configuración sigue las pautas establecidas
+en la [Configuración del Cliente](calidad#configuración-del-cliente)
 
 -   Los alumnos deberán comprobar que en el servidor SonarCloud, dentro
     de la organización
     [isuc](https://sonarcloud.io/organizations/isuc/projects), aparece
     el informe del análisis que han lanzado.
--   Los alumnos deberán tener instalado el complemento SonarLint para
+-   Los alumnos pueden optar a tener instalado el complemento SonarLint para
     Android Studio y tener configurada la conexión con nuestro servidor
     de SonarCloud de modo que se utilicen las reglas de calidad
     definidas en nuestra organización.
 
-## Magic Draw
+## Draw.io
+[Draw.io](https://www.draw.io) es una herramienta para generar diagramas de distintos aspectos
+relacionados con la Ingeniería del Software, entre ellos 
+diagramas de clases o diagramas de componentes.
 
-[Magic Draw](https://www.nomagic.com/products/magicdraw) es una
-herramienta para la creación de modelos UML. En comparación con otras
-herramientas es bastante ligera, cómoda y fácil de utilizar. MagicDraw
-es una herramienta de pago para la que disponemos de licencia académica,
-la cual estará disponible a través de los cursos de Moodle de cada una
-de las asignaturas que conforman el proyecto integrado.
-
-### Acción Requerida
-
-MagicDraw deberá estar instalado y funcionando correctamente en la
-computadora personal de cada alumno antes del comienzo del proyecto.
-
-> :warning: **ADVERTENCIA** <br/> Actualmente dispobemos de licencia para la versión Personal Edition
-18.0, por lo que los alumnos deberán descargarse dicha versión.
+Los ficheros de Draw.io (extensión `.drawio`) siguen un formato determinado
+para crear los diagramas y se pueden editar y/o exportar a imagen desde la propia herramienta online. 
 
 ## Acceder a servicio REST
 
@@ -255,3 +239,40 @@ para ver qué está retornando la fuente externa de datos con la que se
 trabajará durante el proyecto.
 
 Otra herramienta similar es [Postman](https://go.postman.co/home/) o [Insomnia](https://insomnia.rest/)
+
+
+<!-- ## PlantUML
+
+[PlantUML] es una herramienta para generar diagramas de distintos aspectos
+relacionados con la Ingeniería del Software, entre ellos 
+[diagramas de clases](https://plantuml.com/class-diagram) o 
+[diagramas de secuencia](https://plantuml.com/sequence-diagram).
+
+Los ficheros de PlantUML (extensión `.puml`) siguen un formato determinado
+para crear los diagramas a partir de un fichero de texto plano. 
+
+Para generar una imagen a partir de estos ficheros `.puml` se puede utilizar el
+propio [ejecutable oficial](https://plantuml.com/download), o el propio
+[servidor online oficial](https://www.plantuml.com/plantuml/uml/) que
+ofrece PlantUML.
+
+Alternativamente,
+existe un [plugin de PlantUML para Visual Studio code](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
+que también puede utilizarse para generar las imágenes.
+
+## Magic Draw
+
+[Magic Draw](https://www.nomagic.com/products/magicdraw) es una
+herramienta para la creación de modelos UML. En comparación con otras
+herramientas es bastante ligera, cómoda y fácil de utilizar. MagicDraw
+es una herramienta de pago para la que disponemos de licencia académica,
+la cual estará disponible a través de los cursos de Moodle de cada una
+de las asignaturas que conforman el proyecto integrado. 
+
+### Acción Requerida
+
+MagicDraw deberá estar instalado y funcionando correctamente en la
+computadora personal de cada alumno antes del comienzo del proyecto.
+
+> :warning: **ADVERTENCIA** <br/> Actualmente dispobemos de licencia para la versión Personal Edition
+18.0, por lo que los alumnos deberán descargarse dicha versión. -->

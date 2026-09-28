@@ -6,23 +6,20 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
 
 - [ ] Se ha creado una implementación para dicho elemento del *Product
     Backlog*.
-- [ ] Se ha definido un [plan de
-    pruebas](evaluacionProcesos#planes-de-prueba) para
-    los elementos que forman parte de la implementación de dicho
-    elemento del *Product Backlog*.
+- [ ] Se han documentado (`javadoc`) todos los métodos que se han añadido o modificado durante el Sprint.
+- [ ] Se ha definido un [plan de pruebas](evaluacionProcesos#planes-de-prueba) para los elementos que forman parte de la implementación de dicho elemento del *Product Backlog*. Si se trata de un ticket de mantenimiento, no es necesario hacer un nuevo plan de pruebas, pero sí revisar, y en su caso, modificar, aquellos planes de prueba que puedan verse afectados por su implementación.
 - [ ] El [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) ha sido
     aprobado por el correspondiente comité, compuesto en este caso por
     los profesores de la asignatura de *Procesos de Ingeniería
     Software*.
-- [ ] La implementación creada supera satisfactoriamente al menos dos de
-    las pruebas unitarias contempladas en el [plan de
+- [ ] La implementación creada supera satisfactoriamente al menos la prueba unitaria o de integración especificada en el [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) de
     dicho elemento del *Product Backlog*.
-- [ ] La implementación creada supera satisfactoriamente al menos una de
+- [ ] La implementación creada supera satisfactoriamente al menos dos de
     las pruebas de interfaz de usuario contempladas en el [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) de
-    dicho elemento del *Product Backlog*.
+    dicho elemento del *Product Backlog*. Una de esas pruebas será la del caso de éxito.
 - [ ] La implementación creada supera satisfactoriamente las pruebas de
     aceptación contempladas en el [plan de
     pruebas](evaluacionProcesos#planes-de-prueba) de
@@ -45,12 +42,12 @@ Backlog*, se considerará como completado cuando cumpla con la siguiente
 - [ ] Se han generado el correspondiente [informe de
     calidad](evaluacionCalidad#informes-de-calidad) para ese
     *sprint*.
-- [ ] Se ha actualizado el *manual de usuario* de la aplicación para que
+- [ ] Se ha actualizado el [manual de usuario](estructuraRepositorios#carpeta-tutorials) de la aplicación para que
     refleje el nuevo elemento del *Product Backlog* implementado.
 - [ ] Se ha generado un fichero *.apk* que contiene el producto completo
     desarrollado hasta el momento más el nuevo elemento del *Product
     Backlog* implementado.
-- [ ] La nueva versión del producto está integrada en la rama `master` y
+- [ ] La nueva versión del producto está integrada en la rama `main` y
     convenientemente etiquetada.
 - [ ] El *Product Owner* ha confirmado que el nuevo elemento del *Product
     Backlog* implementado se ajusta a lo esperado y acordado.

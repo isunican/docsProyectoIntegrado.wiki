@@ -1,10 +1,12 @@
 # Gestión de la Calidad
 
-* [Introducción](#introducción)
-* [Configuración del servidor](#configuración-del-servidor)
-* [Configuración del cliente](#configuración-del-cliente)
-* [Análisis de la calidad de producto](#análisis-de-la-calidad-de-producto)
-* [Análisis de la calidad de proceso](#análisis-de-la-calidad-de-proceso)
+- [Gestión de la Calidad](#gestión-de-la-calidad)
+  - [Introducción](#introducción)
+  - [Configuración del servidor](#configuración-del-servidor)
+  - [Configuración del cliente](#configuración-del-cliente)
+    - [Complemento SonarLint para Android Studio](#complemento-sonarlint-para-android-studio)
+  - [Análisis de la calidad de producto](#análisis-de-la-calidad-de-producto)
+  - [Análisis de la calidad de proceso](#análisis-de-la-calidad-de-proceso)
 
 ## Introducción
 
@@ -37,20 +39,7 @@ dispondremos del complemento SonarLint para Android Studio que permitirá
 enlazar con la configuración de nuestro servidor y así gestionar las
 incidencias de forma local desde nuestro IDE.
 
-La manera de proceder será por sprint, de modo que para cada uno se
-designará una pareja de responsables de calidad. Dichos responsables
-deberán observar los análisis que aparecen en SonarCloud tras cada
-integración en la rama develop y observar si se cumplen o no los
-criterios de calidad exigidos. Si hay demasiadas integraciones en
-develop se podrá realizar un análisis de calidad cada 2 o 3 días.
-
-Por cada análisis observado (cada integración), deberán analizar los
-datos y definir un plan de acciones que deberán realizar los
-desarrolladores para mejorar la calidad del código. Si el análisis
-indicaba que no se cumplen los criterios de calidad, el plan deberán
-incluir las acciones necesarias para pasarlo. Y en caso de que
-directamente se cumplan los criterios, el plan deberá incluir acciones
-preventivas para corregir los errores más importantes.
+Se deberá realizar un informe de calidad de producto por cada uno de los sprints. Los integrantes del equipo encargados de este informe deberán consultar uno de los análisis que aparecen en SonarCloud al realizar una integración en la en la rama `develop`. Tras consultar esta información, se deberá definir un plan de acciones a realizar para mejorar la calidad del código. Si el análisis indicaba que no se cumplen los criterios de calidad, el plan deberá incluir las acciones necesarias para pasarlo. Y en caso de que directamente se cumplan los criterios, el plan deberá incluir acciones preventivas para corregir los errores encontrados más importantes. Podéis encontrar más detalles de cómo realizar este informe en el apartado de [análisis de calidad del producto](#análisis-de-la-calidad-de-producto).
 
 ## Configuración del servidor
 
@@ -70,7 +59,7 @@ como herramienta de análisis de calidad del producto, y SonarCloud
 como lugar en el que almacenar los resultados.
 
 El análisis se lanza automáticamente en cada integración en las ramas
-`develop` y `master`, mediante la configuración de Github Actions ya
+`develop` y `main`, mediante la configuración de Github Actions ya
 establecida. El análisis también puede lanzarse de manera local mediante
 el siguiente comando, que debe ser lanzado desde el directorio raíz del
 proyecto Android:
@@ -91,19 +80,20 @@ Asimismo se integra la librería Jacoco (Java Code Coverage), para capturar
 los resultados de la cobertura de los tests, e integrarlos dentro del 
 análisis de SonarQube.
 
-**build.gradle (module)**
+**build.gradle (module :app)**
 
 ```groovy
 plugins {
     id 'com.android.application'
-    id "org.sonarqube" version "4.0.0.2929"
-    id 'jacoco'
+
+    id "org.sonarqube" version "5.1.0.4882"
+    id "jacoco"
 }
 
 apply plugin: "jacoco"
 
 jacoco {
-    toolVersion = '0.8.10'
+    toolVersion = '0.8.12'
 }
 
 tasks.withType(Test) {
@@ -111,30 +101,29 @@ tasks.withType(Test) {
     jacoco.excludes = ['jdk.internal.*'] // needed to support roboelectric with jacoco
 }
 
-task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest']) {
+task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest', 'connectedAndroidTest']) {
 
     reports {
         xml.required = true
         html.required = true
     }
 
-    def fileFilter = ['**/R.class', '**/R$*.class', '**/BuildConfig.*', '**/Manifest*.*', '**/*Test*.*', 'android/**/*.*']
+    def fileFilter = ['**/R.class', '**/R$*.class', '**/BuildConfig.*', '**/Manifest*.*', '**/*Test*.*', 'android/**/*.*', 'hilt**', 'dagger']
     def mainSrc = "$project.projectDir/src/main/java"
-    def javaTree = fileTree(dir: "$project.buildDir/intermediates/javac/debug/classes", excludes: fileFilter)
+    def javaTree = fileTree(dir: "$project.buildDir/intermediates/javac/debug/compileDebugJavaWithJavac/classes", excludes: fileFilter)
 
     sourceDirectories.setFrom(files([mainSrc]))
     classDirectories.setFrom(files([javaTree]))
-    executionData.setFrom(fileTree(dir: project.buildDir, includes: ['jacoco/testDebugUnitTest.exec', 'outputs/code-coverage/connected/*coverage.ec']))
+    executionData.setFrom(fileTree(dir: project.buildDir, includes: ['outputs/unit_test_code_coverage/debugUnitTest/testDebugUnitTest.exec', 'outputs/code_coverage/debugAndroidTest/connected/*/coverage.ec']))
 }
 
-// to launch sonar: ./gradlew clean jacocoTestReport sonarqube
 sonar {
     properties {
         property "sonar.host.url", "https://sonarcloud.io"
         property "sonar.organization", "isuc"
-        property "sonar.login", "120537998e2c122476f30cade8d4a25865210fa6"
-        property "sonar.projectKey", "Calculadora-Juan"
-        property "sonar.projectName", "Calculadora-Juan"
+        property "sonar.token", "120537998e2c122476f30cade8d4a25865210fa6"
+        property "sonar.projectKey", "App-Gasolineras-Grupo1"
+        property "sonar.projectName", "App-Gasolineras-Grupo1"
 
         // I need this property to avoid the error where sonarqube does not close some files and
         // prevents a clean afterwards
@@ -142,9 +131,24 @@ sonar {
 
         // this property is deprecated, now I use the xml file defined below it
         // property "sonar.jacoco.reportPaths", "${project.buildDir}/jacoco/testDebugUnitTest.exec"
-        property "sonar.coverage.jacoco.xmlReportPaths", "${project.buildDir}/reports/jacoco/jacocoTestReport/jacocoTestReport.xml"
+        property "sonar.coverage.jacoco.xmlReportPaths", "${project.buildDir}/reports/jacoco/jacocoTestReport/jacocoTestReport.xml, ${project.buildDir}/reports/coverage/androidTest/debug/connected/report.xml"
     }
 }
+
+```
+
+Para que en sonarcloud aparezca la información de la cobertura de pruebas de interfaz de usuario, asegurarse también de que en la sección `BuildTypes` aparece `testCoverageEnabled true`:
+
+```groovy
+buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            testCoverageEnabled true
+        }
+    }
 ```
 
 ### Complemento SonarLint para Android Studio
@@ -188,24 +192,40 @@ principales de calidad de producto que presenta la aplicación, y
 proporcionar un plan de acción con el fin de corregir las principales
 incidencias detectadas.
 
-El **informe de calidad** debe realizarse en algún punto intermedio del
-Sprint, de forma que, en la medida de lo posible, se pueda aplicar
-el plan de acción establecido antes de finalizar el Sprint.
+El **informe de calidad** debe realizarse en algún punto intermedio del Sprint, de forma que, en la medida de lo posible, se pueda aplicar el plan de acción establecido antes de finalizar el Sprint. Concretamente, el informe de calidad debería realizarse hacia el final de la primera semana de un Sprint, siendo necesario haber realizado anteriormente alguna integración en la rama `develop` durante ese Sprint (recordad que esto es lo que genera que aparezca un análisis en SonarCloud, y sin dicho análisis no se puede realizar el informe).
 
-El formato del **informe de calidad** es libre, pero se espera que
-contenga la siguiente información:
+El formato del **informe de calidad** es libre. En cuanto al contenido, deben aparecer las siguientes partes:
 
-- Fecha de realización
-- Breve análisis del estado del producto, identificando los principales
-problemas de calidad detectados. La información de este análisis debe
-sustentarse con capturas de pantalla.
-- Plan de acción en el que se detallen qué incidencias concretas se van a
-solventar antes de finalizar el Sprint. El plan de acción tiene que estar
-debidamente priorizado y justificado, teniendo en cuenta tanto la importancia
- de las incidencias seleccionadas, como el tiempo disponible para solventarlas. 
-Para ello se recomienda apoyarse en la información suministrada por el Burndown 
-Chart en el momento de realizar el informe.
-- Lista de tareas añadidas al sprint de acuerdo al plan de acción.
+- **Metadatos** del informe:
+    - Número de grupo y de Sprint.
+    - Fecha de realización.
+    - Debe ser claramente visible el hash del commit sobre el que Sonar ha realizado el análisis.
+
+- **Capturas de SonarCloud y Scrumdesk**: lo primero que debe leerse al consultar un informe de calidad son una serie de capturas de la información generada por [SonarCloud](https://sonarcloud.io/organizations/isuc/projects) y [Scrumdesk](https://app.scrumdesk.com/#/projects), lo que permitiría de un vistazo hacerse una idea de la situación actual de la calidad del repositorio. Dichas capturas solamente deberían ir acompañadas de un título o leyenda indicando su contenido. Las capturas serían las siguientes:
+
+    - Captura resumen del análisis: indica si el quality gate ha pasado. Si alguno de los elementos principales del análisis no cumple el quality gate (Security, Reliability, Maintainability), también muestra esta información. Obtenido en la pestaña *Summary > Overall Code*.
+    ![](calidad/img/summary.png)
+
+    - Severidad de los issues de cada elemento principal: los issues de Security, Reliability o Maintainability pueden tener diferentes niveles de gravedad o severidad (Severity). Para obtener dichos valores, se debe ir a la pestaña de *Issues* y seleccionar por separado cada uno de los elementos del menú *Software Quality*. A continuación se muestra la captura de severidades del elemento *Maintainability*, debéis sacar una captura por cada elemento. (**Nota:** no utilizaremos la sección *Clean Code Attribute* propia de Sonar en estos informes)
+    ![](calidad/img/maintainability.png)
+
+    - Gráficas de evolución de la calidad: nos interesa también estudiar cómo evoluciona el estado de nuestro código, desde el comienzo del primer Sprint hasta la situación actual. Para ello, vamos a extraer gráficas de evolución de alguna de las métricas proporcionadas por SonarCloud. Estas métricas pueden consultarse en la pestaña *Activity*, y utilizaremos la opción *Custom* que ofrece la posibilidad de añadir varias métricas en la misma gráfica. Debe extraerse:
+        - Gráfica de número de issues de cada uno de los tres elementos (Security, Reliability y Maintainability). La siguiente imagen muestra estos tres conteos:
+        ![](calidad/img/graficaIssues.png)
+
+        - Como puede verse en la imagen previa, aunque se pueden poner varias métricas en la misma gráfica, a veces la diferencia entre los valores de cada una hace difícil su consulta. Si esto sucede, es mejor utilizar dos gráficas diferentes.
+
+        - Porcentaje de código repetido y complejidad ciclomática: permiten medir [cómo de mantenible](https://www.javiergarzas.com/2013/04/7122.html) es nuestro código, en base a la cantidad de *copy-paste* presente y a lo complejos que son los algoritmos implementados.
+        ![](calidad/img/complexity.png)
+
+    - Burndown Chart: este gráfico permite hacerse una idea de la situación temporal del Sprint, ya que indica cómo de bien va el desarrollo en base al tiempo restante en las tareas. Este gráfico se extrae de Scrumdesk, en el menú de *Reports* (se recomienda usar la vista *Time* en la captura).
+    ![](calidad/img/burndownchart.png)
+
+- **Análisis de las capturas y Plan de acción**: las capturas anteriores son datos objetivos y asépticos, que deben ser interpretados y procesados:
+    - Se debe proporcionar un breve análisis del estado del producto, identificando los principales problemas de calidad detectados. Por ejemplo, si SonarCloud indica que no se pasa el Quality Gate, se deben describir las razones detrás de dicho fallo.
+    - Es conveniente hacer referencia a las capturas anteriores a la hora de analizarlas.
+    - El resultado principal de este análisis es la elaboración de un **Plan de acción** en el que se detallen qué incidencias concretas se van a solventar antes de finalizar el Sprint. El plan de acción tiene que estar debidamente priorizado y justificado, teniendo en cuenta tanto la importancia de las incidencias seleccionadas, como el tiempo disponible para solventarlas. Para valorar el tiempo disponible se recomienda apoyarse en la información suministrada por el Burndown Chart en el momento de realizar el informe.
+    - Por último, se debe incluir la lista de tareas que se ha añadido a este Sprint para poder completar el plan de acción.
 
 Se valorará la brevedad y concisión en el informe. Incluir información como
 capturas de pantalla que no sean relevantes o necesarias se valorará negativamente.
