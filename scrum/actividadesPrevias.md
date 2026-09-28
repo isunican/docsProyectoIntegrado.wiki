@@ -45,11 +45,11 @@ Esta actividad se evaluará como realizada o no realizada.
 **Descripción de la Actividad**
 
 Antes del comienzo de los _sprints_, cada equipo, junto con su _Product
-Owner_, deberá definir el _Product Backlog_ inicial que guiará el desarrollo del producto. En especial, cada _Scrum Team_, con la
-colaboración del _Product Owner_, deberá identificar las
-_historias de usuario_ a las que deberá dar soporte la aplicación a desarrollar en los futuros _sprints_. Además, deberá definir la prioridad o importancia de cada historia de usuario mediante la definición de su _business value_.
+Owner_, deberá definir el _Product Backlog_ inicial que guiará el desarrollo del producto.
 
-Finalmente, el equipo deberá estimar, en puntos, el esfuerzo asociado al
+Más concretamente, cada _Scrum Team_, con la
+colaboración del _Product Owner_, deberá identificar las
+_historias de usuario_ a las que deberá dar soporte la aplicación a desarrollar en durante _sprints_. Además, deberá definir la prioridad o importancia de cada historia de usuario mediante la definición de su _business value_. Finalmente, el equipo deberá estimar, en puntos, el esfuerzo asociado al
 desarrollo de cada historia de usuario. Para ello se aconseja revisar la
 sección sobre [cómo estimar una historia de usuario en puntos](calculoCargaTrabajo#como-estimar-una-historia-de-usuario-en-puntos).
 
