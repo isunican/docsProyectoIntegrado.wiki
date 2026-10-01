@@ -38,17 +38,17 @@ sprints y la evolución del grupo a lo largo del desarrollo del proyecto.
 Cada historia de usuario ha de contar con un plan de pruebas, que
 incluirá:
 
-1.  El nombre e identificador de la historia de usuario (para poder consultar los criterios de aceptación acordados con el
-    *Product Owner*).
-2.  La especificación de las pruebas de interfaz de usuario.
-3.  La enumeración de aquellos métodos que sean susceptibles de prueba
+1.  El nombre e identificador de la historia de usuario.
+2.  Los criterios de aceptación de la historia de usuario acordados con el Product Owner.
+3. La especificación de las pruebas de interfaz de usuario.
+4.  La enumeración de aquellos métodos que sean susceptibles de prueba
     unitaria o de integración a consecuencia de la implementación de
     la historia de usuario, bien por ser nuevos o por
     modificar su comportamiento.
-4.  De los métodos enumerados en el apartado anterior, la
+5.  De los métodos enumerados en el apartado anterior, la
     especificación de los casos de prueba unitarios o de integración
     de **UN** método.
-5.  Un reporte final que describa el resultado de la ejecución de las
+6.  Un reporte final que describa el resultado de la ejecución de las
     pruebas para la historia de usuario, indicando los responsables
     (autores y/o ejecutores) de cada artefacto (si no son el mismo que
     el autor del plan de pruebas) y una pequeña explicación de los
