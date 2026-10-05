@@ -26,7 +26,7 @@ para instalarlas y cómo debe configurarlas.
 Esta infraestructura deberá estar completamente operativa antes del
 inicio del proyecto. Además, la herramienta
 [ScrumDesk](herramientas#scrumdesk) deberá estar funcionando
-antes de la actividad [Initial Product Backlog Refinement](actividadesScrum#initial-product-backlog-refinement).
+antes de la actividad [Initial Product Backlog Refinement](actividadesPrevias#initial-product-backlog-refinement).
 
 **Elementos a Entregar**
 
