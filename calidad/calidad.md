@@ -211,7 +211,7 @@ El formato del **informe de calidad** es libre. En cuanto al contenido, deben ap
         2. Seleccionamos en el filtro el elemento que queramos analizar (por ejemplo, Maintainability).
         3. En el filtro, seleccionamos la opción *Severity*, y sacamos una captura de pantalla de los valores obtenidos.
         4. Para sacar los valores de otros elementos, cambiamos el filtro del punto 2.
-    - A continuación se muestra una captura de severidades del elemento *Maintainability* de un proyecto (debéis sacar una captura por cada elemento)
+    - A continuación se muestra una captura de severidades del elemento *Maintainability* de un proyecto. Debéis sacar una para cada elemento. (No es necesario que saquéis una captura tan grande como esa, con que abarque los conteos de severity de cada elemento es suficiente)
 
     ![](calidad/img/maintainability.png)
 
