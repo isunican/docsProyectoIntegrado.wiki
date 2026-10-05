@@ -209,16 +209,19 @@ El formato del **informe de calidad** es libre. En cuanto al contenido, deben ap
     - Severidad de los issues de cada elemento principal: los issues de Security, Reliability o Maintainability pueden tener diferentes niveles de gravedad o severidad (Severity). Para obtener dichos valores, se debe ir a la pestaña de *Issues* y seleccionar por separado cada uno de los elementos del menú *Software Quality*. A continuación se muestra la captura de severidades del elemento *Maintainability*, debéis sacar una captura por cada elemento. (**Nota:** no utilizaremos la sección *Clean Code Attribute* propia de Sonar en estos informes)
     ![](calidad/img/maintainability.png)
 
-    - Gráficas de evolución de la calidad: nos interesa también estudiar cómo evoluciona el estado de nuestro código, desde el comienzo del primer Sprint hasta la situación actual. Para ello, vamos a extraer gráficas de evolución de alguna de las métricas proporcionadas por SonarCloud. Estas métricas pueden consultarse en la pestaña *Activity*, y utilizaremos la opción *Custom* que ofrece la posibilidad de añadir varias métricas en la misma gráfica. Debe extraerse:
+    - Gráficas de evolución de la calidad: nos interesa también estudiar cómo evoluciona el estado de nuestro código, desde el comienzo del primer Sprint hasta la situación actual. Para ello, vamos a extraer gráficas de evolución de alguna de las métricas proporcionadas por SonarCloud. Estas métricas pueden consultarse en la pestaña *Reporting > Activity*, y utilizaremos la opción *Custom* que ofrece la posibilidad de añadir varias métricas en la misma gráfica. Debe extraerse:
         - Gráfica de número de issues de cada uno de los tres elementos (Security, Reliability y Maintainability). La siguiente imagen muestra estos tres conteos:
+
         ![](calidad/img/graficaIssues.png)
 
         - Como puede verse en la imagen previa, aunque se pueden poner varias métricas en la misma gráfica, a veces la diferencia entre los valores de cada una hace difícil su consulta. Si esto sucede, es mejor utilizar dos gráficas diferentes.
 
         - Porcentaje de código repetido y complejidad ciclomática: permiten medir [cómo de mantenible](https://www.javiergarzas.com/2013/04/7122.html) es nuestro código, en base a la cantidad de *copy-paste* presente y a lo complejos que son los algoritmos implementados.
+
         ![](calidad/img/complexity.png)
 
     - Burndown Chart: este gráfico permite hacerse una idea de la situación temporal del Sprint, ya que indica cómo de bien va el desarrollo en base al tiempo restante en las tareas. Este gráfico se extrae de Scrumdesk, en el menú de *Reports* (se recomienda usar la vista *Time* en la captura).
+
     ![](calidad/img/burndownchart.png)
 
 - **Análisis de las capturas y Plan de acción**: las capturas anteriores son datos objetivos y asépticos, que deben ser interpretados y procesados:
