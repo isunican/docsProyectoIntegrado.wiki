@@ -43,12 +43,12 @@ Se deberá realizar un informe de calidad de producto por cada uno de los sprint
 
 ## Configuración del servidor
 
-En el proyecto integrado se utilizará el servicio en la nube de 
-SonarQube, llamado SonarCloud. Dentro de SonarCloud se ha creado 
-una organicación [isuc](https://sonarcloud.io/organizations/isuc/projects) 
+En el proyecto integrado se utilizará el servicio en la nube de
+SonarQube, llamado SonarCloud. Dentro de SonarCloud se ha creado
+una organicación [isuc](https://sonarcloud.io/organizations/isuc/projects)
 en la que se alojarán resultados de los análisis de calidad.
 
-El servidor ya está configurado y no requiere de ninguna acción por 
+El servidor ya está configurado y no requiere de ninguna acción por
 parte de los alumnos para su puesta a punto.
 
 
@@ -69,7 +69,7 @@ proyecto Android:
 ```
 
 A continuación se muestra un extracto de la configuración suministrada
-para integrar SonarQube y SonarCloud. 
+para integrar SonarQube y SonarCloud.
 Tal y como puede observarse en el fichero de configuración
 `gradle.build`, se hace uso del [complemento oficial de SonarQube para
 gradle](https://plugins.gradle.org/plugin/org.sonarqube) y de una serie
@@ -77,7 +77,7 @@ de propiedades que establecen datos como la url del servidor, la
 organización, en nombre y clave del proyecto y un token de autorización.
 
 Asimismo se integra la librería Jacoco (Java Code Coverage), para capturar
-los resultados de la cobertura de los tests, e integrarlos dentro del 
+los resultados de la cobertura de los tests, e integrarlos dentro del
 análisis de SonarQube.
 
 **build.gradle (module :app)**
@@ -188,7 +188,7 @@ desarrollarán varias historias de usuario. En cada Sprint se deberá
 realizar un **informe de calidad**.
 
 El objetivo del **informe de calidad** es el de describir los problemas
-principales de calidad de producto que presenta la aplicación, y 
+principales de calidad de producto que presenta la aplicación, y
 proporcionar un plan de acción con el fin de corregir las principales
 incidencias detectadas.
 
@@ -206,7 +206,13 @@ El formato del **informe de calidad** es libre. En cuanto al contenido, deben ap
     - Captura resumen del análisis: indica si el quality gate ha pasado. Si alguno de los elementos principales del análisis no cumple el quality gate (Security, Reliability, Maintainability), también muestra esta información. Obtenido en la pestaña *Summary > Overall Code*.
     ![](calidad/img/summary.png)
 
-    - Severidad de los issues de cada elemento principal: los issues de Security, Reliability o Maintainability pueden tener diferentes niveles de gravedad o severidad (Severity). Para obtener dichos valores, se debe ir a la pestaña de *Issues* y seleccionar por separado cada uno de los elementos del menú *Software Quality*. A continuación se muestra la captura de severidades del elemento *Maintainability*, debéis sacar una captura por cada elemento. (**Nota:** no utilizaremos la sección *Clean Code Attribute* propia de Sonar en estos informes)
+    - Severidad de los issues de cada elemento principal: los issues de Security, Reliability o Maintainability pueden tener diferentes niveles de gravedad o severidad (Severity). Las nuevas versiones de Sonar han complicado un poco la forma de obtener esto, ya que ahora la información se encuentra oculta en un filtro general de issues. Para obtener los valores de severidad de cada elemento:
+        1. Partimos de la pestaña de *Issues*, con los filtros por defecto.
+        2. Seleccionamos en el filtro el elemento que queramos analizar (por ejemplo, Maintainability).
+        3. En el filtro, seleccionamos la opción *Severity*, y sacamos una captura de pantalla de los valores obtenidos.
+        4. Para sacar los valores de otros elementos, cambiamos el filtro del punto 2.
+    - A continuación se muestra una captura de severidades del elemento *Maintainability* de un proyecto (debéis sacar una captura por cada elemento)
+
     ![](calidad/img/maintainability.png)
 
     - Gráficas de evolución de la calidad: nos interesa también estudiar cómo evoluciona el estado de nuestro código, desde el comienzo del primer Sprint hasta la situación actual. Para ello, vamos a extraer gráficas de evolución de alguna de las métricas proporcionadas por SonarCloud. Estas métricas pueden consultarse en la pestaña *Reporting > Activity*, y utilizaremos la opción *Custom* que ofrece la posibilidad de añadir varias métricas en la misma gráfica. Debe extraerse:
@@ -234,7 +240,7 @@ Se valorará la brevedad y concisión en el informe. Incluir información como
 capturas de pantalla que no sean relevantes o necesarias se valorará negativamente.
 
 Los informes de calidad deberán guardarse en el repositorio Github del grupo,
-en el directorio y con el nombre de fichero determinados por la 
+en el directorio y con el nombre de fichero determinados por la
 [gestion de la configuracion](estructuraRepositorios). Adicionalmente, los **informes
 de calidad** se deberán subir a una tarea en el Moodle de la asignatura
 Calidad y auditoría creada para tal efecto. En dicha tarea de Moodle se proveerán
