@@ -4,8 +4,11 @@
 
 Estas son funcionalidades básicas que se **asumen conocidas** a la hora de **estimar los esfuerzos** de las historias de usuario:
 
-- Obtener geolocalización actual: https://developer.android.com/training/location/retrieve-current
-  - Se recomienda usar el método `getCurrentLocation` en vez de `getLastLocation` para forzar la obtención de las coordenadas actuales.
+- Obtener geolocalización actual. Hay dos opciones:
+  - **_Fused Location Provider_** (Google Play Services). Es la recomendada por defecto, porque combina GPS, WiFi y sensores y gasta menos batería: https://developer.android.com/training/location/retrieve-current
+    - Se recomienda usar el método `getCurrentLocation` en vez de `getLastLocation` para forzar la obtención de las coordenadas actuales.
+  - **`LocationManager`** (API de plataforma). Alternativa si la app debe funcionar en dispositivos sin Google Play Services, si no queréis añadir esa dependencia, si necesitáis elegir el proveedor (`GPS_PROVIDER`, `NETWORK_PROVIDER`, `PASSIVE_PROVIDER`) o si queréis inyectar posiciones en las pruebas con `addTestProvider`: https://developer.android.com/reference/android/location/LocationManager
+    - A cambio, os toca elegir el proveedor y gestionar los fallbacks a mano, y el GPS a secas tarda en dar la primera posición (sobre todo en interiores).
 
 - Cargar una imagen a partir de su URL en un ImageView (visto en la [App Movies](https://github.com/isunican/App-Movies-Tutorial)):
   - `Picasso.get().load("URL de la imagen").into(imageView);`
